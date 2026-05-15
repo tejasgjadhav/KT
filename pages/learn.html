@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Learning Library | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="learn.html" class="nav-link active">🎬 Learn</a></li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end">
+    <a href="learn.html" class="nav-btn" style="background:linear-gradient(135deg,#ef4444,#dc2626);">🎬 Videos</a>
+    <a href="glossary.html" class="nav-btn">📖 Glossary</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="learn.html" class="mobile-nav-link">🎬 Video Library</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="learn.html" class="mobile-nav-link">🎬 Video Library</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+    <a href="axiomsl.html" class="mobile-nav-link">⚙️ AxiomSL</a>
+  </div>
+  <div class="mobile-nav-section"><h5>EU Regimes</h5>
+    <a href="emir.html" class="mobile-nav-link">🇪🇺 EMIR</a>
+    <a href="emir-refit.html" class="mobile-nav-link">🇪🇺 EMIR REFIT</a>
+    <a href="mifid2.html" class="mobile-nav-link">🇪🇺 MiFID II</a>
+    <a href="sftr.html" class="mobile-nav-link">🇪🇺 SFTR</a>
+    <a href="finfrag.html" class="mobile-nav-link">🇨🇭 FinfraG</a>
+    <a href="remit.html" class="mobile-nav-link">🇪🇺 REMIT</a>
+  </div>
+  <div class="mobile-nav-section"><h5>US &amp; APAC</h5>
+    <a href="dodd-frank.html" class="mobile-nav-link">🇺🇸 Dodd-Frank</a>
+    <a href="cftc.html" class="mobile-nav-link">🇺🇸 CFTC</a>
+    <a href="asic.html" class="mobile-nav-link">🇦🇺 ASIC</a>
+    <a href="mas.html" class="mobile-nav-link">🇸🇬 MAS</a>
+    <a href="hkma.html" class="mobile-nav-link">🇭🇰 HKMA</a>
+    <a href="jfsa.html" class="mobile-nav-link">🇯🇵 JFSA</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <span class="current">Video Learning Library</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🎬</span>
+      <span class="badge" style="background:rgba(239,68,68,0.2);border-color:rgba(239,68,68,0.4);color:#fca5a5;">YouTube Library</span>
+      <span class="badge badge-live">● 25+ Videos</span>
+    </div>
+    <h1 class="page-hero-title">Video <span class="highlight">Learning Library</span></h1>
+    <p class="page-hero-subtitle">Watch and learn — hand-picked YouTube videos explaining every T&T topic in plain English, from absolute basics to deep dives</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num">25+</span><span class="stat-label">Curated Videos</span></div>
+      <div class="hero-stat"><span class="stat-num">10</span><span class="stat-label">Topic Categories</span></div>
+      <div class="hero-stat"><span class="stat-num">Free</span><span class="stat-label">All on YouTube</span></div>
+      <div class="hero-stat"><span class="stat-num">Beginner</span><span class="stat-label">Friendly</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="page-content">
+
+  <!-- START HERE -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🌟 Start Here</div>
+    <h2 class="section-title">Absolute Beginner? Watch These First</h2>
+    <p>If you're new to financial markets and T&T reporting, start with these 3 videos. They explain the concepts you need before diving into regulations.</p>
+    <div class="video-grid">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/B0jeGk5GJX0" title="Derivatives Explained in 2 Minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Beginner</span>
+          <h4>What is a Derivative? (2 Minutes)</h4>
+          <p>The best 2-minute explanation of what a financial derivative is. If you don't know what a swap or forward is, start here.</p>
+          <div class="video-meta">⏱ 2 min · Derivatives basics</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/NgJkXjqMCm0" title="Global Trade Repository DTCC" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Beginner</span>
+          <h4>What is a Trade Repository? (DTCC)</h4>
+          <p>DTCC explains the Global Trade Repository — what it is, why it exists, and how it helps regulators monitor the derivatives market.</p>
+          <div class="video-meta">⏱ 3 min · DTCC official</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/5xqQNbHrOTo" title="What is Dodd-Frank? CNBC Explains" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Beginner</span>
+          <h4>What is Dodd-Frank? CNBC Explains</h4>
+          <p>CNBC's clear explainer on the Dodd-Frank Act — the US law that changed derivatives regulation forever after the 2008 crisis.</p>
+          <div class="video-meta">⏱ 4 min · CNBC</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2008 CRISIS CONTEXT -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">📰 Why It All Started</div>
+    <h2 class="section-title">The 2008 Crisis — Why T&T Reporting Was Born</h2>
+    <p>Understanding why regulators created all these rules requires understanding what went wrong in 2008. Watch these.</p>
+    <div class="video-grid video-grid-2">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/7cNJXzOf__0" title="2008 Financial Crisis Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-context">🟡 Context</span>
+          <h4>The 2008 Financial Crisis Explained</h4>
+          <p>Retro Report's comprehensive look at the housing bubble, Lehman collapse, and how opaque derivatives markets contributed to the crisis. This is exactly WHY EMIR, Dodd-Frank, and all T&T regimes exist.</p>
+          <div class="video-meta">⏱ ~15 min · Retro Report</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/hVJr1jDhHGA" title="Financial Regulation Past Present Future" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-context">🟡 Context</span>
+          <h4>Financial Regulation: Past, Present &amp; Future</h4>
+          <p>A post-2008 review of how financial regulation evolved. Covers the G20 Pittsburgh mandate, Dodd-Frank, and EMIR from a regulatory theory perspective.</p>
+          <div class="video-meta">⏱ ~20 min · Academic overview</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRADE REPORTING BASICS -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">📋 Trade Reporting 101</div>
+    <h2 class="section-title">How Trade Reporting Works — Practical Overviews</h2>
+    <div class="video-grid">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/uercy7OjLE4" title="Trade Reporting Simplified - TRAction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Practical</span>
+          <h4>Trade Reporting Simplified</h4>
+          <p>TRAction's clear overview covering EMIR, MiFIR, UK EMIR, and MiFID II reporting obligations. One of the most accessible overviews of multi-regime reporting.</p>
+          <div class="video-meta">⏱ ~10 min · TRAction</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/Na_inBMIj4g" title="Harmonised Trade Reporting Rules DTCC" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Practical</span>
+          <h4>Harmonised Trade Reporting Rules — DTCC</h4>
+          <p>DTCC explains why global harmonisation of trade reporting matters and how efforts to standardise UTIs, UPIs, and critical data elements benefit the industry.</p>
+          <div class="video-meta">⏱ ~8 min · DTCC 2021</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/WzH8LX_yMCI" title="Trade reporting challenges MiFIR EMIR Refit" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-advanced">🔴 Advanced</span>
+          <h4>T&T Reporting Challenges: MiFIR, EMIR Refit, SFTR</h4>
+          <p>Industry panel discussing the operational challenges of multi-regime reporting — UTI alignment, reconciliation breaks, data quality, and EMIR REFIT migration.</p>
+          <div class="video-meta">⏱ ~30 min · RegTech Summit panel</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EMIR VIDEOS -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🇪🇺 EMIR &amp; EMIR REFIT</div>
+    <h2 class="section-title">EMIR Reporting — Video Guides</h2>
+    <div class="video-grid video-grid-2">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/DtHQAzaPqU4" title="EMIR Reporting Changes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 EMIR REFIT</span>
+          <h4>EMIR Reporting: What's Changing?</h4>
+          <p>A focused overview of the EMIR REFIT changes — new field requirements, ISO 20022 format, UTI generation hierarchy, and what firms need to do to comply.</p>
+          <div class="video-meta">⏱ ~15 min · 2024</div>
+          <a href="emir-refit.html" class="video-link-btn">📖 Read EMIR REFIT Guide →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/SHdBDZRGhvU" title="6 Most Common EMIR Reporting Errors" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Practical</span>
+          <h4>The 6 Most Common EMIR Reporting Errors</h4>
+          <p>A hugely practical video covering the most frequent mistakes in EMIR reporting — UTI mismatches, LEI issues, wrong action types, and how to fix them.</p>
+          <div class="video-meta">⏱ ~12 min · 2025</div>
+          <a href="reconciliation.html" class="video-link-btn">📖 Read Reconciliation Guide →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/1FDGTK8jVfo" title="UnaVista EMIR Reporting" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Platform</span>
+          <h4>EMIR Reporting via UnaVista (LSEG)</h4>
+          <p>London Stock Exchange Group's UnaVista walks through their EMIR trade repository and how firms submit reports — useful for understanding the TR submission process.</p>
+          <div class="video-meta">⏱ ~8 min · LSEG</div>
+          <a href="repositories.html" class="video-link-btn">📖 Read TR Guide →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MiFID II VIDEOS -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🇪🇺 MiFID II</div>
+    <h2 class="section-title">MiFID II Transaction Reporting</h2>
+    <div class="video-grid video-grid-2">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/j5HXfqsJrLc" title="What is MiFID II Transaction Reporting" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Beginner</span>
+          <h4>What is MiFID II/MiFIR Transaction Reporting? ⭐</h4>
+          <p>The single best beginner-friendly video explaining MiFID II transaction reporting. Made by a former FCA regulator in plain English — what it is, who reports, and how it works.</p>
+          <div class="video-meta">⏱ ~10 min · Ex-FCA Regulator · May 2024</div>
+          <a href="mifid2.html" class="video-link-btn">📖 Read MiFID II Guide →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/aojje322Y04" title="MiFID II Post Trade Transparency" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Practical</span>
+          <h4>MiFID II Post-Trade Transparency Reporting</h4>
+          <p>Companion video to the above — explains post-trade transparency (APA reporting) vs. transaction reporting (ARM). Clarifies the difference between the two MiFID II reporting streams.</p>
+          <div class="video-meta">⏱ ~10 min · Ex-FCA Regulator</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SFTR VIDEOS -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🇪🇺 SFTR</div>
+    <h2 class="section-title">SFTR — Securities Financing Transactions</h2>
+    <div class="video-grid video-grid-2">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/VTUoIMHSMJY" title="SFTR Reporting Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Best Pick</span>
+          <h4>What is SFTR Transaction Reporting? ⭐</h4>
+          <p>By the same ex-FCA regulator — the clearest beginner-friendly explanation of SFTR. What are repos and securities lending? Why do they need to be reported? What are the 155 fields?</p>
+          <div class="video-meta">⏱ ~12 min · Ex-FCA Regulator · June 2024</div>
+          <a href="sftr.html" class="video-link-btn">📖 Read SFTR Guide →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/62Sxt5g3Gmk" title="SFTR Lessons Learned ICMA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-advanced">🔴 Advanced</span>
+          <h4>SFTR in Action: Lessons from First Months</h4>
+          <p>ICMA's post-implementation review of SFTR — what operational challenges emerged in the first months of reporting, UTI generation issues, collateral data gaps, and reconciliation problems.</p>
+          <div class="video-meta">⏱ ~45 min · ICMA Sep 2020</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KEY IDENTIFIERS -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🔑 Key Identifiers</div>
+    <h2 class="section-title">UTI, LEI, UPI — The Three Critical IDs</h2>
+    <div class="video-grid">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/hWhXUI39oJA" title="What is an LEI number" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-beginner">🟢 Beginner</span>
+          <h4>What is an LEI Number? ⭐</h4>
+          <p>Clear, simple explanation of Legal Entity Identifiers — what they are, why every financial entity needs one, and how to get one. Essential viewing for T&T beginners.</p>
+          <div class="video-meta">⏱ ~5 min · LEI basics</div>
+          <a href="glossary.html" class="video-link-btn">📖 LEI in Glossary →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/yhaAKxu0eag" title="GLEIF Explains Global LEI System" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Official</span>
+          <h4>GLEIF Explains the Global LEI System</h4>
+          <p>GLEIF (the organisation that manages LEIs globally) explains who issues LEIs, how the global system works, and why LEIs are now mandatory for financial transactions.</p>
+          <div class="video-meta">⏱ ~5 min · GLEIF official</div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/e314A1lYP9Q" title="Unique Trade Identifier UTI Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag video-tag-practical">🔵 Practical</span>
+          <h4>Unique Trade Identifier (UTI) Explained</h4>
+          <p>The UTI is the single most important identifier in T&T reporting — it's how TRs match both sides of a trade. This video explains what it is, how it's generated, and why UTI mismatches cause reconciliation breaks.</p>
+          <div class="video-meta">⏱ ~8 min · UTI deep dive</div>
+          <a href="reconciliation.html" class="video-link-btn">📖 Reconciliation Guide →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AXIOMSL / PLATFORM -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">⚙️ The Platform</div>
+    <h2 class="section-title">AxiomSL / Nasdaq Regulatory Reporting</h2>
+    <div class="video-grid video-grid-2">
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/8TExnSvZqt0" title="AxiomSL RegCloud on AWS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag" style="background:rgba(99,102,241,0.2);color:#a5b4fc;border:1px solid rgba(99,102,241,0.3);">⚙️ Platform</span>
+          <h4>AxiomSL RegCloud: Regulatory Reporting on AWS</h4>
+          <p>AxiomSL's official video explaining RegCloud — the cloud-based regulatory reporting platform. Covers the platform's architecture, how it handles multi-regime reporting, and scalability.</p>
+          <div class="video-meta">⏱ ~5 min · AxiomSL Official</div>
+          <a href="axiomsl.html" class="video-link-btn">📖 Full AxiomSL Guide →</a>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube-nocookie.com/embed/xFmVDRiL1Z0" title="Standard Chartered AI Regulatory Reporting AxiomSL" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-card-body">
+          <span class="video-tag" style="background:rgba(99,102,241,0.2);color:#a5b4fc;border:1px solid rgba(99,102,241,0.3);">⚙️ Real Client</span>
+          <h4>Standard Chartered: AI in Regulatory Reporting</h4>
+          <p>Standard Chartered Bank discusses how they use AxiomSL with AI capabilities for regulatory reporting in practice. A real client perspective on what the platform does day-to-day.</p>
+          <div class="video-meta">⏱ ~8 min · AxiomSL / SCB</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUICK REFERENCE TABLE -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">📋 Quick Reference</div>
+    <h2 class="section-title">All Videos at a Glance</h2>
+    <div style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr><th>Video</th><th>Topic</th><th>Level</th><th>Duration</th><th>Link</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Derivatives Explained in 2 Minutes</td><td>Basics</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>2 min</td><td><a href="https://www.youtube.com/watch?v=B0jeGk5GJX0" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>What is a Trade Repository? (DTCC)</td><td>TR Basics</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>3 min</td><td><a href="https://www.youtube.com/watch?v=NgJkXjqMCm0" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>2008 Financial Crisis Explained</td><td>Why T&T Exists</td><td><span class="badge" style="background:rgba(245,158,11,0.2);color:#fcd34d;font-size:0.7rem;">Context</span></td><td>15 min</td><td><a href="https://www.youtube.com/watch?v=7cNJXzOf__0" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>Trade Reporting Simplified (TRAction)</td><td>Multi-Regime</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Practical</span></td><td>10 min</td><td><a href="https://www.youtube.com/watch?v=uercy7OjLE4" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>EMIR Reporting: What's Changing?</td><td>EMIR REFIT</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Practical</span></td><td>15 min</td><td><a href="https://www.youtube.com/watch?v=DtHQAzaPqU4" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>6 Most Common EMIR Errors</td><td>EMIR / Recon</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Practical</span></td><td>12 min</td><td><a href="https://www.youtube.com/watch?v=SHdBDZRGhvU" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>MiFID II Transaction Reporting ⭐</td><td>MiFID II</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>10 min</td><td><a href="https://www.youtube.com/watch?v=j5HXfqsJrLc" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>What is SFTR Reporting? ⭐</td><td>SFTR</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>12 min</td><td><a href="https://www.youtube.com/watch?v=VTUoIMHSMJY" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>What is Dodd-Frank? (CNBC)</td><td>Dodd-Frank</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>4 min</td><td><a href="https://www.youtube.com/watch?v=5xqQNbHrOTo" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>What is an LEI Number? ⭐</td><td>Identifiers</td><td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;font-size:0.7rem;">Beginner</span></td><td>5 min</td><td><a href="https://www.youtube.com/watch?v=hWhXUI39oJA" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>UTI Explained</td><td>Identifiers</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Practical</span></td><td>8 min</td><td><a href="https://www.youtube.com/watch?v=e314A1lYP9Q" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>AxiomSL RegCloud</td><td>Platform</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Platform</span></td><td>5 min</td><td><a href="https://www.youtube.com/watch?v=8TExnSvZqt0" target="_blank">▶ Watch</a></td></tr>
+          <tr><td>Harmonised Reporting Rules (DTCC)</td><td>Industry</td><td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;font-size:0.7rem;">Practical</span></td><td>8 min</td><td><a href="https://www.youtube.com/watch?v=Na_inBMIj4g" target="_blank">▶ Watch</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LEARNING PATH -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">🗺️ Learning Path</div>
+    <h2 class="section-title">Recommended Viewing Order for New BAs</h2>
+    <div class="content-grid-2">
+      <div>
+        <h4>Week 1 — The Foundations</h4>
+        <ol style="color:#cbd5e1;line-height:2.2;padding-left:1.5rem;">
+          <li><a href="https://www.youtube.com/watch?v=B0jeGk5GJX0" target="_blank">Derivatives Explained (2 min)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=7cNJXzOf__0" target="_blank">2008 Crisis Explained</a></li>
+          <li><a href="https://www.youtube.com/watch?v=NgJkXjqMCm0" target="_blank">What is a Trade Repository? (DTCC)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=uercy7OjLE4" target="_blank">Trade Reporting Simplified</a></li>
+          <li><a href="https://www.youtube.com/watch?v=hWhXUI39oJA" target="_blank">What is an LEI?</a></li>
+        </ol>
+      </div>
+      <div>
+        <h4>Week 2 — The Regimes</h4>
+        <ol style="color:#cbd5e1;line-height:2.2;padding-left:1.5rem;">
+          <li><a href="https://www.youtube.com/watch?v=DtHQAzaPqU4" target="_blank">EMIR Reporting Changes</a></li>
+          <li><a href="https://www.youtube.com/watch?v=j5HXfqsJrLc" target="_blank">MiFID II Transaction Reporting</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VTUoIMHSMJY" target="_blank">SFTR Reporting Explained</a></li>
+          <li><a href="https://www.youtube.com/watch?v=5xqQNbHrOTo" target="_blank">What is Dodd-Frank?</a></li>
+          <li><a href="https://www.youtube.com/watch?v=e314A1lYP9Q" target="_blank">UTI Explained</a></li>
+          <li><a href="https://www.youtube.com/watch?v=SHdBDZRGhvU" target="_blank">6 Most Common EMIR Errors</a></li>
+        </ol>
+      </div>
+    </div>
+    <div class="callout callout-info" style="margin-top:2rem;">
+      <strong>💡 Tip:</strong> After watching each video, read the corresponding page on this website for deeper detail. Videos give you the "what" quickly; the pages give you the "how" with field-level detail, workflow diagrams, and BA-specific guidance.
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="repositories.html">Repositories</a>
+      <a href="axiomsl.html">AxiomSL</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice. All videos are public YouTube content.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
