@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAS — Monetary Authority of Singapore | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><span class="current">MAS</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇸🇬</span>
+      <span class="badge badge-apac">Singapore</span>
+      <span class="badge badge-live">● Live Since 2014 | Rewrite 2024</span>
+    </div>
+    <h1>MAS — Monetary Authority of Singapore</h1>
+    <p>Singapore's OTC derivative reporting under the Securities and Futures Act (SFA). The MAS Rewrite 2024 aligns Singapore with CPMI-IOSCO global standards, introducing harmonised action types, mandatory UPI, and updated UTI rules.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-apac">Securities &amp; Futures Act</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+2</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">TR: DTCC</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#who-reports">2. Who Must Report?</a></li>
+        <li><a href="#what-reported">3. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">4. Key Data Fields</a></li>
+        <li><a href="#rewrite">5. MAS 2024 Rewrite</a></li>
+        <li><a href="#timeline">6. Timeline</a></li>
+        <li><a href="#workflow">7. Workflow</a></li>
+        <li><a href="#challenges">8. Challenges</a></li>
+        <li><a href="#quick-ref">9. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is MAS OTC Derivative Reporting?</h2>
+        <p>The <strong>Monetary Authority of Singapore (MAS)</strong> is Singapore's central bank and integrated financial regulator. Under the <strong>Securities and Futures Act (SFA) Cap. 289</strong> and subsidiary legislation (SFR — Securities and Futures Regulations), financial institutions with a Singapore nexus must report OTC derivative transactions to a MAS-approved Trade Repository.</p>
+        <p>Singapore is a major global financial centre and a key hub for Asian derivatives markets — particularly for USD/SGD, USD/AUD, and broader APAC currency pairs, as well as Asian credit and equity derivatives. The MAS reporting regime was established in 2014, making Singapore one of the earlier APAC adopters, and has been updated multiple times since then.</p>
+        <p>The most recent significant change is the <strong>MAS Rewrite (October 2024)</strong>, which aligns Singapore's reporting with the CPMI-IOSCO critical data harmonisation framework. This brings MAS in line with EMIR REFIT, the CFTC Rewrite, ASIC, HKMA, and JFSA rewrites — all coordinated globally under the FSB oversight.</p>
+        <p>Reporting under MAS is <strong>double-sided</strong> when both counterparties are in scope — i.e., both a Singapore-licensed entity. For trades where one party is an overseas entity not subject to MAS reporting, only the MAS-licensed party reports.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 T+2 Deadline</div>
+          <p>MAS has a <strong>T+2 reporting deadline</strong> — two business days after trade execution — which is slightly more generous than EMIR's T+1 or ASIC's T+1. This reflects Singapore's time zone (UTC+8) and the cross-border nature of many Singapore trades involving Tokyo, London, and New York counterparties.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">2</span> Who Must Report?</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Entity Type</th><th>Obligation</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Licensed Banks (MAS)</strong></td><td>Full reporting — all OTC derivatives with Singapore nexus</td><td>DBS, OCBC, UOB, Standard Chartered Singapore</td></tr>
+              <tr><td><strong>Merchant Banks</strong></td><td>Full reporting</td><td>JP Morgan Singapore, Goldman Sachs Singapore</td></tr>
+              <tr><td><strong>Capital Markets Services (CMS) Licensees</strong></td><td>Full reporting for OTC derivatives business</td><td>Broker-dealers, fund managers with OTC derivatives</td></tr>
+              <tr><td><strong>Approved Exchanges / Clearing Houses</strong></td><td>Report centrally cleared trades</td><td>SGX-DC (Singapore Exchange Derivatives Clearing)</td></tr>
+              <tr><td><strong>Entities not licensed by MAS</strong></td><td>Not directly required; MAS-licensed counterparty reports both sides</td><td>Foreign corporates trading SGD derivatives with Singapore banks</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ SGD Nexus Rule</div>
+          <p>Even if a trade is executed between two foreign entities, if it involves SGD as the pricing or settlement currency, MAS may consider it to have a Singapore nexus requiring reporting by the Singapore-licensed entity involved.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">3</span> What Must Be Reported?</h2>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">FX</div><div class="field-tag-body"><div class="field-tag-name">FX Derivatives</div><div class="field-tag-desc">USD/SGD forwards, options, cross-currency swaps; APAC currency pairs</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">IR</div><div class="field-tag-body"><div class="field-tag-name">Interest Rate Swaps</div><div class="field-tag-desc">SGD IRS (SORA-based), USD IRS (SOFR-based), cross-currency basis swaps</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CR</div><div class="field-tag-body"><div class="field-tag-name">Credit Derivatives</div><div class="field-tag-desc">Asian credit CDS, iTraxx Asia index, single-name Asian CDS</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equity Derivatives</div><div class="field-tag-desc">SGX-listed equity options and swaps, Asian equity total return swaps</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Derivatives</div><div class="field-tag-desc">Oil, LNG, metals derivatives with Singapore nexus</div></div></div>
+        </div>
+        <h3>Key: SORA — Singapore's RFR Benchmark</h3>
+        <p>Singapore transitioned from SOR (Swap Offer Rate, which referenced USD LIBOR) to <strong>SORA (Singapore Overnight Rate Average)</strong> as the main SGD reference rate. This transition was completed by April 2023. All MAS derivative reports must now reference SORA for SGD floating rate instruments.</p>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">4</span> Key Data Fields</h2>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field</th><th>Description</th><th>Example</th><th>MAS-Specific Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>UTI</td><td>Unique Trade Identifier</td><td class="td-example">1030000000MAS000001DTCC</td><td>CPMI-IOSCO format post-2024 rewrite</td></tr>
+              <tr><td>2</td><td>UPI</td><td>Unique Product Identifier</td><td class="td-example">B5I2CPYIEFJ87</td><td>Mandatory post-2024 rewrite</td></tr>
+              <tr><td>3</td><td>Reporting Entity LEI</td><td>LEI of MAS-licensed reporter</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Must be active, MAS-registered LEI</td></tr>
+              <tr><td>4</td><td>Other Party LEI</td><td>LEI of counterparty</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td></td></tr>
+              <tr><td>5</td><td>Action Type</td><td>Lifecycle event code</td><td class="td-example">NEWT</td><td>Post-2024: CPMI-IOSCO NEWT, MODI, CORR, TERM, EROR</td></tr>
+              <tr><td>6</td><td>Asset Class</td><td>Derivative asset class</td><td class="td-example">FX</td><td>FX dominant in Singapore market</td></tr>
+              <tr><td>7</td><td>Floating Rate Benchmark</td><td>Reference rate for floating leg</td><td class="td-example">SORA</td><td>Singapore Overnight Rate Average — replaced SOR</td></tr>
+              <tr><td>8</td><td>SGD Notional</td><td>Notional in Singapore Dollars</td><td class="td-example">5000000.00</td><td>SGD is key currency for MAS scope</td></tr>
+              <tr><td>9</td><td>Execution Timestamp</td><td>UTC datetime of execution</td><td class="td-example">2024-10-15T04:30:00Z</td><td>Singapore time = UTC+8</td></tr>
+              <tr><td>10</td><td>Reporting Deadline</td><td>T+2 business days</td><td class="td-example">2024-10-17</td><td>More generous than EMIR/ASIC T+1</td></tr>
+              <tr><td>11</td><td>Clearing Venue</td><td>CCP for cleared trades</td><td class="td-example">SGX-DC</td><td>Singapore Exchange Derivatives Clearing</td></tr>
+              <tr><td>12</td><td>Trade Repository</td><td>Approved TR receiving report</td><td class="td-example">DTCC GTR</td><td>MAS-approved TR</td></tr>
+              <tr><td>13</td><td>Cleared Flag</td><td>Whether centrally cleared</td><td class="td-example">Y</td><td>SGX-DC clears SGD IRS domestically</td></tr>
+              <tr><td>14</td><td>Settlement Currency</td><td>Currency of settlement</td><td class="td-example">SGD</td><td></td></tr>
+              <tr><td>15</td><td>Valuation Amount</td><td>MTM value (VALU reports)</td><td class="td-example">45000.00</td><td>Required for daily valuation reporting</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="rewrite">
+        <h2><span class="section-num">5</span> MAS 2024 Rewrite</h2>
+        <p>The MAS Securities and Futures (Reporting of Derivatives Contracts) Regulations were significantly amended in 2024 to align with global CPMI-IOSCO harmonisation standards. Key changes:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card"><h4>📋 New Action Type Codes</h4><p>Replaced MAS-specific codes with CPMI-IOSCO standard codes: NEWT, MODI, CORR, TERM, EROR, VALU, MARU — identical to EMIR REFIT and CFTC Rewrite.</p></div>
+          <div class="info-card"><h4>🔑 Mandatory UPI</h4><p>Unique Product Identifier from ANNA-DSB is now required for all reportable OTC derivatives, enabling global product-level data aggregation.</p></div>
+          <div class="info-card"><h4>🔗 UTI Harmonisation</h4><p>UTI generation rules updated to align with global standard. Hierarchical generation rules (clearing venue → SEF → SD → other) now consistent with EMIR and CFTC.</p></div>
+          <div class="info-card"><h4>📊 New Data Fields</h4><p>Additional fields aligned with CPMI-IOSCO critical data elements: direction of trade, package identifier, notional schedules for amortising swaps.</p></div>
+        </div>
+        <div class="callout tip">
+          <div class="callout-title">💡 MAS Harmonised Format</div>
+          <p>In the AxiomSL/Nasdaq platform, the MAS regime is often referred to as <strong>MAS_DTCC_Harmonized</strong> (pre-rewrite) and <strong>MAS_DTCC_Rewrite</strong> (post-October 2024). The format name reflects that DTCC GTR is the TR and the rewrite aligns with harmonisation standards.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">6</span> MAS Reporting Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll"><div class="timeline-dot" style="font-size:0.65rem;">2012</div><div class="timeline-body"><div class="timeline-date">2012</div><div class="timeline-title">SFA Amendments Enacted</div><div class="timeline-desc">Singapore amends the Securities and Futures Act to give MAS power to mandate OTC derivative reporting. Part IIA of the SFA introduced.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-1"><div class="timeline-dot gold">2014</div><div class="timeline-body"><div class="timeline-date">October 2014</div><div class="timeline-title">Phase 1: Major Banks Go Live</div><div class="timeline-desc">MAS-licensed banks, merchant banks, and major CMS licensees begin reporting IRS and CDS to DTCC GTR Singapore.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-2"><div class="timeline-dot purple">2015-2017</div><div class="timeline-body"><div class="timeline-date">2015–2017</div><div class="timeline-title">Phased Expansion</div><div class="timeline-desc">FX derivatives, equity derivatives, and commodity derivatives progressively added. Smaller entities phased in.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-3"><div class="timeline-dot green">2023</div><div class="timeline-body"><div class="timeline-date">April 2023</div><div class="timeline-title">SOR to SORA Transition Complete</div><div class="timeline-desc">Singapore's benchmark rate transition from SOR (referencing USD LIBOR) to SORA completed. All new SGD IRS use SORA as floating rate benchmark.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-4"><div class="timeline-dot" style="background:var(--grad-indigo);">2024</div><div class="timeline-body"><div class="timeline-date">October 2024</div><div class="timeline-title">MAS Rewrite Goes Live</div><div class="timeline-desc">MAS CPMI-IOSCO aligned rewrite effective. New action types, mandatory UPI, harmonised UTI format. Coordinated with ASIC, HKMA, JFSA rewrites in same year.</div></div></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">7</span> MAS Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="marr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/></marker></defs>
+            <text x="430" y="25" text-anchor="middle" fill="#10b981" font-size="13" font-weight="700">MAS OTC Derivative Reporting — Singapore</text>
+            <g class="flow-node" style="animation-delay:0s;"><rect x="20" y="55" width="110" height="60" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/><text x="75" y="80" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Trade</text><text x="75" y="94" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Executed</text><text x="75" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">Singapore nexus</text></g>
+            <line class="flow-arrow" x1="132" y1="85" x2="158" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#marr)"/>
+            <g class="flow-node" style="animation-delay:0.1s;"><rect x="160" y="55" width="120" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="220" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">MAS Scope</text><text x="220" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Check + UTI</text><text x="220" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">SGD nexus?</text></g>
+            <line class="flow-arrow" x1="282" y1="85" x2="308" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#marr)"/>
+            <g class="flow-node" style="animation-delay:0.2s;"><rect x="310" y="55" width="120" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="370" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text><text x="370" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">MAS Enrichment</text><text x="370" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">SORA, UPI, UTI</text></g>
+            <line class="flow-arrow" x1="432" y1="85" x2="458" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#marr)"/>
+            <g class="flow-node" style="animation-delay:0.3s;"><rect x="460" y="55" width="120" height="60" rx="10" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="520" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">XML Validation</text><text x="520" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">(MAS schema)</text><text x="520" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">T+2 deadline</text></g>
+            <line class="flow-arrow" x1="582" y1="85" x2="608" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#marr)"/>
+            <g class="flow-node" style="animation-delay:0.4s;"><rect x="610" y="55" width="120" height="60" rx="10" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="670" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">DTCC GTR</text><text x="670" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Singapore</text><text x="670" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">MAS-approved TR</text></g>
+            <line class="flow-arrow" x1="732" y1="85" x2="758" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#marr)"/>
+            <g class="flow-node" style="animation-delay:0.5s;"><rect x="760" y="55" width="90" height="60" rx="10" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/><text x="805" y="78" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">MAS</text><text x="805" y="92" text-anchor="middle" fill="#94a3b8" font-size="9">Supervision</text><text x="805" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">&amp; Analytics</text></g>
+            <rect x="20" y="152" width="830" height="88" rx="10" fill="rgba(16,185,129,0.04)" stroke="rgba(16,185,129,0.15)" stroke-width="1"/>
+            <text x="435" y="175" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">Singapore-Specific Considerations</text>
+            <text x="435" y="196" text-anchor="middle" fill="#94a3b8" font-size="10">T+2 deadline — 2 business days after execution (SGT UTC+8)</text>
+            <text x="435" y="214" text-anchor="middle" fill="#94a3b8" font-size="10">SORA (Singapore Overnight Rate Average) replaces SOR for all SGD floating rate instruments</text>
+            <text x="435" y="232" text-anchor="middle" fill="#94a3b8" font-size="10">SGX-DC (Singapore Exchange Derivatives Clearing) is the local CCP for cleared SGD IRS</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">8</span> Common Challenges</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 Multi-Regime Overlap</h4><p>Singapore is a hub for APAC derivatives. A single trade may trigger MAS, ASIC, HKMA, and/or JFSA reporting simultaneously. Firms must carefully manage which reports are submitted under which regime and coordinate substituted compliance arrangements.</p></div>
+          <div class="info-card warning"><h4>⚠️ SORA Transition Legacy</h4><p>Legacy SOR trades (pre-April 2023) required careful migration reporting. New SORA-indexed trades need SORA correctly populated in the floating rate benchmark field — SORA is not in the ISDA standard rate list yet for all systems.</p></div>
+          <div class="info-card warning"><h4>⚠️ T+2 vs T+1</h4><p>MAS allows T+2, but many global systems default to T+1 for EMIR/ASIC. Having regime-specific deadlines in the AxiomSL scheduling module is essential to avoid either late reporting (MAS) or premature triggering (other regimes).</p></div>
+          <div class="info-card success"><h4>✅ SGX-DC Clearing</h4><p>SGD IRS cleared at SGX-DC can be reported directly through the SGX-DC interface in some cases, reducing the reporting burden. SGX-DC provides clearing reports that can be used to satisfy MAS reporting obligations.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">9</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">MAS at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">MAS (Monetary Authority of Singapore)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">Securities &amp; Futures Act; SFR derivatives reporting regulations</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Start</div><div class="quick-ref-value">October 2014; Rewrite: October 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+2 (two business days after execution)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Double-sided (both MAS entities); single-sided (one party overseas)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repository</div><div class="quick-ref-value">DTCC GTR Singapore</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Rate Benchmark</div><div class="quick-ref-value">SORA (replaced SOR April 2023)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Local CCP</div><div class="quick-ref-value">SGX-DC (Singapore Exchange Derivatives Clearing)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">UPI</div><div class="quick-ref-value">Mandatory post-2024 rewrite</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Action Types</div><div class="quick-ref-value">NEWT, MODI, CORR, TERM, EROR, VALU, MARU (post-2024)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Asset Classes</div><div class="quick-ref-value">IR, FX, CR, EQ, CO — SGD nexus primary focus</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">AxiomSL Name</div><div class="quick-ref-value">MAS_DTCC_Harmonized / MAS_DTCC_Rewrite</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="asic.html" class="btn btn-outline">← ASIC (Australia)</a>
+          <a href="hkma.html" class="btn btn-primary">→ HKMA (Hong Kong)</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Trade Repositories</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

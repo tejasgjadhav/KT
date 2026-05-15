@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JFSA — Japan Financial Services Agency | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="page-hero" style="background: linear-gradient(135deg, #0a0e1a 0%, #1a0e2a 50%, #0a1a0e 100%);">
+  <div class="hero-content">
+    <nav class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="../index.html#regimes">Regimes</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>JFSA</span>
+    </nav>
+    <div class="regime-badge" style="background: rgba(52,211,153,0.15); border: 1px solid rgba(52,211,153,0.4); color: #34d399;">🇯🇵 Japan — APAC</div>
+    <h1 class="hero-title">JFSA</h1>
+    <p class="hero-subtitle">Japan Financial Services Agency — OTC Derivatives Reporting under the Financial Instruments and Exchange Act</p>
+    <div class="hero-meta">
+      <span class="hero-tag">FIEA</span>
+      <span class="hero-tag">JFTA Repository</span>
+      <span class="hero-tag">T+1 Reporting</span>
+      <span class="hero-tag">CPMI-IOSCO 2024</span>
+      <span class="hero-tag">JPY Instruments</span>
+    </div>
+  </div>
+</section>
+
+<!-- Main Layout -->
+<div class="page-layout">
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>On This Page</h4>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. Basics</a></li>
+        <li><a href="#why">2. Why It Was Created</a></li>
+        <li><a href="#who">3. Who Reports</a></li>
+        <li><a href="#what">4. What Is Reported</a></li>
+        <li><a href="#fields">5. Key Data Fields</a></li>
+        <li><a href="#timeline">6. Timeline</a></li>
+        <li><a href="#repositories">7. Repositories</a></li>
+        <li><a href="#workflow">8. Reporting Workflow</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quickref">10. Quick Reference</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-card" style="margin-top:1rem;">
+      <h4>Key Facts</h4>
+      <div class="fact-item"><span class="fact-label">Regulator</span><span class="fact-value">JFSA / FSA</span></div>
+      <div class="fact-item"><span class="fact-label">Legislation</span><span class="fact-value">FIEA</span></div>
+      <div class="fact-item"><span class="fact-label">Deadline</span><span class="fact-value">T+1</span></div>
+      <div class="fact-item"><span class="fact-label">TR</span><span class="fact-value">JFTA</span></div>
+      <div class="fact-item"><span class="fact-label">Direction</span><span class="fact-value">Double-sided</span></div>
+      <div class="fact-item"><span class="fact-label">Currency</span><span class="fact-value">JPY primary</span></div>
+      <div class="fact-item"><span class="fact-label">Rewrite</span><span class="fact-value">Apr 2024</span></div>
+    </div>
+    <div class="sidebar-card" style="margin-top:1rem; background: linear-gradient(135deg, rgba(52,211,153,0.1), rgba(16,185,129,0.05));">
+      <h4 style="color:#34d399;">Related Pages</h4>
+      <a href="hkma.html" class="sidebar-link">🇭🇰 HKMA</a>
+      <a href="mas.html" class="sidebar-link">🇸🇬 MAS</a>
+      <a href="asic.html" class="sidebar-link">🇦🇺 ASIC</a>
+      <a href="repositories.html" class="sidebar-link">🏦 Repositories</a>
+      <a href="eligibility.html" class="sidebar-link">🔍 Eligibility</a>
+    </div>
+  </aside>
+
+  <main class="page-content">
+
+    <!-- Section 1: Basics -->
+    <section id="basics" class="content-section animate-on-scroll">
+      <h2 class="section-title">1. The Basics</h2>
+      <div class="glass-card">
+        <p>Japan's OTC derivatives reporting framework is anchored in the <strong>Financial Instruments and Exchange Act (FIEA)</strong> — known in Japanese as <em>Kinyu Shohin Torihiki Ho</em> (金融商品取引法). Following the G20 Pittsburgh Summit in 2009, Japan's <strong>Financial Services Agency (JFSA / FSA)</strong> enacted mandatory trade reporting through amendments to the FIEA in 2012, with the regime going live in April 2013.</p>
+        <p style="margin-top:1rem;">Reporting is made to the <strong>JFTA (Japan Financial Trade Association)</strong>, which operates the designated trade repository function. The JFTA TR, sometimes referred to as <strong>JFTA-TR</strong>, receives trade reports from registered financial institutions transacting in OTC derivatives.</p>
+        <div class="info-grid" style="margin-top:1.5rem;">
+          <div class="info-card" style="border-left: 3px solid #34d399;">
+            <h5>Governing Law</h5>
+            <p>Financial Instruments and Exchange Act (FIEA), Article 156-64 onward — mandates reporting of OTC derivative transactions to licensed Trade Repositories.</p>
+          </div>
+          <div class="info-card" style="border-left: 3px solid #10b981;">
+            <h5>Regulatory Authority</h5>
+            <p>Financial Services Agency (JFSA) — the single integrated financial regulator for banking, insurance, and securities in Japan.</p>
+          </div>
+          <div class="info-card" style="border-left: 3px solid #059669;">
+            <h5>Trade Repository</h5>
+            <p>Japan Financial Trade Association (JFTA) is the sole licensed TR for OTC derivative reporting in Japan. The repository is operated under JFSA oversight.</p>
+          </div>
+          <div class="info-card" style="border-left: 3px solid #34d399;">
+            <h5>Reporting Model</h5>
+            <p>Double-sided reporting — both counterparties to a trade must each submit their own report independently to the JFTA TR. This mirrors EMIR and SFTR.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Why Created -->
+    <section id="why" class="content-section animate-on-scroll">
+      <h2 class="section-title">2. Why It Was Created</h2>
+      <div class="glass-card">
+        <p>Japan's 2008 financial crisis exposure, particularly through cross-border derivative exposures of Japanese banks and securities firms, reinforced the G20 call for global transparency in OTC derivatives. Japan, as a G20 founding member, committed to implementing mandatory reporting, clearing, and trading obligations for standardised OTC derivatives.</p>
+        <div class="highlight-box" style="border-left: 4px solid #34d399; background: rgba(52,211,153,0.08); padding: 1.2rem; margin: 1.5rem 0; border-radius: 0 8px 8px 0;">
+          <strong>G20 Commitment — Pittsburgh 2009:</strong> Japan, alongside all G20 nations, committed to report all OTC derivative contracts to trade repositories by end-2012. JFSA implemented this via FIEA amendments, live April 1, 2013.
+        </div>
+        <p>Japan's financial markets are among the world's largest — the JPY interest rate swap market is one of the deepest globally, and Japanese megabanks (MUFG, SMBC, Mizuho) are major participants in cross-currency swap markets. Transparency in these markets was critical for systemic risk monitoring by the Bank of Japan and JFSA.</p>
+        <p style="margin-top:1rem;">The 2024 JFSA Rewrite, aligned with <strong>CPMI-IOSCO Critical Data Elements (CDE)</strong> Technical Guidance, further harmonised Japanese reporting requirements with other major jurisdictions completing their own rewrites (EMIR REFIT, ASIC, MAS, HKMA) — all in the 2024 wave.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Who Reports -->
+    <section id="who" class="content-section animate-on-scroll">
+      <h2 class="section-title">3. Who Reports</h2>
+      <div class="glass-card">
+        <p>FIEA reporting obligations apply to <strong>Financial Instruments Business Operators (FIBOs)</strong> and <strong>Registered Financial Institutions (RFIs)</strong> — which broadly correspond to broker-dealers, securities firms, banks with derivative licences, and certain buy-side entities above thresholds.</p>
+        <div class="table-wrapper" style="margin-top:1.5rem;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Entity Type</th>
+                <th>Japanese Term</th>
+                <th>Reporting Obligation</th>
+                <th>Phase-in</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Type I FIBO</strong></td>
+                <td>第一種金融商品取引業者</td>
+                <td>Full reporting — both legs</td>
+                <td>Apr 1, 2013</td>
+              </tr>
+              <tr>
+                <td><strong>Type II FIBO</strong></td>
+                <td>第二種金融商品取引業者</td>
+                <td>Reporting when acting as dealer</td>
+                <td>Apr 1, 2013</td>
+              </tr>
+              <tr>
+                <td><strong>Registered Financial Institutions (RFI)</strong></td>
+                <td>登録金融機関</td>
+                <td>Reporting for OTC derivative activities</td>
+                <td>Apr 1, 2013</td>
+              </tr>
+              <tr>
+                <td><strong>Investment Management Companies (IMC)</strong></td>
+                <td>投資運用業者</td>
+                <td>Reporting for fund-related derivatives</td>
+                <td>Nov 2013</td>
+              </tr>
+              <tr>
+                <td><strong>Offshore branches of Japanese entities</strong></td>
+                <td>—</td>
+                <td>Subject to FIEA if booked in Japan; substituted compliance available</td>
+                <td>Varies</td>
+              </tr>
+              <tr>
+                <td><strong>Foreign firms (inbound)</strong></td>
+                <td>外国金融商品取引業者</td>
+                <td>If transacting with Japanese counterparty; conditional</td>
+                <td>Varies</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout-box" style="margin-top:1.5rem;">
+          <strong>Substituted Compliance:</strong> JFSA recognises substituted compliance for certain foreign entities already reporting under equivalent regimes (e.g., CFTC, EMIR). This reduces duplication for cross-border trades, subject to JFSA comparability determination.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: What Is Reported -->
+    <section id="what" class="content-section animate-on-scroll">
+      <h2 class="section-title">4. What Is Reported</h2>
+      <div class="glass-card">
+        <p>JFSA covers the same five OTC derivative asset classes mandated under G20 commitments:</p>
+        <div class="asset-class-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:1rem; margin-top:1.5rem;">
+          <div class="asset-card" style="background: rgba(52,211,153,0.1); border: 1px solid rgba(52,211,153,0.3); border-radius:8px; padding:1rem;">
+            <div style="font-size:1.8rem; margin-bottom:0.5rem;">💴</div>
+            <h5 style="color:#34d399;">Interest Rate Derivatives</h5>
+            <p style="font-size:0.85rem;">IRS, OIS, Swaptions — JPY TIBOR, TONA (successor to uncollateralised TONAR), cross-currency swaps. The largest asset class in Japan.</p>
+          </div>
+          <div class="asset-card" style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3); border-radius:8px; padding:1rem;">
+            <div style="font-size:1.8rem; margin-bottom:0.5rem;">💱</div>
+            <h5 style="color:#10b981;">FX Derivatives</h5>
+            <p style="font-size:0.85rem;">FX forwards, FX swaps, FX options — JPY/USD, JPY/EUR cross-rates. Major activity due to Japan's current account surpluses requiring hedging.</p>
+          </div>
+          <div class="asset-card" style="background: rgba(5,150,105,0.1); border: 1px solid rgba(5,150,105,0.3); border-radius:8px; padding:1rem;">
+            <div style="font-size:1.8rem; margin-bottom:0.5rem;">📈</div>
+            <h5 style="color:#059669;">Equity Derivatives</h5>
+            <p style="font-size:0.85rem;">OTC equity options, total return swaps on Japanese equities (Nikkei, TOPIX), structured equity products.</p>
+          </div>
+          <div class="asset-card" style="background: rgba(52,211,153,0.1); border: 1px solid rgba(52,211,153,0.3); border-radius:8px; padding:1rem;">
+            <div style="font-size:1.8rem; margin-bottom:0.5rem;">📉</div>
+            <h5 style="color:#34d399;">Credit Derivatives</h5>
+            <p style="font-size:0.85rem;">CDS single-name and index (iTraxx Japan), sovereign CDS. Mandatory clearing for standardised CDS via JSCC (Japan Securities Clearing Corporation).</p>
+          </div>
+          <div class="asset-card" style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3); border-radius:8px; padding:1rem;">
+            <div style="font-size:1.8rem; margin-bottom:0.5rem;">🛢️</div>
+            <h5 style="color:#10b981;">Commodity Derivatives</h5>
+            <p style="font-size:0.85rem;">Oil, metals, agricultural OTC derivatives. Smaller market in Japan; primarily cross-border trades by commodity traders.</p>
+          </div>
+        </div>
+        <div class="highlight-box" style="margin-top:1.5rem; background: rgba(52,211,153,0.08); border-left: 4px solid #34d399; padding:1.2rem; border-radius: 0 8px 8px 0;">
+          <strong>TONA — Japan's RFR:</strong> Tokyo Overnight Average Rate (TONA) is Japan's Risk-Free Rate, selected as the successor benchmark to TIBOR for uncollateralised swaps, consistent with global LIBOR transition. JFSA reporting fields accommodate both TIBOR (legacy) and TONA (new) rate references.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Key Data Fields -->
+    <section id="fields" class="content-section animate-on-scroll">
+      <h2 class="section-title">5. Key Data Fields</h2>
+      <div class="glass-card">
+        <p>Post-2024 JFSA Rewrite, the reporting schema aligns with CPMI-IOSCO CDE Technical Guidance. The following table covers critical fields unique to or particularly important in JFSA reporting:</p>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Field Name</th>
+                <th>Description</th>
+                <th>Post-Rewrite Change</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><strong>UTI</strong></td>
+                <td>Unique Trade Identifier — 52-char alphanumeric. Pre-rewrite Japan used a proprietary trade ID; post-rewrite aligns to CPMI-IOSCO UTI format.</td>
+                <td style="color:#34d399;">Updated to ISO format</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><strong>Reporting Entity LEI</strong></td>
+                <td>20-char ISO 17442 LEI of the entity submitting the report. Mandatory for all FIBOs and RFIs.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><strong>Counterparty LEI</strong></td>
+                <td>LEI of the other counterparty. For non-LEI entities (e.g., corporates), Japanese Corporate Number (法人番号) may be used as fallback.</td>
+                <td style="color:#34d399;">LEI now preferred over Corp No.</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td><strong>UPI</strong></td>
+                <td>Unique Product Identifier — ANNA-DSB assigned product code. New requirement from April 2024 rewrite.</td>
+                <td style="color:#34d399;">New field — 2024</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td><strong>Action Type</strong></td>
+                <td>CPMI-IOSCO 3-letter codes: NEWT, MODI, CORR, TERM, EROR, VALU, MARU, COMP, POSC, REVI. Pre-rewrite used single-letter Japanese-specific codes.</td>
+                <td style="color:#34d399;">Updated to 3-letter CPMI codes</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td><strong>Asset Class</strong></td>
+                <td>Taxonomy: IR / FX / EQ / CR / CO (Interest Rate, FX, Equity, Credit, Commodity).</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td><strong>Product Type</strong></td>
+                <td>Sub-classification: IRS, OIS, CDS, TRS, FXS, FXF, FXO, etc.</td>
+                <td>Harmonised taxonomy</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td><strong>Effective Date</strong></td>
+                <td>Trade start date (YYYY-MM-DD). For spot FX, this is the settlement date.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td><strong>Maturity Date</strong></td>
+                <td>Termination/expiry date of the contract.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td><strong>Notional Amount</strong></td>
+                <td>Notional in contract currency (JPY or foreign). For FX swaps, both currency legs reported.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td><strong>Notional Currency</strong></td>
+                <td>ISO 4217 currency code (JPY, USD, EUR, etc.).</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td><strong>Fixed/Floating Rate Indicator</strong></td>
+                <td>For IR derivatives: identifies which leg pays fixed vs floating. TONA / TIBOR / SOFR, etc.</td>
+                <td>TONA added as valid rate</td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td><strong>Payment Frequency</strong></td>
+                <td>Frequency of coupon / settlement payments (e.g., QUTR, SEMI, ANNU, MNTH).</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td><strong>Day Count Convention</strong></td>
+                <td>Act/360, Act/365 (common in JPY markets), 30/360.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td><strong>Cleared Flag</strong></td>
+                <td>Y/N — whether the trade was centrally cleared. Cleared trades route through JSCC or LCH.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td><strong>CCP LEI</strong></td>
+                <td>LEI of the Central Counterparty (JSCC or LCH.Clearnet). Required when Cleared Flag = Y.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td><strong>Reporting Timestamp</strong></td>
+                <td>Date/time of submission in JST (Japan Standard Time, UTC+9). ISO 8601 format.</td>
+                <td>UTC now also accepted</td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td><strong>Execution Timestamp</strong></td>
+                <td>Date/time the trade was agreed/executed.</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>19</td>
+                <td><strong>Confirmation Method</strong></td>
+                <td>How trade was confirmed: ELEC (electronic / MarkitWire), PAPR (paper), WRFX (written FX confirm).</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>20</td>
+                <td><strong>Master Agreement Type</strong></td>
+                <td>ISDA 2002, ISDA 1992, or Japanese Master (日本証券業協会 standard form).</td>
+                <td>No change</td>
+              </tr>
+              <tr>
+                <td>21</td>
+                <td><strong>Collateralisation</strong></td>
+                <td>UC (uncollateralised), OC (one-way CSA), FC (fully collateralised/bilateral CSA).</td>
+                <td>Expanded codes</td>
+              </tr>
+              <tr>
+                <td>22</td>
+                <td><strong>Broker LEI</strong></td>
+                <td>If a voice or electronic broker intermediated the trade, their LEI. Common in the IRS market via voice brokers.</td>
+                <td>No change</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Timeline -->
+    <section id="timeline" class="content-section animate-on-scroll">
+      <h2 class="section-title">6. Regulatory Timeline</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#34d399;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">September 2009</div>
+            <h4>G20 Pittsburgh Summit</h4>
+            <p>Japan commits to mandatory OTC derivative reporting, clearing, and trading obligations. JFSA begins drafting FIEA amendments.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#10b981;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">November 2012</div>
+            <h4>FIEA Amendments Enacted</h4>
+            <p>Japanese parliament passes FIEA amendments mandating OTC derivative reporting. JFSA publishes cabinet office ordinance with detailed requirements. JFTA designated as licensed TR.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#059669;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">April 1, 2013</div>
+            <h4>Phase 1 Go-Live</h4>
+            <p>Mandatory reporting begins for Type I FIBOs and RFIs. IR and CDS OTC derivatives in scope first. Reporting to JFTA TR commences. T+1 business day deadline.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#34d399;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">November 2013</div>
+            <h4>Phase 2 — All Asset Classes</h4>
+            <p>FX, Equity, and Commodity OTC derivatives added to scope. Investment Management Companies (IMC) brought into scope for fund-related derivatives.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#10b981;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">2016–2020</div>
+            <h4>Incremental Updates</h4>
+            <p>Various updates to field requirements, LEI adoption enhanced, backloading provisions extended, JSCC clearing mandate expanded to yen IRS and CDS indices.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#059669;"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-date">2022–2023</div>
+            <h4>CPMI-IOSCO Consultation</h4>
+            <p>JFSA participates in global CPMI-IOSCO harmonisation process. Consultations on CDE alignment, UTI format standardisation, and UPI adoption issued alongside ESMA, CFTC, ASIC, MAS, HKMA.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot" style="background:#34d399; box-shadow: 0 0 12px #34d399;"></div>
+          <div class="timeline-content glass-card" style="border: 1px solid rgba(52,211,153,0.4);">
+            <div class="timeline-date">April 1, 2024</div>
+            <h4>JFSA Rewrite — CPMI-IOSCO Go-Live</h4>
+            <p>Major rewrite effective. New 3-letter action types (NEWT/MODI/CORR/TERM/EROR etc.), mandatory UPI, revised UTI format (CPMI-IOSCO standard), expanded field count, TONA as recognised RFR benchmark. Coordinated with EMIR REFIT (Apr 29), ASIC (Oct 21), MAS (Oct), HKMA (Oct 29).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Repositories -->
+    <section id="repositories" class="content-section animate-on-scroll">
+      <h2 class="section-title">7. Trade Repositories</h2>
+      <div class="glass-card">
+        <p>Unlike most other jurisdictions, Japan operates with a <strong>single designated trade repository</strong> for OTC derivatives reporting under FIEA:</p>
+        <div class="repo-card" style="background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.3); border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0;">
+          <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1rem;">
+            <div style="width:48px; height:48px; background: rgba(52,211,153,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">🇯🇵</div>
+            <div>
+              <h4 style="color:#34d399; margin:0;">JFTA — Japan Financial Trade Association</h4>
+              <p style="margin:0; font-size:0.85rem; color: var(--text-muted);">Licensed Trade Repository under FIEA | Operated since 2013</p>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1rem;">
+            <div>
+              <strong style="color:#34d399;">Full Name (Japanese)</strong>
+              <p style="font-size:0.85rem;">日本証券業協会 / 公益財団法人金融情報システムセンター (FISC)</p>
+            </div>
+            <div>
+              <strong style="color:#34d399;">Scope</strong>
+              <p style="font-size:0.85rem;">All 5 OTC derivative asset classes: IR, FX, EQ, CR, CO</p>
+            </div>
+            <div>
+              <strong style="color:#34d399;">Access Method</strong>
+              <p style="font-size:0.85rem;">Direct connectivity via JFTA-prescribed message format; some AxiomSL clients use file-based submission gateway</p>
+            </div>
+            <div>
+              <strong style="color:#34d399;">Data Sharing</strong>
+              <p style="font-size:0.85rem;">JFSA accesses data for systemic risk monitoring; limited international data sharing per FSB framework</p>
+            </div>
+          </div>
+        </div>
+        <p>Japan also recognises <strong>DTCC GTR</strong> as an acceptable repository for certain cross-border trades where substituted compliance applies (e.g., for trades also reported under CFTC jurisdiction). However, the primary repository for FIEA-obligated entities remains JFTA.</p>
+        <div class="callout-box" style="margin-top:1rem;">
+          <strong>JSCC — Japan Securities Clearing Corporation:</strong> While not a trade repository, JSCC is the primary CCP for cleared OTC derivatives in Japan. Cleared trade data flows from JSCC to JFTA TR automatically for centrally cleared transactions. JSCC clears yen IRS (plain vanilla and basis swaps), iTraxx Japan CDS indices, and selected G3 currency IRS.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: SVG Workflow -->
+    <section id="workflow" class="content-section animate-on-scroll">
+      <h2 class="section-title">8. Reporting Workflow</h2>
+      <div class="glass-card">
+        <p>The JFSA double-sided reporting workflow, showing both the bilateral (non-cleared) and cleared pathways:</p>
+        <div class="svg-container" style="overflow-x:auto; padding:1rem 0;">
+          <svg viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" style="width:100%; max-width:900px; display:block; margin:0 auto;">
+            <defs>
+              <marker id="arrow-jfsa" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#34d399"/>
+              </marker>
+              <marker id="arrow-jfsa-alt" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/>
+              </marker>
+              <linearGradient id="grad-jfsa-node" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#052e16;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#064e3b;stop-opacity:1" />
+              </linearGradient>
+              <linearGradient id="grad-jfsa-tr" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#022c22;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#065f46;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <!-- Lane backgrounds -->
+            <rect x="0" y="0" width="900" height="60" rx="8" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.2)" stroke-width="1"/>
+            <rect x="0" y="60" width="900" height="180" rx="0" fill="rgba(16,185,129,0.04)"/>
+            <rect x="0" y="240" width="900" height="120" rx="0" fill="rgba(5,150,105,0.04)"/>
+            <rect x="0" y="360" width="900" height="120" rx="8" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.2)" stroke-width="1"/>
+
+            <!-- Lane Labels -->
+            <text x="12" y="35" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">EXECUTION</text>
+            <text x="12" y="140" fill="#10b981" font-family="Inter,sans-serif" font-size="11" font-weight="600">PARTY A</text>
+            <text x="12" y="290" fill="#059669" font-family="Inter,sans-serif" font-size="11" font-weight="600">PARTY B</text>
+            <text x="12" y="410" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">JFTA TR / JFSA</text>
+
+            <!-- Execution: Trade Agreed -->
+            <rect x="60" y="10" width="140" height="40" rx="8" fill="url(#grad-jfsa-node)" stroke="#34d399" stroke-width="1.5" class="flow-node"/>
+            <text x="130" y="27" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle">OTC Trade Agreed</text>
+            <text x="130" y="42" fill="#86efac" font-family="Inter,sans-serif" font-size="9" text-anchor="middle">Bilateral / SEF</text>
+
+            <!-- Arrow down to Party A and B -->
+            <line x1="130" y1="50" x2="130" y2="80" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-jfsa)"/>
+            <line x1="130" y1="50" x2="130" y2="260" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-jfsa)"/>
+
+            <!-- Party A: Systems -->
+            <rect x="60" y="80" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#10b981" stroke-width="1.5" class="flow-node"/>
+            <text x="120" y="101" fill="#10b981" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">Party A Systems</text>
+            <text x="120" y="112" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">TMS / ISDA confirm</text>
+
+            <rect x="230" y="80" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#10b981" stroke-width="1.5" class="flow-node"/>
+            <text x="290" y="101" fill="#10b981" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">AxiomSL</text>
+            <text x="290" y="112" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">JFSA_REWRITE</text>
+
+            <rect x="400" y="80" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#10b981" stroke-width="1.5" class="flow-node"/>
+            <text x="460" y="98" fill="#10b981" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">Validation</text>
+            <text x="460" y="110" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">UTI / UPI / LEI checks</text>
+
+            <!-- Party A arrows -->
+            <line x1="180" y1="98" x2="228" y2="98" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-jfsa-alt)"/>
+            <line x1="350" y1="98" x2="398" y2="98" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-jfsa-alt)"/>
+
+            <!-- Party A: Cleared path -->
+            <rect x="575" y="65" width="110" height="36" rx="6" fill="rgba(5,150,105,0.2)" stroke="#059669" stroke-width="1" class="flow-node"/>
+            <text x="630" y="82" fill="#059669" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">JSCC / LCH</text>
+            <text x="630" y="93" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">CCP Clearing</text>
+
+            <rect x="575" y="115" width="110" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#10b981" stroke-width="1.5" class="flow-node"/>
+            <text x="630" y="133" fill="#10b981" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">A → JFTA TR</text>
+            <text x="630" y="144" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">T+1 deadline (JST)</text>
+
+            <line x1="520" y1="98" x2="573" y2="83" stroke="#10b981" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="520" y1="98" x2="573" y2="133" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-jfsa-alt)"/>
+            <line x1="630" y1="101" x2="630" y2="113" stroke="#059669" stroke-width="1" marker-end="url(#arrow-jfsa)"/>
+
+            <!-- Party B row -->
+            <rect x="60" y="260" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#059669" stroke-width="1.5" class="flow-node"/>
+            <text x="120" y="281" fill="#059669" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">Party B Systems</text>
+            <text x="120" y="292" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">Independent report</text>
+
+            <rect x="230" y="260" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#059669" stroke-width="1.5" class="flow-node"/>
+            <text x="290" y="278" fill="#059669" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">B Reporting System</text>
+            <text x="290" y="290" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">Map / Validate</text>
+
+            <rect x="400" y="260" width="120" height="36" rx="6" fill="url(#grad-jfsa-node)" stroke="#059669" stroke-width="1.5" class="flow-node"/>
+            <text x="460" y="278" fill="#059669" font-family="Inter,sans-serif" font-size="10" text-anchor="middle">B → JFTA TR</text>
+            <text x="460" y="290" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="8" text-anchor="middle">T+1 JST</text>
+
+            <line x1="180" y1="278" x2="228" y2="278" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-jfsa)"/>
+            <line x1="350" y1="278" x2="398" y2="278" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-jfsa)"/>
+
+            <!-- JFTA TR bottom -->
+            <rect x="140" y="375" width="200" height="50" rx="8" fill="url(#grad-jfsa-tr)" stroke="#34d399" stroke-width="2" class="flow-node"/>
+            <text x="240" y="398" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle">JFTA TR</text>
+            <text x="240" y="415" fill="#86efac" font-family="Inter,sans-serif" font-size="9" text-anchor="middle">Double-sided pair-off &amp; reconciliation</text>
+
+            <rect x="550" y="375" width="160" height="50" rx="8" fill="url(#grad-jfsa-node)" stroke="#10b981" stroke-width="1.5" class="flow-node"/>
+            <text x="630" y="395" fill="#10b981" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle">JFSA Oversight</text>
+            <text x="630" y="408" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle">Systemic risk surveillance</text>
+            <text x="630" y="420" fill="#6ee7b7" font-family="Inter,sans-serif" font-size="9" text-anchor="middle">Aggregated market data</text>
+
+            <!-- Flows to JFTA TR -->
+            <line x1="630" y1="151" x2="630" y2="360" stroke="#34d399" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="630" y1="360" x2="342" y2="390" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-jfsa)"/>
+            <line x1="460" y1="296" x2="350" y2="385" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-jfsa)"/>
+            <line x1="710" y1="400" x2="548" y2="400" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-jfsa)"/>
+
+            <!-- Label: UTI matching -->
+            <rect x="550" y="320" width="130" height="30" rx="6" fill="rgba(52,211,153,0.1)" stroke="rgba(52,211,153,0.3)" stroke-width="1"/>
+            <text x="615" y="339" fill="#34d399" font-family="Inter,sans-serif" font-size="9" text-anchor="middle">UTI pair-off in JFTA TR</text>
+          </svg>
+        </div>
+        <div class="workflow-steps" style="margin-top:1.5rem;">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-text"><strong>Trade execution:</strong> Bilateral OTC trade agreed. UTI generated by the reporting entity (or JSCC if cleared). Both parties obtain copy of UTI.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-text"><strong>Data capture:</strong> Trade data captured in TMS/booking system. AxiomSL JFSA_REWRITE module maps trade data to FIEA reporting schema.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-text"><strong>Validation:</strong> UTI format validation, UPI lookup from ANNA-DSB, LEI validation vs GLEIF, mandatory field completeness checks.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-text"><strong>Submission:</strong> Both Party A and Party B submit independently to JFTA TR by T+1 JST (Japan Standard Time, UTC+9).</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">5</div>
+            <div class="step-text"><strong>JFTA TR pair-off:</strong> JFTA TR matches the two trade reports using the UTI. Reconciliation breaks flagged back to both parties.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">6</div>
+            <div class="step-text"><strong>JFSA access:</strong> JFSA retrieves aggregated and trade-level data from JFTA TR for systemic risk surveillance and enforcement.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Challenges -->
+    <section id="challenges" class="content-section animate-on-scroll">
+      <h2 class="section-title">9. Key Challenges</h2>
+      <div class="challenges-grid">
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">🔤</div>
+          <h4>Japanese Entity Identification</h4>
+          <p>Not all Japanese corporate counterparties have LEIs. The fallback — Japanese Corporate Number (法人番号, Hojin Bangó) — is a 13-digit national registry number. Post-rewrite, JFSA pushes LEI adoption harder, but many SME corporates remain without LEIs, complicating counterparty field population.</p>
+        </div>
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">⏰</div>
+          <h4>T+1 JST Deadline</h4>
+          <p>Japan Standard Time (UTC+9) means the T+1 deadline is among the earliest globally. For cross-border trades involving US counterparties in different time zones, ensuring data availability and system cut-offs align with JST is operationally demanding.</p>
+        </div>
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">🌐</div>
+          <h4>Substituted Compliance Complexity</h4>
+          <p>JFSA's substituted compliance framework requires entities to demonstrate equivalence. The rules around which trades are fully substituted vs. requiring dual reporting are complex, particularly for Japanese megabanks active in both CFTC and FIEA jurisdictions simultaneously.</p>
+        </div>
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">💱</div>
+          <h4>TONA Transition</h4>
+          <p>The shift from TIBOR and uncollateralised TONAR to TONA (Tokyo Overnight Average Rate) as Japan's RFR introduced new benchmark codes in FIEA reporting. Legacy TIBOR-based trades still in book require correct historic benchmark identification alongside new TONA trades.</p>
+        </div>
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">🔄</div>
+          <h4>2024 Rewrite Migration</h4>
+          <p>The April 2024 rewrite simultaneously changed action type codes, UTI format, UPI introduction, and field schema expansion. Migrating outstanding trade populations (historic backbook) to new action type codes (MODI replacing M, CORR replacing C) required extensive data transformation.</p>
+        </div>
+        <div class="challenge-card glass-card">
+          <div class="challenge-icon">🏦</div>
+          <h4>Single TR Concentration Risk</h4>
+          <p>With only JFTA as the licensed TR, there is no competitive alternative or fallback option. JFTA downtime or connectivity issues create operational risk for all reporting entities simultaneously — a concentration risk not present in multi-TR regimes like EMIR or CFTC.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Quick Reference -->
+    <section id="quickref" class="content-section animate-on-scroll">
+      <h2 class="section-title">10. Quick Reference Card</h2>
+      <div class="quickref-card glass-card" style="border: 1px solid rgba(52,211,153,0.3);">
+        <div class="quickref-grid">
+          <div class="qr-item">
+            <span class="qr-label">Regulation</span>
+            <span class="qr-value">FIEA (金融商品取引法)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Regulator</span>
+            <span class="qr-value">JFSA (Financial Services Agency)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Reporting Model</span>
+            <span class="qr-value">Double-sided</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Trade Repository</span>
+            <span class="qr-value">JFTA (sole licensed TR)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Reporting Deadline</span>
+            <span class="qr-value">T+1 (JST, UTC+9)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Asset Classes</span>
+            <span class="qr-value">IR, FX, EQ, CR, CO</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Primary Currency</span>
+            <span class="qr-value">JPY (also USD/EUR cross-currency)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">RFR Benchmark</span>
+            <span class="qr-value">TONA (succeeded TIBOR for OIS)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">CCP</span>
+            <span class="qr-value">JSCC (Japan Securities Clearing Corp)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Action Types (Post-2024)</span>
+            <span class="qr-value">NEWT, MODI, CORR, TERM, EROR, VALU, MARU, COMP, POSC, REVI</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">UTI Standard</span>
+            <span class="qr-value">CPMI-IOSCO (post Apr 2024)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">UPI Requirement</span>
+            <span class="qr-value">Mandatory from Apr 2024</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">AxiomSL Module</span>
+            <span class="qr-value">JFSA_REWRITE</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Substituted Compliance</span>
+            <span class="qr-value">Available (CFTC, EMIR comparability)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Go-Live</span>
+            <span class="qr-value">Apr 1, 2013 (original) / Apr 1, 2024 (rewrite)</span>
+          </div>
+          <div class="qr-item">
+            <span class="qr-label">Reporting Entities</span>
+            <span class="qr-value">Type I/II FIBO, RFI, IMC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <div class="brand-icon">📊</div>
+      <span class="footer-title">T&amp;T Regulatory Reporting Guide</span>
+      <p class="footer-desc">A comprehensive educational resource for Trade &amp; Transaction reporting professionals.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Regimes</h5>
+      <a href="emir.html">EMIR</a>
+      <a href="emir-refit.html">EMIR REFIT</a>
+      <a href="mifid2.html">MiFID II</a>
+      <a href="sftr.html">SFTR</a>
+      <a href="dodd-frank.html">Dodd-Frank</a>
+      <a href="cftc.html">CFTC</a>
+    </div>
+    <div class="footer-links">
+      <h5>APAC</h5>
+      <a href="asic.html">ASIC</a>
+      <a href="mas.html">MAS</a>
+      <a href="hkma.html">HKMA</a>
+      <a href="jfsa.html">JFSA</a>
+    </div>
+    <div class="footer-links">
+      <h5>Resources</h5>
+      <a href="repositories.html">Repositories</a>
+      <a href="eligibility.html">Eligibility</a>
+      <a href="reconciliation.html">Reconciliation</a>
+      <a href="workflow.html">Workflow</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Built for Nasdaq AxiomSL T&amp;T Team | Educational Reference | 2024</p>
+  </div>
+</footer>
+<button class="back-to-top" id="back-to-top">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SFTR — Securities Financing Transactions Regulation | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">SFTR</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇪🇺</span>
+      <span class="badge badge-eu">European Union</span>
+      <span class="badge badge-live">● Live Since 2020</span>
+    </div>
+    <h1>SFTR — Securities Financing Transactions Regulation</h1>
+    <p>EU Regulation 2015/2365. Brings transparency to the "shadow banking" system by requiring reporting of repos, reverse repos, securities lending, buy-sell backs, and margin lending to ESMA-authorised Trade Repositories.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-eu">Regulation 2015/2365</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+1</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">155 Fields</span>
+      <span class="badge" style="background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3);">Regulator: ESMA</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#why-created">2. Why Was It Created?</a></li>
+        <li><a href="#who-reports">3. Who Must Report?</a></li>
+        <li><a href="#what-reported">4. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#timeline">6. Timeline &amp; Phase-in</a></li>
+        <li><a href="#repositories">7. Trade Repositories</a></li>
+        <li><a href="#workflow">8. Workflow Diagram</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+      <h5 style="margin-top:2rem;">Related</h5>
+      <ul class="sidebar-nav">
+        <li><a href="emir.html">← EMIR</a></li>
+        <li><a href="reconciliation.html">→ Reconciliation</a></li>
+        <li><a href="repositories.html">→ Trade Repositories</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is SFTR?</h2>
+        <p>SFTR stands for the <strong>Securities Financing Transactions Regulation</strong> — EU Regulation 2015/2365. While EMIR addresses OTC derivatives, SFTR tackles a different but equally important segment of financial markets: <strong>securities financing transactions (SFTs)</strong>, which are the backbone of the "repo market" — a multi-trillion dollar market that underpins global liquidity.</p>
+        <p>Securities financing transactions are deals where one party temporarily provides cash or securities to another in exchange for collateral, with an agreement to reverse the transaction at a future date. The most common form is the <strong>repurchase agreement (repo)</strong>: Bank A sells bonds to Bank B today for €100m cash, and agrees to buy them back tomorrow for €100.001m. The €1,000 difference is effectively the overnight interest rate. Repos are how banks fund themselves overnight and how central banks conduct monetary policy.</p>
+        <p>Before SFTR, this entire market was largely invisible to regulators — a genuine "shadow banking" system. SFTR requires all SFTs to be reported to ESMA-authorised TRs in the same way EMIR requires derivative reporting. Like EMIR, it is <strong>double-sided</strong>: both counterparties to an SFT must independently report to a TR.</p>
+        <p>SFTR is technically more complex than EMIR because it requires reporting not just the transaction itself but also detailed <strong>collateral data</strong> — what securities were used as collateral, their haircuts, the repo rate, the term, and any substitutions of collateral throughout the life of the trade.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 SFTR = EMIR for Repos</div>
+          <p>The simplest mental model: SFTR is what EMIR is for OTC derivatives, but applied to repos, securities lending, and buy-sell backs. Same double-sided reporting logic, same TR infrastructure (DTCC, Regis-TR, UnaVista), same UTI matching — but for the secured funding market.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="why-created">
+        <h2><span class="section-num">2</span> Why Was SFTR Created?</h2>
+        <p>The Financial Stability Board (FSB) identified the repo and securities lending markets as key sources of systemic risk after the 2008 crisis. Several specific problems motivated SFTR:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card danger"><h4>🔴 Shadow Banking Opacity</h4><p>The global repo market exceeds $10 trillion. Before SFTR, regulators could not see who was borrowing from whom, what collateral was posted, or how interconnected firms were through these secured funding chains.</p></div>
+          <div class="info-card warning"><h4>⚠️ Collateral Rehypothecation Risk</h4><p>Securities used as collateral in repos can be re-used ("rehypothecated") — lent out again in another SFT. This creates chains of collateral reuse that multiply risk invisibly. SFTR requires disclosure of reuse and rehypothecation.</p></div>
+          <div class="info-card warning"><h4>⚠️ Pro-cyclicality</h4><p>Haircuts (the collateral buffer above loan value) tend to increase in stress periods, forcing institutions to post more collateral or reduce their repo books — amplifying market stress. Regulators needed visibility to monitor this.</p></div>
+          <div class="info-card"><h4>📌 FSB Recommendation</h4><p>The FSB's August 2013 report "Policy Framework for Addressing Shadow Banking Risks in Securities Lending and Repos" directly led to SFTR. The G20 endorsed mandatory repo reporting as a priority.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">3</span> Who Must Report? — Phase-in Schedule</h2>
+        <p>SFTR was phased in by counterparty type, with the most systemically important firms going first:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Phase</th><th>Go-Live Date</th><th>Counterparty Type</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td><span class="badge badge-live">Phase 1</span></td><td>11 April 2020</td><td>Credit institutions &amp; investment firms</td><td>Banks, broker-dealers, investment banks</td></tr>
+              <tr><td><span class="badge badge-live">Phase 2</span></td><td>11 July 2020</td><td>CCPs &amp; CSDs</td><td>LCH, Eurex Clearing, Euroclear</td></tr>
+              <tr><td><span class="badge badge-live">Phase 3</span></td><td>11 October 2020</td><td>Insurance, UCITS, AIFs, pension funds</td><td>Asset managers, insurers, pension schemes</td></tr>
+              <tr><td><span class="badge badge-live">Phase 4</span></td><td>11 January 2021</td><td>Non-Financial Counterparties</td><td>Corporates above threshold</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ COVID-19 Delay</div>
+          <p>Phase 1 was originally scheduled for April 2020 but was not delayed despite COVID-19 pandemic impacts — all phases proceeded as scheduled, creating significant operational strain for Phase 1 firms during lockdowns.</p>
+        </div>
+        <h3>Who is Exempt?</h3>
+        <ul>
+          <li><strong>Central banks</strong>: ECB, national central banks, BIS exempt from reporting their SFTs</li>
+          <li><strong>Small NFCs below threshold</strong>: NFCs with SFT positions below ESMA thresholds have reduced obligations</li>
+          <li><strong>Intra-group SFTs</strong>: Subject to specific exemption conditions</li>
+          <li><strong>SFTs with central banks</strong>: The non-central bank counterparty does still report</li>
+        </ul>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">4</span> What Must Be Reported?</h2>
+        <h3>Covered Transaction Types</h3>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">RP</div><div class="field-tag-body"><div class="field-tag-name">Repurchase Agreements (Repos)</div><div class="field-tag-desc">Sale of securities with agreement to repurchase at future date + interest</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">RR</div><div class="field-tag-body"><div class="field-tag-name">Reverse Repos</div><div class="field-tag-desc">Purchase of securities with agreement to resell — the other side of a repo</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">SL</div><div class="field-tag-body"><div class="field-tag-name">Securities Lending</div><div class="field-tag-desc">Temporary loan of securities in exchange for fee and collateral</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">BS</div><div class="field-tag-body"><div class="field-tag-name">Buy-Sell Backs</div><div class="field-tag-desc">Economically similar to repo but structured as two separate spot/forward transactions</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">ML</div><div class="field-tag-body"><div class="field-tag-name">Margin Lending</div><div class="field-tag-desc">Credit extended by brokers to clients secured against a portfolio of financial instruments</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CS</div><div class="field-tag-body"><div class="field-tag-name">Commodity Swaps</div><div class="field-tag-desc">Financing transactions using commodities as collateral</div></div></div>
+        </div>
+        <h3>Lifecycle Events</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Action Type</th><th>Code</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td>New</td><td><span class="td-code">NEWT</span></td><td>New SFT executed (ISO 20022 3-letter codes from inception)</td></tr>
+              <tr><td>Modify</td><td><span class="td-code">MODI</span></td><td>Modification to trade terms (rate, term, collateral substitution)</td></tr>
+              <tr><td>Correction</td><td><span class="td-code">CORR</span></td><td>Correction of previously submitted data</td></tr>
+              <tr><td>Termination</td><td><span class="td-code">TERM</span></td><td>Early termination of open-ended or term repo</td></tr>
+              <tr><td>Error</td><td><span class="td-code">EROR</span></td><td>Withdrawal of erroneously submitted report</td></tr>
+              <tr><td>Collateral Update</td><td><span class="td-code">COLU</span></td><td>Update to collateral basket composition (substitution)</td></tr>
+              <tr><td>Margin Update</td><td><span class="td-code">MARU</span></td><td>Update to margin/haircut levels</td></tr>
+              <tr><td>Reuse Update</td><td><span class="td-code">RUPU</span></td><td>Update to collateral reuse / rehypothecation data</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields (155 Total)</h2>
+        <p>SFTR has <strong>155 reportable fields</strong> across four data tables. The unique complexity vs EMIR is the rich collateral data requirements:</p>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field</th><th>Description</th><th>Example</th><th>SFTR-Unique?</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>UTI</td><td>Unique Trade Identifier for the SFT</td><td class="td-example">DTCC-2024-SFT-000001</td><td>No (same as EMIR)</td></tr>
+              <tr><td>2</td><td>Reporting Counterparty LEI</td><td>LEI of the firm submitting the report</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>No</td></tr>
+              <tr><td>3</td><td>Other Counterparty LEI</td><td>LEI of the other SFT counterparty</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>No</td></tr>
+              <tr><td>4</td><td>SFT Type</td><td>Type of securities financing transaction</td><td class="td-example">REPO</td><td>Yes — REPO, RVPO, SLEB, BUYI, MGLD</td></tr>
+              <tr><td>5</td><td>Execution Timestamp</td><td>Date/time of SFT execution</td><td class="td-example">2024-01-15T09:00:00Z</td><td>No</td></tr>
+              <tr><td>6</td><td>Value Date</td><td>Settlement date of the near leg</td><td class="td-example">2024-01-17</td><td>Yes — T+2 standard for repos</td></tr>
+              <tr><td>7</td><td>Maturity Date</td><td>Date of the far leg (repo maturity)</td><td class="td-example">2024-01-18</td><td>Yes — blank for open repos</td></tr>
+              <tr><td>8</td><td>Termination Date</td><td>Actual early termination date</td><td class="td-example">2024-01-17</td><td>Yes</td></tr>
+              <tr><td>9</td><td>Principal Amount</td><td>Cash amount of the repo (near leg)</td><td class="td-example">100000000.00</td><td>Yes — key economic field</td></tr>
+              <tr><td>10</td><td>Principal Currency</td><td>Currency of the cash leg</td><td class="td-example">EUR</td><td>Yes</td></tr>
+              <tr><td>11</td><td>Fixed Rate</td><td>Repo rate (annualised)</td><td class="td-example">0.0380</td><td>Yes — the interest cost of the repo</td></tr>
+              <tr><td>12</td><td>Floating Rate</td><td>Reference rate for floating repos</td><td class="td-example">ESTR</td><td>Yes — ESTR + spread for overnight index repos</td></tr>
+              <tr><td>13</td><td>Spread</td><td>Spread over floating benchmark</td><td class="td-example">0.0010</td><td>Yes</td></tr>
+              <tr><td>14</td><td>Day Count Convention</td><td>How interest is accrued</td><td class="td-example">A360</td><td>Yes — Actual/360 for most euro repos</td></tr>
+              <tr><td>15</td><td>Collateral Component — ISIN</td><td>ISIN of security used as collateral</td><td class="td-example">DE0001102580</td><td>Yes — repo-specific field</td></tr>
+              <tr><td>16</td><td>Collateral Nominal Value</td><td>Face value of collateral securities</td><td class="td-example">102000000.00</td><td>Yes</td></tr>
+              <tr><td>17</td><td>Collateral Market Value</td><td>Market value of collateral at time of report</td><td class="td-example">101500000.00</td><td>Yes</td></tr>
+              <tr><td>18</td><td>Haircut</td><td>% discount applied to collateral market value</td><td class="td-example">0.0200</td><td>Yes — 2% haircut = lend 98% of market value</td></tr>
+              <tr><td>19</td><td>Collateral Quality</td><td>Credit quality of collateral</td><td class="td-example">INVG</td><td>Yes — INVG (investment grade), SECU, etc.</td></tr>
+              <tr><td>20</td><td>Collateral Type</td><td>Asset class of collateral</td><td class="td-example">GOVS</td><td>Yes — GOVS (govt bonds), CORP, EQUI, etc.</td></tr>
+              <tr><td>21</td><td>Availability for Reuse</td><td>Whether collateral can be rehypothecated</td><td class="td-example">true</td><td>Yes — shadow banking transparency field</td></tr>
+              <tr><td>22</td><td>Reuse Value</td><td>Value of collateral actually reused/rehypothecated</td><td class="td-example">50000000.00</td><td>Yes — key FSB monitoring field</td></tr>
+              <tr><td>23</td><td>Market Value of Loan</td><td>Current market value of the securities lent (for SL)</td><td class="td-example">25000000.00</td><td>Yes — securities lending specific</td></tr>
+              <tr><td>24</td><td>Lending Fee</td><td>Annual fee for securities lending</td><td class="td-example">0.0025</td><td>Yes — 25bps annualised</td></tr>
+              <tr><td>25</td><td>Method Used to Provide Collateral</td><td>Title transfer or security interest</td><td class="td-example">TTCA</td><td>Yes — TTCA (title transfer), SICA (security interest)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">6</span> SFTR Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot" style="font-size:0.65rem;">2015</div>
+            <div class="timeline-body">
+              <div class="timeline-date">23 December 2015</div>
+              <div class="timeline-title">SFTR Published in Official Journal</div>
+              <div class="timeline-desc">EU Regulation 2015/2365 enters into force. Three-year window for technical standards development and industry preparation.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-1">
+            <div class="timeline-dot gold">2019</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2019</div>
+              <div class="timeline-title">Technical Standards Finalised</div>
+              <div class="timeline-desc">ESMA finalises RTS and ITS for SFTR reporting. 155 fields confirmed. ISO 20022 XML format adopted from the start (unlike EMIR which started with CSV).</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-2">
+            <div class="timeline-dot green">Apr 2020</div>
+            <div class="timeline-body">
+              <div class="timeline-date">11 April 2020</div>
+              <div class="timeline-title">Phase 1: Banks Go Live</div>
+              <div class="timeline-desc">Credit institutions and investment firms begin SFTR reporting. Despite COVID-19 pandemic, no delay granted.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-3">
+            <div class="timeline-dot purple">2020-21</div>
+            <div class="timeline-body">
+              <div class="timeline-date">July 2020 – January 2021</div>
+              <div class="timeline-title">Phases 2–4 Roll Out</div>
+              <div class="timeline-desc">CCPs, CSDs, investment funds, insurance firms, and NFCs progressively come into scope across three further phases.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-4">
+            <div class="timeline-dot">2024+</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2024 Onwards</div>
+              <div class="timeline-title">SFTR REFIT / Review</div>
+              <div class="timeline-desc">European Commission reviewing SFTR for potential REFIT — aligning with global harmonisation standards similar to EMIR REFIT. No confirmed date yet as of 2024.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="repositories">
+        <h2><span class="section-num">7</span> Trade Repositories for SFTR</h2>
+        <p>The same ESMA-authorised TRs that handle EMIR also handle SFTR:</p>
+        <div class="grid-3" style="margin:1.25rem 0;">
+          <div class="card"><h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">🏦 DTCC GTR</h4><p style="font-size:0.85rem;color:var(--text-secondary);">Largest SFTR TR by volume. Handles all SFT types across all asset classes. Post-Brexit maintained EU entity for ESMA authorisation.</p></div>
+          <div class="card"><h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">🏦 Regis-TR</h4><p style="font-size:0.85rem;color:var(--text-secondary);">SWIFT/BME joint venture. Authorised for both EMIR and SFTR. Strong presence in European fixed income repo market.</p></div>
+          <div class="card"><h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">🏦 UnaVista (LSEG)</h4><p style="font-size:0.85rem;color:var(--text-secondary);">LSEG's platform authorised for EMIR, SFTR, and MiFID II ARM/APA. Wide connectivity to European banks.</p></div>
+          <div class="card"><h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">🏦 ICE TVEL</h4><p style="font-size:0.85rem;color:var(--text-secondary);">ICE Trade Vault Europe. Authorised for both EMIR and SFTR. Used by energy sector participants.</p></div>
+          <div class="card"><h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">🏦 KDPW</h4><p style="font-size:0.85rem;color:var(--text-secondary);">Polish central depository. ESMA-authorised for SFTR. Primary TR for Polish financial institutions.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> SFTR Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 880 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="sarr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#6366f1"/></marker>
+              <marker id="sarr2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/></marker>
+            </defs>
+            <text x="440" y="28" text-anchor="middle" fill="#6366f1" font-size="14" font-weight="700">SFTR Reporting Workflow — Repo Trade Example</text>
+
+            <!-- Counterparty A side -->
+            <rect x="10" y="45" width="420" height="180" rx="10" fill="rgba(99,102,241,0.04)" stroke="rgba(99,102,241,0.2)" stroke-width="1" stroke-dasharray="5,3"/>
+            <text x="220" y="65" text-anchor="middle" fill="#818cf8" font-size="10" font-weight="700">COUNTERPARTY A (Cash Lender / Repo Buyer)</text>
+
+            <g class="flow-node" style="animation-delay:0s;"><rect x="25" y="80" width="100" height="50" rx="8" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="75" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Repo</text><text x="75" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Executed</text></g>
+            <line class="flow-arrow" x1="127" y1="105" x2="145" y2="105" stroke="#6366f1" stroke-width="1.5" marker-end="url(#sarr)"/>
+            <g class="flow-node" style="animation-delay:0.12s;"><rect x="147" y="80" width="100" height="50" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="197" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Enrich:</text><text x="197" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">UTI, LEI, Rate</text></g>
+            <line class="flow-arrow" x1="249" y1="105" x2="267" y2="105" stroke="#6366f1" stroke-width="1.5" marker-end="url(#sarr)"/>
+            <g class="flow-node" style="animation-delay:0.24s;"><rect x="269" y="80" width="100" height="50" rx="8" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="319" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Collateral</text><text x="319" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Data (ISIN)</text></g>
+            <line class="flow-arrow" x1="371" y1="105" x2="389" y2="105" stroke="#6366f1" stroke-width="1.5" marker-end="url(#sarr)"/>
+            <g class="flow-node" style="animation-delay:0.36s;"><rect x="391" y="80" width="30" height="50" rx="6" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="406" y="107" text-anchor="middle" fill="#34d399" font-size="9" font-weight="700">TR</text></g>
+
+            <!-- UTI Arrow between parties -->
+            <text x="440" y="185" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">← UTI agreed bilaterally before submission →</text>
+            <line x1="200" y1="192" x2="680" y2="192" stroke="rgba(245,158,11,0.5)" stroke-width="1" stroke-dasharray="5,3"/>
+
+            <!-- Counterparty B side -->
+            <rect x="450" y="45" width="420" height="180" rx="10" fill="rgba(16,185,129,0.04)" stroke="rgba(16,185,129,0.2)" stroke-width="1" stroke-dasharray="5,3"/>
+            <text x="660" y="65" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700">COUNTERPARTY B (Securities Seller / Repo Seller)</text>
+            <g class="flow-node" style="animation-delay:0.1s;"><rect x="465" y="80" width="100" height="50" rx="8" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="515" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Same</text><text x="515" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Repo Trade</text></g>
+            <line class="flow-arrow" x1="567" y1="105" x2="585" y2="105" stroke="#10b981" stroke-width="1.5" marker-end="url(#sarr2)"/>
+            <g class="flow-node" style="animation-delay:0.22s;"><rect x="587" y="80" width="100" height="50" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="637" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Independent</text><text x="637" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Enrichment</text></g>
+            <line class="flow-arrow" x1="689" y1="105" x2="707" y2="105" stroke="#10b981" stroke-width="1.5" marker-end="url(#sarr2)"/>
+            <g class="flow-node" style="animation-delay:0.34s;"><rect x="709" y="80" width="100" height="50" rx="8" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="759" y="103" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Collateral</text><text x="759" y="117" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Basket Data</text></g>
+            <line class="flow-arrow" x1="811" y1="105" x2="829" y2="105" stroke="#10b981" stroke-width="1.5" marker-end="url(#sarr2)"/>
+            <g class="flow-node" style="animation-delay:0.46s;"><rect x="831" y="80" width="30" height="50" rx="6" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="846" y="107" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700">TR</text></g>
+
+            <!-- TR Reconciliation box -->
+            <g class="flow-node" style="animation-delay:0.6s;">
+              <rect x="300" y="230" width="280" height="70" rx="12" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="440" y="258" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700">TR — UTI Pair-off &amp; Reconciliation</text>
+              <text x="440" y="278" text-anchor="middle" fill="#94a3b8" font-size="10">Collateral ISIN, haircut, rate, principal matched</text>
+              <text x="440" y="293" text-anchor="middle" fill="#94a3b8" font-size="10">Breaks flagged to both counterparties</text>
+            </g>
+            <line x1="406" y1="132" x2="390" y2="230" stroke="rgba(99,102,241,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="831" y1="132" x2="580" y2="230" stroke="rgba(16,185,129,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+
+            <!-- ESMA -->
+            <g class="flow-node" style="animation-delay:0.75s;">
+              <rect x="350" y="330" width="180" height="50" rx="10" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/>
+              <text x="440" y="353" text-anchor="middle" fill="#f87171" font-size="11" font-weight="700">ESMA Supervision</text>
+              <text x="440" y="368" text-anchor="middle" fill="#94a3b8" font-size="9">Market monitoring &amp; systemic risk analysis</text>
+            </g>
+            <line x1="440" y1="302" x2="440" y2="328" stroke="rgba(239,68,68,0.4)" stroke-width="1" stroke-dasharray="4,3"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges &amp; Pitfalls</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 Collateral Data Sourcing</h4><p>SFTR requires ISIN-level collateral data for every repo — including when collateral baskets change through substitutions. Sourcing this from custodians and triparty agents (e.g., Euroclear, Clearstream) in a T+1 timeframe is a major operational challenge.</p></div>
+          <div class="info-card warning"><h4>⚠️ Open Repos — Daily Reporting</h4><p>Open-ended repos (overnight, callable, demand) roll daily. Every daily roll must be reported with updated economics. High-volume repo desks can generate tens of thousands of reports per day.</p></div>
+          <div class="info-card warning"><h4>⚠️ UTI Agreement for SFTs</h4><p>Unlike derivatives where ISDA documentation helps standardise UTI generation, repos often use different systems (voice brokerage, triparty platforms, electronic venues). Getting both sides to agree on the same UTI is harder.</p></div>
+          <div class="info-card"><h4>📌 Reuse Reporting</h4><p>Reporting collateral reuse (rehypothecation) requires firms to track the full collateral chain — which securities received as collateral have been on-lent. This requires integration across securities finance, custody, and collateral management systems.</p></div>
+          <div class="info-card"><h4>📌 Triparty Agents</h4><p>Many repos use triparty agents (Euroclear, Clearstream, BNY Mellon) to manage collateral. These agents can submit collateral data on behalf of clients, but the legal reporting obligation remains with the counterparty — coordination is essential.</p></div>
+          <div class="info-card success"><h4>✅ ISO 20022 from Day 1</h4><p>SFTR adopted ISO 20022 XML from inception (unlike EMIR which only adopted it with REFIT in 2024). This means firms with SFTR experience have an advantage for EMIR REFIT XML implementation.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">SFTR at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Full Name</div><div class="quick-ref-value">Securities Financing Transactions Regulation</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">EU Regulation 2015/2365</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">ESMA + national NCAs</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+1 (next business day)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Double-sided (both counterparties)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Number of Fields</div><div class="quick-ref-value">155</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Format</div><div class="quick-ref-value">ISO 20022 XML (from inception)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Covered Instruments</div><div class="quick-ref-value">Repos, Reverse Repos, Sec Lending, Buy-Sell Backs, Margin Lending</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Unique Fields</div><div class="quick-ref-value">Collateral ISIN, haircut, repo rate, reuse data, day count</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repositories</div><div class="quick-ref-value">DTCC, Regis-TR, UnaVista, ICE TVEL, KDPW</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Phase-in</div><div class="quick-ref-value">Banks (Apr 2020) → CCPs → Funds → NFCs (Jan 2021)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Difference</div><div class="quick-ref-value">Collateral-level reporting; daily updates for open repos</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="emir.html" class="btn btn-outline">← EMIR</a>
+          <a href="finfrag.html" class="btn btn-primary">→ FinfraG</a>
+          <a href="reconciliation.html" class="btn btn-outline">⚖️ Reconciliation</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Repositories</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

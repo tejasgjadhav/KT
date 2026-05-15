@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T&T Regulatory Reporting — Complete Guide | AxiomSL Nasdaq</title>
+  <meta name="description" content="The complete educational guide to global Trade & Transaction Regulatory Reporting. EMIR, MiFID II, SFTR, Dodd-Frank, ASIC, MAS, HKMA, JFSA, FinfraG, REMIT, CFTC — built for AxiomSL T&T teams." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- Reading Progress -->
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+
+<!-- ============================================================ NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-brand">
+    <div class="brand-icon">📊</div>
+    <span>T&amp;T Reporting</span>
+  </a>
+
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="pages/emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="pages/emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="pages/mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="pages/sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="pages/finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="pages/remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="pages/dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="pages/cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="pages/asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="pages/mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="pages/hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="pages/jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item"><a href="pages/repositories.html" class="nav-link">Repositories</a></li>
+
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="pages/eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="pages/reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="pages/workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item">
+      <span class="nav-link">Tools <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="pages/axiomsl.html">🏛️ AxiomSL Platform</a></li>
+        <li class="dropdown-item"><a href="pages/glossary.html">📖 Glossary</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item"><a href="pages/glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+
+  <div class="nav-end">
+    <a href="pages/glossary.html" class="nav-btn">📖 Glossary</a>
+  </div>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section">
+    <h5>Main</h5>
+    <a href="index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="pages/repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="pages/glossary.html" class="mobile-nav-link">📖 Glossary</a>
+    <a href="pages/axiomsl.html" class="mobile-nav-link">🏛️ AxiomSL Platform</a>
+  </div>
+  <div class="mobile-nav-section">
+    <h5>EU Regimes</h5>
+    <a href="pages/emir.html" class="mobile-nav-link">🇪🇺 EMIR</a>
+    <a href="pages/emir-refit.html" class="mobile-nav-link">🇪🇺 EMIR REFIT</a>
+    <a href="pages/mifid2.html" class="mobile-nav-link">🇪🇺 MiFID II</a>
+    <a href="pages/sftr.html" class="mobile-nav-link">🇪🇺 SFTR</a>
+    <a href="pages/finfrag.html" class="mobile-nav-link">🇨🇭 FinfraG</a>
+    <a href="pages/remit.html" class="mobile-nav-link">🇪🇺 REMIT</a>
+  </div>
+  <div class="mobile-nav-section">
+    <h5>US Regimes</h5>
+    <a href="pages/dodd-frank.html" class="mobile-nav-link">🇺🇸 Dodd-Frank</a>
+    <a href="pages/cftc.html" class="mobile-nav-link">🇺🇸 CFTC</a>
+  </div>
+  <div class="mobile-nav-section">
+    <h5>APAC Regimes</h5>
+    <a href="pages/asic.html" class="mobile-nav-link">🇦🇺 ASIC</a>
+    <a href="pages/mas.html" class="mobile-nav-link">🇸🇬 MAS</a>
+    <a href="pages/hkma.html" class="mobile-nav-link">🇭🇰 HKMA</a>
+    <a href="pages/jfsa.html" class="mobile-nav-link">🇯🇵 JFSA</a>
+  </div>
+</div>
+
+<!-- ============================================================ HERO -->
+<section class="hero" style="min-height:100vh;">
+  <canvas id="particle-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span>🏛️</span>
+      <span>AxiomSL · Nasdaq Regulatory Reporting · T&amp;T Team</span>
+    </div>
+    <h1 class="hero-title">
+      The Complete Guide to<br/>
+      <span class="gradient-text">Global Trade &amp; Transaction<br/>Regulatory Reporting</span>
+    </h1>
+    <p class="hero-subtitle">
+      From first principles to production workflows — the definitive educational reference for every regulation, data field, trade repository, and reporting framework. Built for AxiomSL T&amp;T teams.
+    </p>
+    <div class="hero-actions">
+      <a href="#landscape" class="btn btn-primary btn-lg">🌍 Explore the Landscape</a>
+      <a href="pages/glossary.html" class="btn btn-outline btn-lg">📖 Glossary</a>
+      <a href="pages/workflow.html" class="btn btn-outline btn-lg">🔄 Workflow Diagrams</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stat-item animate-on-scroll">
+      <div class="stat-number" data-count="12" data-suffix="+">12+</div>
+      <div class="stat-label">Regulations</div>
+    </div>
+    <div class="stat-item animate-on-scroll animate-delay-1">
+      <div class="stat-number" data-count="15" data-suffix="+">15+</div>
+      <div class="stat-label">Jurisdictions</div>
+    </div>
+    <div class="stat-item animate-on-scroll animate-delay-2">
+      <div class="stat-number" data-count="10" data-suffix="+">10+</div>
+      <div class="stat-label">Trade Repositories</div>
+    </div>
+    <div class="stat-item animate-on-scroll animate-delay-3">
+      <div class="stat-number" data-count="200" data-suffix="+">200+</div>
+      <div class="stat-label">Data Fields Covered</div>
+    </div>
+    <div class="stat-item animate-on-scroll animate-delay-4">
+      <div class="stat-number" data-count="50" data-suffix="+">50+</div>
+      <div class="stat-label">Glossary Terms</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ WHAT IS TRADE REPORTING -->
+<section class="section" id="what-is">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">The Basics</div>
+      <h2 class="section-title">What is Trade &amp; Transaction Reporting?</h2>
+      <p class="section-desc">A beginner-friendly introduction to why every financial trade leaves a regulatory paper trail.</p>
+    </div>
+
+    <div class="grid-2 animate-on-scroll">
+      <div>
+        <p style="color:var(--text-secondary);font-size:1rem;line-height:1.85;margin-bottom:1.25rem;">
+          Imagine every time you buy or sell something at a market, a government inspector requires you to file a form describing exactly what you traded, with whom, for how much, and when. That's essentially what Trade &amp; Transaction (T&amp;T) Regulatory Reporting is — but for financial markets.
+        </p>
+        <p style="color:var(--text-secondary);font-size:1rem;line-height:1.85;margin-bottom:1.25rem;">
+          In the financial world, instruments like interest rate swaps, foreign exchange contracts, bonds, and equity derivatives are traded between banks, hedge funds, corporations, and other institutions — often in enormous volumes, sometimes worth trillions of dollars per day. For much of history, regulators had limited visibility into who held what positions, creating dangerous blind spots.
+        </p>
+        <p style="color:var(--text-secondary);font-size:1rem;line-height:1.85;margin-bottom:1.25rem;">
+          T&amp;T reporting mandates that details of these trades be submitted to designated <strong style="color:var(--text-primary);">Trade Repositories (TRs)</strong> or <strong style="color:var(--text-primary);">Swap Data Repositories (SDRs)</strong> — centralized databases where regulators can query and monitor market activity. This data enables regulators to detect systemic risk, identify market abuse, and ensure financial stability.
+        </p>
+        <div class="callout tip">
+          <div class="callout-title">💡 The Analogy</div>
+          <p>Think of a Trade Repository like the land registry office for property. Every house sale must be registered. Similarly, every derivative trade must be "registered" with a TR so regulators always know who owns what.</p>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:1rem;">
+          <h3 style="font-size:1rem;font-weight:700;color:var(--text-primary);margin-bottom:1rem;">🔑 Key Concepts at a Glance</h3>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+              <span style="background:rgba(99,102,241,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.8rem;font-weight:700;color:#818cf8;flex-shrink:0;">TR</span>
+              <span style="font-size:0.9rem;color:var(--text-secondary);">Trade Repository — central database where trade reports are stored (e.g., DTCC, Regis-TR)</span>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+              <span style="background:rgba(245,158,11,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.8rem;font-weight:700;color:#fbbf24;flex-shrink:0;">UTI</span>
+              <span style="font-size:0.9rem;color:var(--text-secondary);">Unique Trade Identifier — like a serial number for a trade. Both counterparties must agree on it.</span>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+              <span style="background:rgba(16,185,129,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.8rem;font-weight:700;color:#34d399;flex-shrink:0;">LEI</span>
+              <span style="font-size:0.9rem;color:var(--text-secondary);">Legal Entity Identifier — a 20-character code identifying a legal entity (like a company ID for regulators)</span>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+              <span style="background:rgba(239,68,68,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.8rem;font-weight:700;color:#f87171;flex-shrink:0;">T+1</span>
+              <span style="font-size:0.9rem;color:var(--text-secondary);">Reporting deadline — most regimes require reports by the next business day after trade execution</span>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:flex-start;">
+              <span style="background:rgba(139,92,246,0.15);border-radius:6px;padding:0.3rem 0.5rem;font-size:0.8rem;font-weight:700;color:#a78bfa;flex-shrink:0;">NFC</span>
+              <span style="font-size:0.9rem;color:var(--text-secondary);">Non-Financial Counterparty — corporations not in the financial industry (airlines, manufacturers, etc.)</span>
+            </div>
+          </div>
+        </div>
+        <div class="info-card success">
+          <h4>📌 Who Reports?</h4>
+          <p>Financial Counterparties (banks, broker-dealers, asset managers, insurers) are the primary reporters. Non-Financial Counterparties (corporations) may also need to report depending on their hedging volumes and jurisdiction-specific thresholds.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ WHY DOES IT EXIST -->
+<section class="section" id="why" style="background:var(--bg-secondary);">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Historical Context</div>
+      <h2 class="section-title">Why Does Trade Reporting Exist?</h2>
+      <p class="section-desc">The 2008 Global Financial Crisis changed everything. Here's the story.</p>
+    </div>
+
+    <div class="grid-2 animate-on-scroll">
+      <div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot" style="font-size:0.7rem;">2007</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2007 — The Build-Up</div>
+              <div class="timeline-title">Subprime Mortgage Crisis Begins</div>
+              <div class="timeline-desc">US housing market begins collapsing. Banks held enormous exposures through complex derivative instruments (CDOs, CDS) but regulators had no visibility into the web of interconnected obligations.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot gold" style="font-size:0.7rem;">2008</div>
+            <div class="timeline-body">
+              <div class="timeline-date">September 2008 — The Crash</div>
+              <div class="timeline-title">Lehman Brothers Collapses</div>
+              <div class="timeline-desc">Lehman's $600 billion bankruptcy triggers a global financial panic. No one knew exactly who owed what to whom — the OTC derivatives market was completely opaque. AIG alone had $440 billion in credit default swaps.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot purple" style="font-size:0.7rem;">2009</div>
+            <div class="timeline-body">
+              <div class="timeline-date">September 2009 — G20 Pittsburgh Summit</div>
+              <div class="timeline-title">Global Agreement: Mandate Reporting</div>
+              <div class="timeline-desc">G20 leaders agree that all standardized OTC derivative contracts should be traded on exchanges or electronic platforms, cleared through CCPs, and reported to Trade Repositories. This becomes the foundation for every T&T regulation.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot green" style="font-size:0.7rem;">2010+</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2010 Onward — Legislation Wave</div>
+              <div class="timeline-title">Dodd-Frank, EMIR, MiFID II, SFTR…</div>
+              <div class="timeline-desc">The US passes Dodd-Frank (2010). The EU enacts EMIR (2012). Japan, Australia, Singapore, Hong Kong follow. A global wave of derivative reporting regulations begins.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:1.25rem;">
+          <h3 style="font-size:1rem;font-weight:700;color:var(--text-primary);margin-bottom:0.75rem;">🎯 The Core Problem Trade Reporting Solves</h3>
+          <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.8;">Before 2008, the OTC derivatives market was a <strong style="color:var(--text-primary);">shadow market</strong> — trades happened bilaterally between counterparties with no central record-keeping. A bank could hold $50 billion of credit risk and their regulator wouldn't know until it was too late.</p>
+          <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.8;margin-top:0.75rem;">Trade reporting creates a <strong style="color:var(--text-primary);">regulatory ledger</strong> that gives authorities real-time visibility into:</p>
+          <ul style="font-size:0.9rem;color:var(--text-secondary);line-height:2;margin-top:0.5rem;">
+            <li>Total market exposure per counterparty</li>
+            <li>Concentration risks in specific instruments</li>
+            <li>Cross-border interconnectedness</li>
+            <li>Market manipulation and insider trading signals</li>
+            <li>Systemic risk build-up across the financial system</li>
+          </ul>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ The Scale of the OTC Market</div>
+          <p>The global OTC derivatives market has a notional value exceeding <strong>$700 trillion</strong> — roughly 8x global GDP. Without reporting mandates, regulators would be flying completely blind.</p>
+        </div>
+        <div class="info-card">
+          <h4>🏛️ Regulatory Goals</h4>
+          <p>T&T regulations have three main objectives: <strong>Transparency</strong> (see market positions), <strong>Stability</strong> (detect systemic risk), and <strong>Integrity</strong> (detect market abuse and manipulation).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ LANDSCAPE -->
+<section class="section" id="landscape">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Global Overview</div>
+      <h2 class="section-title">The Global Regulatory Landscape</h2>
+      <p class="section-desc">Every major financial jurisdiction now has its own reporting regime. Here's your complete map.</p>
+    </div>
+
+    <!-- EU Region -->
+    <div class="region-header animate-on-scroll">
+      <span class="badge badge-eu">🇪🇺 European Union &amp; Europe</span>
+      <div class="region-line"></div>
+    </div>
+    <div class="card-grid card-grid-3 animate-on-scroll" style="margin-bottom:2.5rem;">
+      <a href="pages/emir.html" class="regime-card" data-region="eu">
+        <span class="regime-flag">🇪🇺</span>
+        <div class="regime-name">EMIR</div>
+        <div class="regime-desc">European Market Infrastructure Regulation. Mandatory OTC derivative reporting to authorized Trade Repositories for all EU counterparties.</div>
+        <div class="regime-year">📅 Live Since: 2014 | Regulator: ESMA</div>
+      </a>
+      <a href="pages/emir-refit.html" class="regime-card" data-region="eu">
+        <span class="regime-flag">🇪🇺</span>
+        <div class="regime-name">EMIR REFIT</div>
+        <div class="regime-desc">Major overhaul of EMIR with ISO 20022 XML format, 203 reportable fields, new action types, and mandatory UPI from April 2024.</div>
+        <div class="regime-year">📅 Live Since: April 2024 | Regulator: ESMA</div>
+      </a>
+      <a href="pages/mifid2.html" class="regime-card" data-region="eu">
+        <span class="regime-flag">🇪🇺</span>
+        <div class="regime-name">MiFID II</div>
+        <div class="regime-desc">Markets in Financial Instruments Directive II. Transaction reporting via ARMs to NCAs covering equities, bonds, derivatives, and ETFs.</div>
+        <div class="regime-year">📅 Live Since: 2018 | Regulator: ESMA / NCAs</div>
+      </a>
+      <a href="pages/sftr.html" class="regime-card" data-region="eu">
+        <span class="regime-flag">🇪🇺</span>
+        <div class="regime-name">SFTR</div>
+        <div class="regime-desc">Securities Financing Transactions Regulation. Covers repos, reverse repos, securities lending, buy-sell backs, and margin lending.</div>
+        <div class="regime-year">📅 Live Since: 2020 | Regulator: ESMA</div>
+      </a>
+      <a href="pages/finfrag.html" class="regime-card" data-region="swiss">
+        <span class="regime-flag">🇨🇭</span>
+        <div class="regime-name">FinfraG</div>
+        <div class="regime-desc">Swiss Financial Market Infrastructure Act — Switzerland's equivalent of EMIR for OTC derivative reporting under FINMA oversight.</div>
+        <div class="regime-year">📅 Live Since: 2016 | Regulator: FINMA</div>
+      </a>
+      <a href="pages/remit.html" class="regime-card" data-region="energy">
+        <span class="regime-flag">⚡</span>
+        <div class="regime-name">REMIT</div>
+        <div class="regime-desc">Regulation on Energy Market Integrity and Transparency. EU energy derivatives (electricity, gas, LNG) reported to ACER via Trayport and others.</div>
+        <div class="regime-year">📅 Live Since: 2015 | Regulator: ACER</div>
+      </a>
+    </div>
+
+    <!-- US Region -->
+    <div class="region-header animate-on-scroll">
+      <span class="badge badge-us">🇺🇸 United States</span>
+      <div class="region-line"></div>
+    </div>
+    <div class="card-grid card-grid-3 animate-on-scroll" style="margin-bottom:2.5rem;">
+      <a href="pages/dodd-frank.html" class="regime-card" data-region="us">
+        <span class="regime-flag">🇺🇸</span>
+        <div class="regime-name">Dodd-Frank</div>
+        <div class="regime-desc">Dodd-Frank Wall Street Reform Act Title VII. OTC derivative reform requiring reporting to SDRs under CFTC and SEC joint oversight.</div>
+        <div class="regime-year">📅 Live Since: 2012 | Regulator: CFTC / SEC</div>
+      </a>
+      <a href="pages/cftc.html" class="regime-card" data-region="us">
+        <span class="regime-flag">🇺🇸</span>
+        <div class="regime-name">CFTC</div>
+        <div class="regime-desc">Commodity Futures Trading Commission rules for swap reporting (Parts 43, 45, 46), real-time public reporting, and large trader reporting.</div>
+        <div class="regime-year">📅 Rewrite: 2022 | Regulator: CFTC</div>
+      </a>
+    </div>
+
+    <!-- APAC Region -->
+    <div class="region-header animate-on-scroll">
+      <span class="badge badge-apac">🌏 Asia-Pacific</span>
+      <div class="region-line"></div>
+    </div>
+    <div class="card-grid card-grid-4 animate-on-scroll">
+      <a href="pages/asic.html" class="regime-card" data-region="apac">
+        <span class="regime-flag">🇦🇺</span>
+        <div class="regime-name">ASIC</div>
+        <div class="regime-desc">Australian Securities and Investments Commission Derivative Transaction Rules for OTC derivative reporting.</div>
+        <div class="regime-year">📅 Since: 2013 | Rewrite: 2024</div>
+      </a>
+      <a href="pages/mas.html" class="regime-card" data-region="apac">
+        <span class="regime-flag">🇸🇬</span>
+        <div class="regime-name">MAS</div>
+        <div class="regime-desc">Monetary Authority of Singapore OTC derivative reporting under the Securities and Futures Act.</div>
+        <div class="regime-year">📅 Since: 2014 | MAS Rewrite: 2024</div>
+      </a>
+      <a href="pages/hkma.html" class="regime-card" data-region="apac">
+        <span class="regime-flag">🇭🇰</span>
+        <div class="regime-name">HKMA</div>
+        <div class="regime-desc">Hong Kong Monetary Authority OTC Derivatives Reporting and Record Keeping Rules for Authorized Institutions.</div>
+        <div class="regime-year">📅 Since: 2015 | Rewrite: 2024</div>
+      </a>
+      <a href="pages/jfsa.html" class="regime-card" data-region="apac">
+        <span class="regime-flag">🇯🇵</span>
+        <div class="regime-name">JFSA</div>
+        <div class="regime-desc">Japan Financial Services Agency OTC derivative reporting under FIEA to the Japan Financial Trade Association (JFTA).</div>
+        <div class="regime-year">📅 Since: 2012 | Rewrite: 2024</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ REPOSITORIES QUICK REF -->
+<section class="section" id="repositories" style="background:var(--bg-secondary);">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Infrastructure</div>
+      <h2 class="section-title">Regime → Repository Mapping</h2>
+      <p class="section-desc">Which Trade Repository accepts reports for which regime? A quick reference.</p>
+    </div>
+
+    <div class="table-wrap animate-on-scroll sticky-header">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Trade Repository</th>
+            <th>EMIR / REFIT</th>
+            <th>MiFID II</th>
+            <th>SFTR</th>
+            <th>Dodd-Frank / CFTC</th>
+            <th>ASIC</th>
+            <th>MAS</th>
+            <th>HKMA</th>
+            <th>JFSA</th>
+            <th>FinfraG</th>
+            <th>REMIT</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🏦 DTCC GTR</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 Regis-TR</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 UnaVista (LSEG)</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span> ARM/APA</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 KDPW</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 ICE TVEL</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 Bloomberg SDR</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 CMESDR</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 SIX-TR</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+          <tr>
+            <td>🏦 Trayport</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>🏦 Trax (MarketAxess)</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="check">✓</span> ARM</td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+            <td><span class="cross">—</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;">✓ = accepted · — = not applicable · ARM = Approved Reporting Mechanism · APA = Approved Publication Arrangement</p>
+    <div style="margin-top:1.5rem;text-align:center;">
+      <a href="pages/repositories.html" class="btn btn-outline">View Full Repository Guide →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FRAMEWORKS SECTION -->
+<section class="section" id="frameworks">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Core Frameworks</div>
+      <h2 class="section-title">Understanding the Reporting Framework</h2>
+      <p class="section-desc">Beyond just knowing the rules — how do trades actually get reported? Explore the three key operational frameworks.</p>
+    </div>
+
+    <div class="card-grid card-grid-3 animate-on-scroll">
+      <a href="pages/eligibility.html" class="regime-card" data-region="global" style="--region-color:var(--accent-indigo);">
+        <span class="regime-flag">🔍</span>
+        <div class="regime-name">Eligibility Framework</div>
+        <div class="regime-desc">How does a firm determine if a trade needs to be reported? Decision trees, counterparty types, thresholds, in-scope vs out-of-scope, NFC+ vs NFC-.</div>
+        <div class="regime-year">Essential for: System configuration, data mapping</div>
+      </a>
+      <a href="pages/reconciliation.html" class="regime-card" data-region="global" style="--region-color:var(--accent-purple);">
+        <span class="regime-flag">⚖️</span>
+        <div class="regime-name">Reconciliation</div>
+        <div class="regime-desc">UTI matching, pair-off reconciliation, tolerance rules, break analysis. How TRs compare the two sides of a trade and flag mismatches.</div>
+        <div class="regime-year">Essential for: Operations, exception management</div>
+      </a>
+      <a href="pages/workflow.html" class="regime-card" data-region="global" style="--region-color:var(--accent-teal);">
+        <span class="regime-flag">🔄</span>
+        <div class="regime-name">End-to-End Workflow</div>
+        <div class="regime-desc">Full trade lifecycle from execution to regulatory submission. Data flow diagrams, system architecture, and the role of the AxiomSL platform.</div>
+        <div class="regime-year">Essential for: BAs, architects, operations</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ AXIOMSL PROMO -->
+<section class="section" id="platform" style="background:var(--bg-secondary);">
+  <div class="section-inner">
+    <div style="background:linear-gradient(135deg,rgba(99,102,241,0.10),rgba(139,92,246,0.10));border:1px solid var(--border-accent);border-radius:var(--card-radius);padding:3rem;text-align:center;" class="animate-on-scroll">
+      <div style="font-size:2.5rem;margin-bottom:1rem;">🏛️</div>
+      <h2 style="font-size:1.8rem;font-weight:800;margin-bottom:0.75rem;">AxiomSL — Nasdaq Regulatory Reporting Platform</h2>
+      <p style="color:var(--text-secondary);max-width:640px;margin:0 auto 2rem;font-size:1rem;line-height:1.8;">AxiomSL (now Nasdaq Regulatory Reporting) is the leading regulatory reporting platform used by major financial institutions worldwide. The T&T module handles all reporting regimes — from data ingestion to TR submission — in a single, configurable platform.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;">
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">📥 Data Ingestion</div>
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">🗺️ Field Mapping</div>
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">✨ Data Enrichment</div>
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">✅ Validation</div>
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">📤 TR Submission</div>
+        <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:10px;padding:0.75rem 1.25rem;font-size:0.85rem;font-weight:600;">🔁 Reconciliation</div>
+      </div>
+      <a href="pages/axiomsl.html" class="btn btn-primary btn-lg">Learn About the Platform →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:0.6rem;font-size:1.1rem;font-weight:800;">
+        <span style="background:var(--grad-indigo);border-radius:8px;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;">📊</span>
+        T&amp;T Reporting Guide
+      </div>
+      <p>The definitive educational reference for global Trade &amp; Transaction Regulatory Reporting. Built for AxiomSL / Nasdaq T&amp;T teams.</p>
+    </div>
+    <div class="footer-col">
+      <h4>EU Regimes</h4>
+      <ul>
+        <li><a href="pages/emir.html">EMIR</a></li>
+        <li><a href="pages/emir-refit.html">EMIR REFIT</a></li>
+        <li><a href="pages/mifid2.html">MiFID II</a></li>
+        <li><a href="pages/sftr.html">SFTR</a></li>
+        <li><a href="pages/finfrag.html">FinfraG</a></li>
+        <li><a href="pages/remit.html">REMIT</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>US &amp; APAC</h4>
+      <ul>
+        <li><a href="pages/dodd-frank.html">Dodd-Frank</a></li>
+        <li><a href="pages/cftc.html">CFTC</a></li>
+        <li><a href="pages/asic.html">ASIC</a></li>
+        <li><a href="pages/mas.html">MAS</a></li>
+        <li><a href="pages/hkma.html">HKMA</a></li>
+        <li><a href="pages/jfsa.html">JFSA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="pages/repositories.html">Trade Repositories</a></li>
+        <li><a href="pages/eligibility.html">Eligibility Framework</a></li>
+        <li><a href="pages/reconciliation.html">Reconciliation</a></li>
+        <li><a href="pages/workflow.html">Workflow Diagrams</a></li>
+        <li><a href="pages/axiomsl.html">AxiomSL Platform</a></li>
+        <li><a href="pages/glossary.html">Glossary</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 T&amp;T Regulatory Reporting Guide · Built for AxiomSL / Nasdaq T&amp;T Teams</span>
+    <span>Educational Reference Only — Not Legal Advice</span>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;" title="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

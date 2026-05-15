@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AxiomSL / Nasdaq Platform | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <span class="current">AxiomSL Platform</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">⚙️</span>
+      <span class="badge badge-live">● Nasdaq Regulatory Reporting</span>
+    </div>
+    <h1 class="page-hero-title">AxiomSL <span class="highlight">Platform</span></h1>
+    <p class="page-hero-subtitle">Understanding the technology that powers T&T reporting — what it is, how it works, and what a BA does on it every day</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num">12+</span><span class="stat-label">Regime Modules</span></div>
+      <div class="hero-stat"><span class="stat-num">TNT</span><span class="stat-label">Reporting Project</span></div>
+      <div class="hero-stat"><span class="stat-num">No-Code</span><span class="stat-label">Config Platform</span></div>
+      <div class="hero-stat"><span class="stat-num">Nasdaq</span><span class="stat-label">Parent Company</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="page-content">
+
+  <!-- What is AxiomSL -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Overview</div>
+    <h2 class="section-title">What is AxiomSL?</h2>
+    <div class="content-grid-2">
+      <div>
+        <p><strong>AxiomSL</strong> (now officially <strong>Nasdaq Regulatory Reporting</strong> following Nasdaq's acquisition in 2021) is a regulatory reporting and risk data management platform used by banks, asset managers, insurers, and other financial institutions globally.</p>
+        <p>AxiomSL specialises in helping large financial firms comply with complex, multi-jurisdictional regulatory reporting requirements. Its <strong>ControllerView®</strong> platform is a no-code/low-code data lineage and transformation engine — rather than writing traditional programming code, analysts configure data flows, transformations, and validations through a graphical interface.</p>
+        <p>The T&T (Trade &amp; Transaction) Reporting team at Nasdaq uses AxiomSL to build and maintain the <strong>TNT_REPORTING</strong> solution — the product sold to financial institutions needing to comply with EMIR, MiFID II, Dodd-Frank, SFTR, and all other major derivative reporting regimes.</p>
+      </div>
+      <div class="info-card">
+        <h4>🏢 AxiomSL at a Glance</h4>
+        <ul class="info-list">
+          <li><strong>Founded:</strong> 1991, New York</li>
+          <li><strong>Acquired by Nasdaq:</strong> 2021</li>
+          <li><strong>Platform:</strong> ControllerView®</li>
+          <li><strong>Primary Use:</strong> Regulatory reporting, risk aggregation</li>
+          <li><strong>Clients:</strong> Tier 1 banks, asset managers, CCPs</li>
+          <li><strong>T&T Product:</strong> TNT_REPORTING project</li>
+          <li><strong>Delivery:</strong> SaaS (cloud) and on-premise</li>
+          <li><strong>Core strength:</strong> Multi-regime, multi-jurisdiction, data lineage</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout callout-info">
+      <strong>Why banks choose AxiomSL:</strong> Rather than building a custom reporting system in-house (very expensive, slow to adapt to regulatory changes), banks buy AxiomSL's pre-built solution and configure it to their data. When regulations change (like EMIR REFIT in 2024), AxiomSL updates the product and banks receive the changes via upgrade — much cheaper than rewriting internal systems.
+    </div>
+  </section>
+
+  <!-- The ControllerView Platform -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Technology</div>
+    <h2 class="section-title">How ControllerView® Works</h2>
+    <p>ControllerView is AxiomSL's proprietary platform. Here's how to think about it as a BA:</p>
+
+    <div class="content-grid-3">
+      <div class="regime-card">
+        <div class="regime-card-icon">📥</div>
+        <h4>Data Ingestion Layer</h4>
+        <p>Raw trade data arrives from client systems (Murex, Calypso, Bloomberg) via flat files (CSV, XML) or database connections. AxiomSL ingests this data into its internal data store.</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">🗺️</div>
+        <h4>Mapping Layer</h4>
+        <p>Client field names are mapped to AxiomSL's internal standard model. E.g., a client may call a field "TRADE_NOM" while AxiomSL calls it "notionalAmount". Mapping tables define these translations.</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">⚗️</div>
+        <h4>Enrichment Layer</h4>
+        <p>Missing or derived fields are populated: LEI lookups from GLEIF, UTI generation logic, product classification via ISDA taxonomy, reference data from internal or external sources.</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">✅</div>
+        <h4>Validation Layer</h4>
+        <p>Business rules and schema validations are applied per regime. Invalid records are flagged with error codes and sent to an exceptions queue for operations teams to review and fix.</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">📤</div>
+        <h4>Output / Submission Layer</h4>
+        <p>Validated records are formatted per regime (ISO 20022 XML for EMIR REFIT, CSV for others) and transmitted to TRs via SFTP or API. ACK/NACK responses are captured and processed.</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">📊</div>
+        <h4>Reporting &amp; Audit Layer</h4>
+        <p>Full audit trail of every report submitted. Dashboard of submission status, break reports, exception counts. Data lineage shows exactly how each output field was derived from source data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TNT_REPORTING Project Structure -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Project Structure</div>
+    <h2 class="section-title">TNT_REPORTING Project — Folder by Folder</h2>
+    <p>The <strong>TNT_REPORTING</strong> project in AxiomSL is the master container for all T&T reporting modules. Here's what each folder does:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr><th>Folder Name</th><th>Regime</th><th>What It Contains</th><th>Key Repository</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>APA</code></td>
+          <td>MiFID II — APA</td>
+          <td>Post-trade transparency reporting logic. Formats trade prices for publication via Approved Publication Arrangements.</td>
+          <td>Multiple APAs (UnaVista, Bloomberg)</td>
+        </tr>
+        <tr>
+          <td><code>ASIC</code></td>
+          <td>ASIC (Australia)</td>
+          <td>ASIC OTC derivative reporting rules and field mappings for Australian entities.</td>
+          <td>DTCC</td>
+        </tr>
+        <tr>
+          <td><code>CFTC</code></td>
+          <td>CFTC (US)</td>
+          <td>CFTC swap reporting rules including Part 43/45/46. Real-time and regulatory reporting.</td>
+          <td>SDRs (DTCC DDR, CME SDR)</td>
+        </tr>
+        <tr>
+          <td><code>DF (Dodd-Frank)</code></td>
+          <td>Dodd-Frank (US)</td>
+          <td>Dodd-Frank OTC derivative reporting. Maps to CMESDR format.</td>
+          <td>CMESDR</td>
+        </tr>
+        <tr>
+          <td><code>EMIR_REFIT</code></td>
+          <td>EMIR REFIT (EU)</td>
+          <td>Updated EMIR reporting with ISO 20022 XML, 203 fields, new action types. Live April 2024.</td>
+          <td>DTCC, Regis-TR, UnaVista, others</td>
+        </tr>
+        <tr>
+          <td><code>EMIR_RTS</code></td>
+          <td>EMIR (pre-REFIT)</td>
+          <td>Legacy EMIR reporting rules (pre-April 2024). Being phased out.</td>
+          <td>DTCC, Regis-TR, UnaVista</td>
+        </tr>
+        <tr>
+          <td><code>Eligibility_Framework</code></td>
+          <td>Cross-regime</td>
+          <td>The central eligibility engine. Determines which regime(s) apply to each trade based on entity, instrument, and jurisdiction rules.</td>
+          <td>N/A (internal routing)</td>
+        </tr>
+        <tr>
+          <td><code>FINFRAG</code></td>
+          <td>FinfraG (Switzerland)</td>
+          <td>Swiss OTC derivative reporting. Routes to SIX-TR or Regis-TR.</td>
+          <td>SIX-TR, Regis-TR</td>
+        </tr>
+        <tr>
+          <td><code>HKMA</code></td>
+          <td>HKMA (Hong Kong)</td>
+          <td>Legacy HKMA reporting format.</td>
+          <td>DTCC</td>
+        </tr>
+        <tr>
+          <td><code>HKMA_DTCC_Rewrite</code></td>
+          <td>HKMA Rewrite</td>
+          <td>Updated HKMA reporting aligned with DTCC's harmonized format.</td>
+          <td>DTCC</td>
+        </tr>
+        <tr>
+          <td><code>JFSA</code></td>
+          <td>JFSA (Japan)</td>
+          <td>Legacy JFSA reporting rules.</td>
+          <td>JFTA / DTCC</td>
+        </tr>
+        <tr>
+          <td><code>JFSA_REWRITE</code></td>
+          <td>JFSA Rewrite</td>
+          <td>Updated JFSA reporting with new technical standards.</td>
+          <td>JFTA</td>
+        </tr>
+        <tr>
+          <td><code>MAS_DTCC_Harmonized</code></td>
+          <td>MAS (Singapore)</td>
+          <td>MAS OTC derivative reporting in DTCC's harmonized global format.</td>
+          <td>DTCC</td>
+        </tr>
+        <tr>
+          <td><code>MAS_DTCC_Rewrite</code></td>
+          <td>MAS Rewrite</td>
+          <td>Updated MAS reporting with revised Singapore Monetary Authority rules.</td>
+          <td>DTCC</td>
+        </tr>
+        <tr>
+          <td><code>MiFIDII</code></td>
+          <td>MiFID II Transaction Reporting</td>
+          <td>Article 26 transaction reporting via ARMs to NCAs. 65 fields. Single-sided.</td>
+          <td>UnaVista (ARM), Trax (ARM)</td>
+        </tr>
+        <tr>
+          <td><code>REMIT</code></td>
+          <td>REMIT (EU Energy)</td>
+          <td>Wholesale energy contract reporting. Routes to Trayport RRM for ACER submission.</td>
+          <td>Trayport</td>
+        </tr>
+        <tr>
+          <td><code>Reconciliation_Framework</code></td>
+          <td>Cross-regime</td>
+          <td>Processes reconciliation feedback from TRs. Identifies breaks, tracks unpaired trades, triggers correction workflows.</td>
+          <td>N/A (internal)</td>
+        </tr>
+        <tr>
+          <td><code>SFTR</code></td>
+          <td>SFTR (EU)</td>
+          <td>Securities Financing Transaction reporting. Repos, securities lending, buy-sell backs. 155 fields.</td>
+          <td>DTCC, Regis-TR, UnaVista</td>
+        </tr>
+        <tr>
+          <td><code>TnT_Common</code></td>
+          <td>Cross-regime</td>
+          <td>Shared components used across all regimes: common data models, shared validation rules, LEI lookup utilities, UTI generation logic, shared action type handling.</td>
+          <td>N/A (shared library)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- BA Role -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Your Role</div>
+    <h2 class="section-title">A Day in the Life: BA on the T&T Team</h2>
+    <div class="content-grid-2">
+      <div>
+        <h4>📋 What a BA Does</h4>
+        <p>As a Business Analyst on the AxiomSL T&T team, you are the bridge between:</p>
+        <ul class="feature-list">
+          <li><strong>Regulators / Regulation:</strong> Reading ESMA RTS/ITS, CFTC rules, FCA guidance — understanding what is legally required</li>
+          <li><strong>Clients / Banks:</strong> Understanding their data model, systems, and how their trades should map to reporting fields</li>
+          <li><strong>Developers / Configurators:</strong> Translating regulatory requirements into precise, implementable specifications that the technical team can build in AxiomSL</li>
+          <li><strong>QA / Test Teams:</strong> Defining test scenarios and expected outcomes for UAT</li>
+        </ul>
+      </div>
+      <div>
+        <h4>📝 Typical BA Deliverables</h4>
+        <ul class="feature-list">
+          <li><strong>Field Mapping Specs:</strong> "Field X in EMIR REFIT = source field Y from client's Murex system, derived as follows..."</li>
+          <li><strong>Eligibility Rule Specs:</strong> Decision trees and logic tables for in/out-of-scope determination</li>
+          <li><strong>Validation Rule Specs:</strong> "If asset class = IR and action type = NEWT, then fields A, B, C are mandatory..."</li>
+          <li><strong>Change Impact Analysis:</strong> When ESMA publishes new RTS, what fields change? What logic changes?</li>
+          <li><strong>Test Cases:</strong> Happy path, edge cases, error scenarios for each regime</li>
+          <li><strong>Client Onboarding Docs:</strong> How to map client data to AxiomSL's model</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Spec Document -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">The Spec</div>
+    <h2 class="section-title">Understanding the AxiomSL T&T Spec (v2.4.0.2)</h2>
+    <p>The spec you saw (<strong>AxiomSL_TnT_Reporting_Spec_v2.4.0.2</strong>) is the master specification document for the TNT_REPORTING product. Here's how to navigate it:</p>
+
+    <div class="content-grid-2">
+      <div class="info-card">
+        <h4>📑 Key Sheets in the Spec</h4>
+        <ul class="info-list">
+          <li><strong>Macro Control:</strong> Toggles to enable/disable regimes and features</li>
+          <li><strong>Procedure:</strong> Step-by-step setup and configuration instructions</li>
+          <li><strong>Tab Control:</strong> Lists all regime/repository combinations (the one you saw)</li>
+          <li><strong>Repository Source:</strong> Defines which source data feeds into which regime</li>
+          <li><strong>[Regime] Fields:</strong> One tab per regime showing all reportable fields, their sources, derivation logic, and validation rules</li>
+          <li><strong>Eligibility Rules:</strong> The logic for determining which regime applies</li>
+          <li><strong>Validation Rules:</strong> All business validation rules per regime</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>🎯 How to Read a Field Spec Row</h4>
+        <p>A typical field spec row contains:</p>
+        <ul class="info-list">
+          <li><strong>Field Name:</strong> The regulatory field name (e.g., "Notional Amount")</li>
+          <li><strong>Field Code:</strong> The TR's technical field ID (e.g., "2.47")</li>
+          <li><strong>Source:</strong> Where the data comes from (e.g., "TradeData.notional")</li>
+          <li><strong>Logic:</strong> Any derivation (e.g., "if currency=GBP, convert to EUR using rate X")</li>
+          <li><strong>Validation:</strong> Allowed values, mandatory conditions</li>
+          <li><strong>Notes:</strong> Regime-specific nuances, exceptions</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout callout-warning" style="margin-top:1.5rem;">
+      <strong>Key BA Skill:</strong> Reading regulatory technical standards (RTS/ITS) and translating them into spec rows. A single ESMA RTS article might generate 5-10 spec rows with precise logic conditions. The BA's job is to close the gap between "what the regulator says" and "what the system does."
+    </div>
+  </section>
+
+  <!-- Configuration vs Code -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Platform Concepts</div>
+    <h2 class="section-title">Configuration vs Code in AxiomSL</h2>
+    <div class="content-grid-2">
+      <div class="info-card" style="border-color:rgba(16,185,129,0.4);">
+        <h4>⚙️ Configuration (No Code)</h4>
+        <p>Most T&T reporting logic is built through configuration in AxiomSL's ControllerView GUI:</p>
+        <ul class="feature-list">
+          <li>Data models (defining fields and types)</li>
+          <li>Transformation rules (mapping source → target)</li>
+          <li>Validation rules (conditional logic, mandatory fields)</li>
+          <li>Report templates (output field order and format)</li>
+          <li>Workflow configuration (submission schedules, retries)</li>
+        </ul>
+        <p>BAs write specs; configurators implement them in the GUI — no traditional programming required.</p>
+      </div>
+      <div class="info-card" style="border-color:rgba(245,158,11,0.4);">
+        <h4>💻 Where Code Comes In</h4>
+        <p>Some elements do require scripting or code:</p>
+        <ul class="feature-list">
+          <li>Complex derivation logic (custom AxiomSL scripting language)</li>
+          <li>SFTP/API connectivity (shell scripts, Python utilities)</li>
+          <li>Database queries for reference data lookups</li>
+          <li>Testing frameworks (automated regression tests)</li>
+          <li>XSLT transformations for XML formatting edge cases</li>
+        </ul>
+        <p>BAs typically don't write this code — but understanding it helps when debugging issues with developers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Common BA Tasks -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Practical Guide</div>
+    <h2 class="section-title">Common BA Tasks — Step by Step</h2>
+
+    <div class="stage-block">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>Regulatory Change Analysis (e.g. EMIR REFIT)</h3>
+        <ol style="color:#cbd5e1;line-height:2;padding-left:1.5rem;">
+          <li>Read the new ESMA RTS/ITS (official EU Journal publication)</li>
+          <li>Compare new field list against old field list — identify added, removed, modified fields</li>
+          <li>For each change, document: field name, old logic, new logic, source field, validation rules</li>
+          <li>Produce a Change Impact Assessment document</li>
+          <li>Update the spec document with the new field specs</li>
+          <li>Review spec with the development/configuration team</li>
+          <li>Create test cases for new/changed fields</li>
+          <li>Support UAT with client</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="stage-block">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Client Onboarding — New EMIR REFIT Client</h3>
+        <ol style="color:#cbd5e1;line-height:2;padding-left:1.5rem;">
+          <li>Receive client's data dictionary / data sample from their trading system</li>
+          <li>Map client's fields to AxiomSL's standard model (fill in the mapping template)</li>
+          <li>Identify gaps: which required EMIR fields does the client not provide? Need derivation or enrichment?</li>
+          <li>Document LEI sourcing: where does the client store counterparty LEIs?</li>
+          <li>Document UTI strategy: does the client generate UTIs, or does AxiomSL?</li>
+          <li>Write the client-specific configuration spec</li>
+          <li>Coordinate with dev team to implement the mapping</li>
+          <li>Run test reports against client test data; compare against expected output</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="stage-block">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Investigating a Reconciliation Break</h3>
+        <ol style="color:#cbd5e1;line-height:2;padding-left:1.5rem;">
+          <li>Receive break report from TR (or client ops team flags it)</li>
+          <li>Identify the UTI of the breaking trade</li>
+          <li>Pull both counterparties' reports from the TR for that UTI</li>
+          <li>Compare field by field to identify which field(s) are mismatched</li>
+          <li>Determine root cause: data quality issue, logic bug, or counterparty error?</li>
+          <li>If AxiomSL issue: raise defect with dev team; implement fix; send corrected Modify report</li>
+          <li>If counterparty issue: contact counterparty (via client's ops team); agree on correct value</li>
+          <li>Verify break is resolved in TR's next reconciliation run</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">For You</div>
+    <h2 class="section-title">Tips for a New BA on the T&T Team</h2>
+    <div class="content-grid-2">
+      <div class="challenge-card">
+        <div class="challenge-icon">📚</div>
+        <h4>Start with EMIR</h4>
+        <p>EMIR is the most mature and well-documented regime. If you understand EMIR deeply, every other regime will make sense faster — they all follow similar patterns (eligibility, fields, TR submission, reconciliation).</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🔑</div>
+        <h4>Master the Three IDs</h4>
+        <p>UTI, LEI, and UPI are the three most important identifiers in T&T reporting. Understand exactly what each one is, who generates it, and where problems arise. These come up in every single regime.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🗺️</div>
+        <h4>Learn the Data Flow</h4>
+        <p>Before writing a single spec, trace the full data journey for one trade: where does it come from? What transforms it? Where does it go? Understanding the pipeline makes every spec task much clearer.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🤝</div>
+        <h4>Read the Actual RTS</h4>
+        <p>Don't just read summaries — go to the official ESMA/CFTC/FCA publications. The spec is derived from the RTS. When you understand the source, you can catch errors in the spec and make better decisions on edge cases.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">⚡</div>
+        <h4>EMIR REFIT is Your Day Job</h4>
+        <p>With EMIR REFIT going live April 2024, most current BA work revolves around this rewrite. Focus heavily on the changes from pre-REFIT EMIR: ISO 20022, new action types, UTI hierarchy changes, UPI mandatory.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🔍</div>
+        <h4>Use TnT_Common as Your Reference</h4>
+        <p>The TnT_Common module contains shared logic used across all regimes. Understanding it will save you from reinventing the wheel — most UTI, LEI, and product classification logic is already there.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="workflow.html">Workflow</a>
+      <a href="eligibility.html">Eligibility</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

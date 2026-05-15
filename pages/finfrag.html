@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinfraG — Swiss Financial Market Infrastructure Act | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html" class="active"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section">
+    <h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <a href="../index.html#landscape">Regimes</a><span class="sep">›</span>
+  <span class="current">FinfraG</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇨🇭</span>
+      <span class="badge badge-eu" style="background:rgba(220,38,38,0.2);border-color:rgba(220,38,38,0.4);color:#fca5a5;">Switzerland</span>
+      <span class="badge badge-live">● Live Since 2016</span>
+    </div>
+    <h1 class="page-hero-title">FinfraG <span class="highlight">/ FinfraV</span></h1>
+    <p class="page-hero-subtitle">Swiss Financial Market Infrastructure Act — Switzerland's answer to EMIR for OTC derivatives reporting</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num">T+1</span><span class="stat-label">Reporting Deadline</span></div>
+      <div class="hero-stat"><span class="stat-num">2</span><span class="stat-label">Authorized TRs</span></div>
+      <div class="hero-stat"><span class="stat-num">FINMA</span><span class="stat-label">Regulator</span></div>
+      <div class="hero-stat"><span class="stat-num">2016</span><span class="stat-label">Year Live</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="page-content">
+
+  <!-- Section 1: The Basics -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 01</div>
+    <h2 class="section-title">What is FinfraG?</h2>
+    <div class="content-grid-2">
+      <div>
+        <p>FinfraG stands for <strong>Finanzmarktinfrastrukturgesetz</strong> — the Swiss Financial Market Infrastructure Act. It came into force on 1 January 2016 and is Switzerland's domestic equivalent of the EU's EMIR regulation.</p>
+        <p>Think of FinfraG as Switzerland saying: "We're not part of the EU, but we want the same level of transparency in our derivatives markets." After the 2008 financial crisis, the G20 mandated that all countries adopt trade reporting for OTC derivatives. Switzerland, despite not being an EU member, aligned its rules very closely with EMIR to maintain market access and interoperability with European counterparties.</p>
+        <p>The accompanying ordinance is <strong>FinfraV</strong> (Finanzmarktinfrastrukturverordnung), which provides the technical details. FINMA (the Swiss Financial Market Supervisory Authority) enforces the regulation.</p>
+      </div>
+      <div class="info-card">
+        <h4>🏛️ Key Facts</h4>
+        <ul class="info-list">
+          <li><strong>Full Name:</strong> Finanzmarktinfrastrukturgesetz (FinfraG)</li>
+          <li><strong>Ordinance:</strong> FinfraV (technical rules)</li>
+          <li><strong>Regulator:</strong> FINMA</li>
+          <li><strong>In Force:</strong> 1 January 2016</li>
+          <li><strong>Reporting Obligation Live:</strong> 2016 (phased)</li>
+          <li><strong>Scope:</strong> OTC Derivatives</li>
+          <li><strong>Double-sided:</strong> Yes (like EMIR)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout callout-info">
+      <strong>Analogy:</strong> Imagine two businesses in a Swiss town agree on a private deal (OTC derivative). FinfraG requires both businesses to send a copy of that deal to a neutral record office (Trade Repository). This way, the regulator (FINMA) can always see the full picture of who owes what to whom.
+    </div>
+  </section>
+
+  <!-- Section 2: Why Created -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 02</div>
+    <h2 class="section-title">Why Was FinfraG Created?</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2008</div>
+          <h4>Global Financial Crisis</h4>
+          <p>The collapse of Lehman Brothers exposed that regulators had no visibility into the vast OTC derivatives market. Trillions in derivatives contracts existed with no central record.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2009</div>
+          <h4>G20 Pittsburgh Summit</h4>
+          <p>G20 leaders agreed: all standardized OTC derivatives should be reported to trade repositories, cleared through CCPs, and traded on exchanges where appropriate.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2012</div>
+          <h4>EU Enacts EMIR</h4>
+          <p>The EU passes EMIR. Switzerland, as a key European financial centre (especially Zurich), needs an equivalent law to stay competitive and aligned.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">Jan 2016</div>
+          <h4>FinfraG Enters into Force</h4>
+          <p>Switzerland's FinfraG comes into force, closely mirroring EMIR in scope and structure, with reporting obligations phased in over 2016.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Who Must Report -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 03</div>
+    <h2 class="section-title">Who Must Report?</h2>
+    <div class="content-grid-2">
+      <div>
+        <h4>Financial Counterparties (FC)</h4>
+        <p>Swiss-regulated firms including:</p>
+        <ul class="feature-list">
+          <li>Swiss banks (licensed by FINMA)</li>
+          <li>Securities dealers</li>
+          <li>Insurance companies</li>
+          <li>Swiss fund management companies</li>
+          <li>Central counterparties (CCPs)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Non-Financial Counterparties (NFC)</h4>
+        <p>Non-financial Swiss companies that trade derivatives:</p>
+        <ul class="feature-list">
+          <li><strong>NFC+:</strong> Above clearing threshold — full obligations (like FC)</li>
+          <li><strong>NFC-:</strong> Below threshold — reduced obligations (no clearing mandate but still report)</li>
+        </ul>
+        <div class="callout callout-warning">
+          <strong>Small Counterparty Exemption:</strong> Small NFCs (balance sheet &lt; CHF 12.5bn equivalent in gross notional) have reduced reporting burdens — they can delegate reporting to their financial counterparty.
+        </div>
+      </div>
+    </div>
+    <h4 style="margin-top:2rem;">Clearing Thresholds (FinfraV)</h4>
+    <table class="data-table">
+      <thead><tr><th>Asset Class</th><th>Gross Notional Threshold</th></tr></thead>
+      <tbody>
+        <tr><td>Credit derivatives</td><td>CHF 1 billion</td></tr>
+        <tr><td>Equity derivatives</td><td>CHF 1 billion</td></tr>
+        <tr><td>Interest rate derivatives</td><td>CHF 3 billion</td></tr>
+        <tr><td>FX derivatives</td><td>CHF 3 billion</td></tr>
+        <tr><td>Commodity derivatives</td><td>CHF 3 billion</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Section 4: What Must Be Reported -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 04</div>
+    <h2 class="section-title">What Must Be Reported?</h2>
+    <div class="content-grid-3">
+      <div class="regime-card">
+        <div class="regime-card-icon">📈</div>
+        <h4>Interest Rate</h4>
+        <p>Swaps, FRAs, swaptions, caps, floors, cross-currency swaps</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">💱</div>
+        <h4>FX Derivatives</h4>
+        <p>FX forwards (over 7 days), FX swaps, FX options, NDFs</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">📉</div>
+        <h4>Credit Derivatives</h4>
+        <p>CDS (single name and index), credit-linked notes</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">📊</div>
+        <h4>Equity Derivatives</h4>
+        <p>Equity swaps, equity options, equity futures (OTC)</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">⚡</div>
+        <h4>Commodity Derivatives</h4>
+        <p>OTC commodity derivatives (excluding physically settled)</p>
+      </div>
+      <div class="regime-card">
+        <div class="regime-card-icon">🔄</div>
+        <h4>Lifecycle Events</h4>
+        <p>New, Modify, Cancel, Terminate, Position Component, Valuation Update</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Key Data Fields -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 05</div>
+    <h2 class="section-title">Key Reportable Data Fields</h2>
+    <p>FinfraG data fields closely mirror EMIR fields. Reports are split into <strong>Counterparty Data</strong> and <strong>Common Data</strong> tables.</p>
+    <table class="data-table">
+      <thead>
+        <tr><th>Field Name</th><th>Description</th><th>Example</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>UTI</td><td>Unique Trade Identifier</td><td>1234ABCDE...</td><td>Generated by reporting counterparty</td></tr>
+        <tr><td>Reporting Counterparty LEI</td><td>Legal Entity Identifier of reporter</td><td>7LTWFZYICNSX8D621K86</td><td>20-char alphanumeric</td></tr>
+        <tr><td>Other Counterparty LEI</td><td>LEI of the other side</td><td>529900T8BM49AURSDO55</td><td>If no LEI, use BIC or client code</td></tr>
+        <tr><td>Counterparty Type</td><td>FC or NFC</td><td>FC</td><td>Determines clearing obligations</td></tr>
+        <tr><td>Product ID (ISIN/UPI)</td><td>Unique Product Identifier</td><td>ISIN or UPI code</td><td>UPI becoming standard</td></tr>
+        <tr><td>Asset Class</td><td>Derivative category</td><td>IR, FX, CR, EQ, CO</td><td>Interest Rate, FX, Credit, Equity, Commodity</td></tr>
+        <tr><td>Contract Type</td><td>Specific product type</td><td>SW (Swap), FW (Forward)</td><td>ISDA taxonomy</td></tr>
+        <tr><td>Notional Amount</td><td>Face value of contract</td><td>10,000,000</td><td>In contract currency</td></tr>
+        <tr><td>Notional Currency</td><td>Currency of notional</td><td>CHF, EUR, USD</td><td>ISO 4217</td></tr>
+        <tr><td>Trade Date</td><td>Date trade was executed</td><td>2024-01-15</td><td>ISO 8601</td></tr>
+        <tr><td>Effective Date</td><td>Start date of contract</td><td>2024-01-17</td><td>T+2 for most products</td></tr>
+        <tr><td>Maturity Date</td><td>End date of contract</td><td>2029-01-17</td><td>For open-ended trades, use termination date</td></tr>
+        <tr><td>Cleared</td><td>Is trade centrally cleared?</td><td>Y/N</td><td>Y if via CCP</td></tr>
+        <tr><td>CCP LEI</td><td>Central Counterparty identifier</td><td>LEI of CCP</td><td>Only if Cleared = Y</td></tr>
+        <tr><td>Reporting Timestamp</td><td>When report was submitted</td><td>2024-01-16T09:00:00Z</td><td>UTC, ISO 8601</td></tr>
+        <tr><td>Action Type</td><td>N=New, M=Modify, C=Cancel, E=Error, T=Terminate</td><td>N</td><td>Must match TR's record state</td></tr>
+        <tr><td>Mark-to-Market Value</td><td>Current fair value of trade</td><td>125,000</td><td>Valuation reporting (daily)</td></tr>
+        <tr><td>Collateral Portfolio</td><td>Collateral agreement details</td><td>ISDA CSA ref</td><td>If collateralised</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Section 6: Reporting Timeline -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 06</div>
+    <h2 class="section-title">Regulatory Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:#f59e0b;"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">Jan 2016</div>
+          <h4>FinfraG Enters Into Force</h4>
+          <p>The full legislation including reporting, clearing, and platform obligations becomes Swiss law.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:#f59e0b;"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">Jan 2018</div>
+          <h4>Reporting Obligation Live for FCs</h4>
+          <p>Financial counterparties begin mandatory T+1 reporting of all new and existing OTC derivatives to FINMA-recognized trade repositories.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:#f59e0b;"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2019</div>
+          <h4>NFC Reporting Phased In</h4>
+          <p>Non-financial counterparties above the clearing threshold begin reporting.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:#6366f1;"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">Ongoing</div>
+          <h4>EMIR REFIT Alignment</h4>
+          <p>Switzerland monitors EU's EMIR REFIT changes and FINMA issues guidance on alignment of Swiss rules with global standards (ISO 20022, UPI).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Trade Repositories -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 07</div>
+    <h2 class="section-title">Authorized Swiss Trade Repositories</h2>
+    <div class="content-grid-2">
+      <div class="repo-card">
+        <div class="repo-logo">R-TR</div>
+        <h4>Regis-TR</h4>
+        <p>A joint venture between Clearstream (Deutsche Börse) and BME. Authorized under both EMIR (ESMA) and FinfraG (FINMA). Accepts FinfraG OTC derivatives reports.</p>
+        <div class="repo-tags">
+          <span class="tag">EMIR</span><span class="tag">FinfraG</span><span class="tag">SFTR</span>
+        </div>
+      </div>
+      <div class="repo-card">
+        <div class="repo-logo">SIX</div>
+        <h4>SIX-TR (SIX Trade Repository)</h4>
+        <p>Switzerland's homegrown trade repository operated by SIX Group (the Swiss stock exchange operator). FINMA-authorized specifically for FinfraG reporting. Deeply integrated with Swiss market infrastructure.</p>
+        <div class="repo-tags">
+          <span class="tag">FinfraG</span><span class="tag">Swiss-only</span>
+        </div>
+      </div>
+    </div>
+    <div class="callout callout-info" style="margin-top:1.5rem;">
+      <strong>Key Point:</strong> Unlike EMIR which has many authorized TRs, FinfraG only has two FINMA-recognized repositories — Regis-TR and SIX-TR. Firms can choose which one to use.
+    </div>
+  </section>
+
+  <!-- Section 8: Workflow Diagram -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 08</div>
+    <h2 class="section-title">FinfraG Reporting Workflow</h2>
+    <div class="workflow-diagram">
+      <svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;display:block;margin:0 auto;">
+        <defs>
+          <marker id="arrow-fin" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#6366f1"/>
+          </marker>
+        </defs>
+        <!-- Boxes -->
+        <rect x="10" y="80" width="130" height="60" rx="10" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="75" y="106" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Trade</text>
+        <text x="75" y="122" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Executed</text>
+
+        <rect x="185" y="80" width="130" height="60" rx="10" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="250" y="106" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Eligibility</text>
+        <text x="250" y="122" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Check (FinfraG?)</text>
+
+        <rect x="360" y="80" width="130" height="60" rx="10" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="425" y="106" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Data Enrichment</text>
+        <text x="425" y="122" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">LEI, UTI, Fields</text>
+
+        <rect x="535" y="80" width="130" height="60" rx="10" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="600" y="106" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Validation</text>
+        <text x="600" y="122" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">(FinfraV rules)</text>
+
+        <rect x="710" y="80" width="130" height="60" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/>
+        <text x="775" y="106" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Submit to</text>
+        <text x="775" y="122" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">SIX-TR / Regis-TR</text>
+
+        <!-- Arrows -->
+        <line x1="140" y1="110" x2="183" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-fin)"/>
+        <line x1="315" y1="110" x2="358" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-fin)"/>
+        <line x1="490" y1="110" x2="533" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-fin)"/>
+        <line x1="665" y1="110" x2="708" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-fin)"/>
+
+        <!-- Labels below -->
+        <text x="75" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Both FCs must report</text>
+        <text x="250" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Swiss entity? OTC deriv?</text>
+        <text x="425" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Add identifiers</text>
+        <text x="600" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Schema + business rules</text>
+        <text x="775" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">T+1 deadline</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Section 9: Challenges -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 09</div>
+    <h2 class="section-title">Common Challenges & Pitfalls</h2>
+    <div class="content-grid-2">
+      <div class="challenge-card">
+        <div class="challenge-icon">⚠️</div>
+        <h4>Cross-Border Confusion</h4>
+        <p>A trade between a Swiss FC and an EU FC triggers BOTH FinfraG AND EMIR obligations. Teams must ensure no double-reporting conflicts while also not missing either obligation.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">⚠️</div>
+        <h4>LEI Gaps for Swiss Entities</h4>
+        <p>Swiss companies outside financial services may not have LEIs. FinfraG requires LEIs for both counterparties — sourcing and maintaining LEIs for all counterparties is a significant operational challenge.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">⚠️</div>
+        <h4>FX Forwards Scope</h4>
+        <p>FX forwards over 7 days are in-scope. Firms must carefully track tenor to determine reportability. Physical settlement vs. cash settlement also matters.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">⚠️</div>
+        <h4>Small Counterparty Delegated Reporting</h4>
+        <p>When a large FC takes on delegated reporting for small NFCs, the FC is responsible for accuracy. Operational setup between FC and NFC must be clearly defined in legal agreements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: Quick Reference -->
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Section 10</div>
+    <h2 class="section-title">Quick Reference Card</h2>
+    <table class="data-table">
+      <tbody>
+        <tr><td><strong>Regulation</strong></td><td>FinfraG / FinfraV (Swiss)</td></tr>
+        <tr><td><strong>Regulator</strong></td><td>FINMA</td></tr>
+        <tr><td><strong>In Force</strong></td><td>1 January 2016</td></tr>
+        <tr><td><strong>Scope</strong></td><td>OTC derivatives (IR, FX, Credit, Equity, Commodity)</td></tr>
+        <tr><td><strong>Who Reports</strong></td><td>Swiss FCs and NFCs (both sides)</td></tr>
+        <tr><td><strong>Reporting Deadline</strong></td><td>T+1 (next business day)</td></tr>
+        <tr><td><strong>Trade Repositories</strong></td><td>SIX-TR, Regis-TR</td></tr>
+        <tr><td><strong>Double-Sided</strong></td><td>Yes — both counterparties must report</td></tr>
+        <tr><td><strong>Key IDs Required</strong></td><td>UTI, LEI, Product ID</td></tr>
+        <tr><td><strong>Key Differences from EMIR</strong></td><td>Only 2 TRs; Swiss-specific entity scope; FINMA enforcement</td></tr>
+        <tr><td><strong>AxiomSL Module</strong></td><td>FINFRAG in TNT_REPORTING project</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="repositories.html">Repositories</a>
+      <a href="workflow.html">Workflow</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

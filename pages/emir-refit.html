@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMIR REFIT — April 2024 Overhaul | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div>
+</div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">EMIR REFIT</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇪🇺</span>
+      <span class="badge badge-eu">European Union</span>
+      <span class="badge badge-live">● Live Since April 2024</span>
+      <span class="badge badge-new">Major Overhaul</span>
+    </div>
+    <h1>EMIR REFIT — Regulatory Fitness &amp; Performance Programme</h1>
+    <p>The most significant overhaul of EMIR since its inception. ISO 20022 XML format, 203 reportable fields, mandatory UPI, new 3-letter action types, and enhanced reconciliation requirements — effective 29 April 2024.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-eu">Regulation 2019/834</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+1</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">203 Fields</span>
+      <span class="badge" style="background:rgba(20,184,166,0.15);color:#2dd4bf;border:1px solid rgba(20,184,166,0.3);">ISO 20022 XML</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. What is EMIR REFIT?</a></li>
+        <li><a href="#why-created">2. Why Was It Created?</a></li>
+        <li><a href="#key-changes">3. Key Changes from EMIR</a></li>
+        <li><a href="#who-reports">4. Who Must Report?</a></li>
+        <li><a href="#what-reported">5. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">6. Key Data Fields</a></li>
+        <li><a href="#action-types">7. New Action Types</a></li>
+        <li><a href="#timeline">8. Timeline</a></li>
+        <li><a href="#workflow">9. Workflow Diagram</a></li>
+        <li><a href="#challenges">10. Challenges</a></li>
+        <li><a href="#quick-ref">11. Quick Reference</a></li>
+      </ul>
+      <h5 style="margin-top:2rem;">Related Pages</h5>
+      <ul class="sidebar-nav">
+        <li><a href="emir.html">← EMIR (original)</a></li>
+        <li><a href="sftr.html">→ SFTR</a></li>
+        <li><a href="repositories.html">→ Trade Repositories</a></li>
+        <li><a href="reconciliation.html">→ Reconciliation</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> What is EMIR REFIT?</h2>
+        <p>EMIR REFIT (Regulatory Fitness and Performance Programme) is the comprehensive overhaul of EMIR reporting standards that took effect on <strong>29 April 2024</strong>. It represents the most significant change to European derivative reporting since the original EMIR reporting went live in February 2014 — a full decade of accumulated lessons applied in one sweeping update.</p>
+        <p>The "REFIT" label is the European Commission's programme for reviewing existing legislation to see if it is fit for purpose. After years of compliance experience, ESMA identified numerous areas where the original EMIR standards were unclear, inconsistent, or unnecessarily burdensome. EMIR REFIT addresses all of these while also aligning EU reporting standards with the global CPMI-IOSCO data harmonisation initiative.</p>
+        <p>In practical terms, EMIR REFIT means: <strong>a new XML message format</strong> (ISO 20022-based), <strong>74 additional fields</strong> (from 129 to 203), <strong>mandatory Unique Product Identifier (UPI)</strong> from day one, <strong>new 3-letter action type codes</strong>, and significantly <strong>tightened reconciliation tolerances</strong>. For firms using AxiomSL or any other reporting platform, REFIT required a full rebuild of the reporting pipeline.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 Context: Why April 2024?</div>
+          <p>The UK (post-Brexit) implemented its own version of EMIR REFIT — called <strong>UK EMIR REFIT</strong> — on the same date (29 April 2024), creating parallel but slightly different obligations for firms with both EU and UK operations.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="why-created">
+        <h2><span class="section-num">2</span> Why Was REFIT Needed?</h2>
+        <p>The original EMIR had several well-documented problems that accumulated over the decade of operation:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card danger">
+            <h4>❌ Poor Data Quality</h4>
+            <p>ESMA studies found that a significant proportion of EMIR reports were inaccurate, incomplete, or failed reconciliation. The root cause was often ambiguous field definitions and lack of standardization in identifiers like the UTI and product identifiers.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ Inconsistent Formats</h4>
+            <p>Different TRs accepted reports in different formats (CSV, XML variants, FPML). This made it difficult for firms using multiple TRs and complicated cross-TR reconciliation for regulators.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ Missing Global Alignment</h4>
+            <p>The CPMI-IOSCO harmonisation project (2015–2022) established global standards for UTI, UPI, and critical data elements. EMIR needed to adopt these to enable cross-border regulatory data sharing.</p>
+          </div>
+          <div class="info-card">
+            <h4>📌 Proportionality Concerns</h4>
+            <p>Small Non-Financial Counterparties (NFC-) faced reporting burdens disproportionate to their systemic risk contribution. REFIT introduces simplified reporting for small FCs and NFCs where appropriate.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-changes">
+        <h2><span class="section-num">3</span> Key Changes from Original EMIR</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Area</th><th>EMIR (Pre-REFIT)</th><th>EMIR REFIT (April 2024)</th></tr></thead>
+            <tbody>
+              <tr><td>Number of Fields</td><td>129</td><td><strong>203</strong> (+74 new fields)</td></tr>
+              <tr><td>Report Format</td><td>CSV or proprietary XML</td><td><strong>ISO 20022 XML only</strong> (EMIR_TRAD_001)</td></tr>
+              <tr><td>Action Types</td><td>1-letter: N, M, C, T, E, Z, P</td><td><strong>3-letter codes</strong>: NEWT, MODI, CORR, TERM, EROR, COMP, POSC, VALU, MARU, REVI</td></tr>
+              <tr><td>UPI (Unique Product Identifier)</td><td>Optional / Best effort</td><td><strong>Mandatory</strong> via ANNA-DSB from day 1</td></tr>
+              <tr><td>UTI Generation</td><td>Bilateral agreement with loose hierarchy</td><td><strong>Strict ESMA UTI hierarchy</strong> with defined fallback rules</td></tr>
+              <tr><td>Small FC Reporting</td><td>Both sides always report</td><td>Small FCs (below clearing threshold) may be exempt from clearing; FC+ reports on behalf of Small FC-</td></tr>
+              <tr><td>NFC- Reporting</td><td>FC must report both sides via delegation</td><td>FC takes on full responsibility; NFC- has no direct TR obligation</td></tr>
+              <tr><td>Valuation Reporting</td><td>Daily MTM, separate submission</td><td>Integrated into trade report; VALU action type</td></tr>
+              <tr><td>Collateral Reporting</td><td>Portfolio-level only</td><td>Trade-level AND portfolio-level collateral data</td></tr>
+              <tr><td>Reconciliation Tolerance</td><td>Generous tolerances, many fields excluded</td><td><strong>Stricter tolerances</strong>; more fields subject to reconciliation</td></tr>
+              <tr><td>Clearing Threshold Notification</td><td>Manual ESMA notification</td><td>Structured digital notification with new fields</td></tr>
+              <tr><td>Data Standards</td><td>Various national interpretations</td><td>Aligned with <strong>CPMI-IOSCO global harmonisation</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">4</span> Who Must Report Under REFIT?</h2>
+        <p>REFIT refines the counterparty classification and reporting responsibilities:</p>
+        <h3>Financial Counterparties (FCs)</h3>
+        <p>All FCs must report. Under REFIT, FCs are further classified:</p>
+        <ul>
+          <li><strong>FC+ (above small FC threshold)</strong>: Full reporting obligations. Must report on behalf of NFC- counterparties.</li>
+          <li><strong>Small FC (below clearing threshold)</strong>: Still reports, but exempt from the clearing obligation for certain products. The FC+ reports on their behalf when trading with NFC-.</li>
+        </ul>
+        <h3>Non-Financial Counterparties (NFCs)</h3>
+        <ul>
+          <li><strong>NFC+ (above clearing threshold)</strong>: Full reporting and clearing obligations.</li>
+          <li><strong>NFC- (below clearing threshold)</strong>: No direct reporting obligation. The FC they trade with must report both sides. NFC- must provide necessary data to the FC.</li>
+        </ul>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ Key Change: NFC- Responsibility Shift</div>
+          <p>Under original EMIR, NFC- could delegate reporting to the FC. Under REFIT, the FC <strong>automatically takes on the obligation</strong> to report both sides when trading with an NFC-. The NFC- still must provide data, but the legal reporting obligation rests entirely with the FC.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">5</span> What Must Be Reported?</h2>
+        <p>The scope of reportable instruments remains the same as original EMIR (all OTC and ETD derivatives), but REFIT introduces new reporting obligations and cadences:</p>
+        <div class="grid-3" style="margin:1.25rem 0;">
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">📤</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Trade Reports (NEWT)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">New trade executions. Submitted by T+1. Must include UPI, full 203-field dataset.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">✏️</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Modification Reports (MODI)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">Any amendment to trade economics. New MODI action type replaces old "M". Strict field change tracking required.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">💰</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Valuation Reports (VALU)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">Daily mark-to-market valuations. New dedicated VALU action type. Required for all FCs daily.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">🔒</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Margin Reports (MARU)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">Margin update reports. New MARU action type for collateral/margin changes on uncleared trades.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">🔄</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Correction Reports (CORR)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">Replaces old "E" (Error). Used to correct previously submitted incorrect data without removing the trade.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.3rem;margin-bottom:0.5rem;">🔁</div>
+            <h4 style="font-size:0.9rem;font-weight:700;">Revision Reports (REVI)</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">New action type. Used when a report needs to be revised due to the TR's reconciliation process surfacing a discrepancy.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">6</span> Key New &amp; Changed Fields in REFIT</h2>
+        <p>Of the 203 fields, here are the most significant new and changed fields introduced by REFIT:</p>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field Name</th><th>Status</th><th>Description</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>UPI (Unique Product Identifier)</td><td><span class="badge badge-new">New/Mandatory</span></td><td>ANNA-DSB issued identifier for the derivative product type</td><td class="td-example">B5I2CPYIEFJ87</td></tr>
+              <tr><td>2</td><td>Action Type</td><td><span class="badge badge-new">Changed</span></td><td>3-letter action codes replace 1-letter codes</td><td class="td-example">NEWT</td></tr>
+              <tr><td>3</td><td>Event Type</td><td><span class="badge badge-new">New</span></td><td>Specific event triggering the report (e.g., CLRG=Clearing, EXPI=Expiry)</td><td class="td-example">CLRG</td></tr>
+              <tr><td>4</td><td>Clearing Threshold of CP1</td><td><span class="badge badge-new">New</span></td><td>Whether CP1 is above or below the clearing threshold</td><td class="td-example">true</td></tr>
+              <tr><td>5</td><td>Post-Trade Risk Reduction</td><td><span class="badge badge-new">New</span></td><td>Indicator if trade was executed for PTRR (post-trade risk reduction) purposes</td><td class="td-example">NORE</td></tr>
+              <tr><td>6</td><td>Notional Step-Down Schedule</td><td><span class="badge badge-new">New</span></td><td>For amortising swaps: schedule of notional reductions with dates and amounts</td><td class="td-example">2025-01-15, 8000000</td></tr>
+              <tr><td>7</td><td>Interest Rate 1 — Spread</td><td><span class="badge badge-new">New</span></td><td>Spread over floating rate benchmark (e.g., EURIBOR + 50bps)</td><td class="td-example">0.0050</td></tr>
+              <tr><td>8</td><td>Package Identifier</td><td><span class="badge badge-new">New</span></td><td>Links trades that are part of the same package/structure</td><td class="td-example">PKG-2024-00123</td></tr>
+              <tr><td>9</td><td>Settlement Currency Leg 1/2</td><td><span class="badge badge-new">New</span></td><td>Separate settlement currency fields for each leg</td><td class="td-example">EUR</td></tr>
+              <tr><td>10</td><td>Valuation Amount</td><td><span class="badge badge-new">Changed</span></td><td>MTM/model value. Now uses VALU action type with dedicated timestamp</td><td class="td-example">150000.00</td></tr>
+              <tr><td>11</td><td>Valuation Timestamp</td><td><span class="badge badge-new">New</span></td><td>Exact datetime of the valuation calculation</td><td class="td-example">2024-04-30T16:00:00Z</td></tr>
+              <tr><td>12</td><td>IM — Initial Margin Posted CP1</td><td><span class="badge badge-new">New</span></td><td>Initial margin posted by CP1 to the portfolio margin arrangement</td><td class="td-example">500000.00</td></tr>
+              <tr><td>13</td><td>VM — Variation Margin Posted CP1</td><td><span class="badge badge-new">New</span></td><td>Variation margin posted by CP1 (reflects MTM changes)</td><td class="td-example">12500.00</td></tr>
+              <tr><td>14</td><td>IM Currency</td><td><span class="badge badge-new">New</span></td><td>Currency of the initial margin posted</td><td class="td-example">EUR</td></tr>
+              <tr><td>15</td><td>Execution Venue</td><td><span class="badge badge-new">Changed</span></td><td>MIC code of venue where trade was executed (new permitted values)</td><td class="td-example">XEUR</td></tr>
+              <tr><td>16</td><td>Direction of Leg 1</td><td><span class="badge badge-new">New</span></td><td>Whether CP1 pays or receives on leg 1</td><td class="td-example">PAYS</td></tr>
+              <tr><td>17</td><td>Floating Rate Benchmark</td><td><span class="badge badge-new">Changed</span></td><td>Updated to include RFR benchmarks (ESTR, SOFR, SONIA) post-LIBOR transition</td><td class="td-example">ESTR</td></tr>
+              <tr><td>18</td><td>Strike Price Currency</td><td><span class="badge badge-new">New</span></td><td>Currency of the strike price for options</td><td class="td-example">EUR</td></tr>
+              <tr><td>19</td><td>Option Style</td><td><span class="badge badge-new">New</span></td><td>EURO (European), AMER (American), ASIA (Asian), BERM (Bermudan)</td><td class="td-example">EURO</td></tr>
+              <tr><td>20</td><td>Technology Standards</td><td><span class="badge badge-new">New</span></td><td>Digital Regulatory Reporting (DRR) taxonomy alignment flag</td><td class="td-example">true</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="action-types">
+        <h2><span class="section-num">7</span> New 3-Letter Action Types</h2>
+        <p>One of the most visible changes in EMIR REFIT is the replacement of single-letter action codes with descriptive 3-letter codes, aligned with the CPMI-IOSCO global harmonisation standard:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Old Code</th><th>New Code</th><th>Meaning</th><th>When to Use</th></tr></thead>
+            <tbody>
+              <tr><td><span class="td-code">N</span></td><td><span class="td-code">NEWT</span></td><td>New Trade</td><td>First report for a new derivative contract</td></tr>
+              <tr><td><span class="td-code">M</span></td><td><span class="td-code">MODI</span></td><td>Modification</td><td>Amendment to trade economics agreed bilaterally</td></tr>
+              <tr><td><span class="td-code">E</span></td><td><span class="td-code">CORR</span></td><td>Correction</td><td>Fix a previously reported incorrect field value</td></tr>
+              <tr><td><span class="td-code">T</span></td><td><span class="td-code">TERM</span></td><td>Termination</td><td>Trade closed out before scheduled maturity</td></tr>
+              <tr><td><span class="td-code">C</span></td><td><span class="td-code">EROR</span></td><td>Error</td><td>Withdraw an erroneously reported trade entirely</td></tr>
+              <tr><td><span class="td-code">Z</span></td><td><span class="td-code">COMP</span></td><td>Compression</td><td>Trade included in a portfolio compression exercise</td></tr>
+              <tr><td><span class="td-code">P</span></td><td><span class="td-code">POSC</span></td><td>Position Component</td><td>ETD reported as a position component (not individual trade)</td></tr>
+              <tr><td><span class="td-code">—</span></td><td><span class="td-code">VALU</span></td><td>Valuation Update</td><td>New: daily mark-to-market valuation update</td></tr>
+              <tr><td><span class="td-code">—</span></td><td><span class="td-code">MARU</span></td><td>Margin Update</td><td>New: update to margin/collateral posted on an open trade</td></tr>
+              <tr><td><span class="td-code">—</span></td><td><span class="td-code">REVI</span></td><td>Revision</td><td>New: revision initiated by TR reconciliation discrepancy finding</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ Critical Implementation Note</div>
+          <p>The old 1-letter codes are <strong>completely invalid</strong> under REFIT. Any system still sending "N" or "M" after 29 April 2024 will receive schema validation rejections from the TR. This requires a full update to all downstream systems, message templates, and validation rules.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">8</span> EMIR REFIT Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot" style="font-size:0.65rem;">2019</div>
+            <div class="timeline-body">
+              <div class="timeline-date">17 June 2019</div>
+              <div class="timeline-title">EMIR REFIT Regulation Published</div>
+              <div class="timeline-desc">EU Regulation 2019/834 amends original EMIR. Proportionality improvements for small FCs and NFCs take immediate effect. Technical standards for new reporting rules to follow.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-1">
+            <div class="timeline-dot gold" style="font-size:0.65rem;">2020</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2020–2021</div>
+              <div class="timeline-title">ESMA Consultation Papers Published</div>
+              <div class="timeline-desc">ESMA publishes multiple consultation papers on new technical standards. Industry feedback incorporated. Key decisions: adopt ISO 20022, mandate UPI, align with CPMI-IOSCO critical data elements.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-2">
+            <div class="timeline-dot purple" style="font-size:0.65rem;">2022</div>
+            <div class="timeline-body">
+              <div class="timeline-date">December 2022</div>
+              <div class="timeline-title">Final Technical Standards Published</div>
+              <div class="timeline-desc">Commission Delegated Regulation finalised. 203 fields confirmed. ISO 20022 XML schema (EMIR_TRAD_001) published. 18-month implementation window begins.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-3">
+            <div class="timeline-dot green" style="font-size:0.65rem;">2023</div>
+            <div class="timeline-body">
+              <div class="timeline-date">Throughout 2023</div>
+              <div class="timeline-title">Industry Testing &amp; Platform Rebuild</div>
+              <div class="timeline-desc">TRs publish test environments. Firms like AxiomSL, Murex, Calypso rebuild their T&T modules. Industry-wide parallel runs. ESMA publishes Q&amp;A guidance on ambiguous fields.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-4">
+            <div class="timeline-dot" style="background:var(--grad-indigo);font-size:0.65rem;">Apr 24</div>
+            <div class="timeline-body">
+              <div class="timeline-date">29 April 2024</div>
+              <div class="timeline-title">EMIR REFIT Goes Live</div>
+              <div class="timeline-desc">All EU EMIR reports must use the new ISO 20022 XML format and 203 fields. Simultaneously, UK EMIR REFIT goes live on the same date. Backloading of existing open trades required.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">9</span> EMIR REFIT Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 880 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#6366f1"/></marker>
+              <marker id="arr-g" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/></marker>
+            </defs>
+
+            <text x="440" y="30" text-anchor="middle" fill="#6366f1" font-size="14" font-weight="700">EMIR REFIT — ISO 20022 Reporting Flow</text>
+
+            <!-- Lane labels -->
+            <rect x="10" y="50" width="100" height="310" rx="6" fill="rgba(99,102,241,0.05)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <text x="60" y="75" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700">TRADING</text>
+            <text x="60" y="87" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700">SYSTEM</text>
+
+            <rect x="120" y="50" width="120" height="310" rx="6" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.15)" stroke-width="1"/>
+            <text x="180" y="75" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700">AxiomSL</text>
+            <text x="180" y="87" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700">T&amp;T MODULE</text>
+
+            <rect x="250" y="50" width="120" height="310" rx="6" fill="rgba(20,184,166,0.05)" stroke="rgba(20,184,166,0.15)" stroke-width="1"/>
+            <text x="310" y="75" text-anchor="middle" fill="#2dd4bf" font-size="9" font-weight="700">UPI</text>
+            <text x="310" y="87" text-anchor="middle" fill="#2dd4bf" font-size="9" font-weight="700">LOOKUP</text>
+
+            <rect x="380" y="50" width="120" height="310" rx="6" fill="rgba(139,92,246,0.05)" stroke="rgba(139,92,246,0.15)" stroke-width="1"/>
+            <text x="440" y="75" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="700">XML</text>
+            <text x="440" y="87" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="700">GENERATION</text>
+
+            <rect x="510" y="50" width="120" height="310" rx="6" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.15)" stroke-width="1"/>
+            <text x="570" y="75" text-anchor="middle" fill="#34d399" font-size="9" font-weight="700">ESMA</text>
+            <text x="570" y="87" text-anchor="middle" fill="#34d399" font-size="9" font-weight="700">VALIDATION</text>
+
+            <rect x="640" y="50" width="120" height="310" rx="6" fill="rgba(99,102,241,0.05)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <text x="700" y="75" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700">TRADE</text>
+            <text x="700" y="87" text-anchor="middle" fill="#818cf8" font-size="9" font-weight="700">REPOSITORY</text>
+
+            <rect x="770" y="50" width="100" height="310" rx="6" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.15)" stroke-width="1"/>
+            <text x="820" y="75" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700">RECON</text>
+
+            <!-- Step boxes -->
+            <g class="flow-node" style="animation-delay:0s;">
+              <rect x="20" y="130" width="80" height="50" rx="8" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="60" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Trade</text>
+              <text x="60" y="165" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Event</text>
+            </g>
+            <line class="flow-arrow" x1="102" y1="155" x2="118" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.12s;">
+              <rect x="130" y="110" width="100" height="90" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="180" y="133" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Eligibility</text>
+              <text x="180" y="147" text-anchor="middle" fill="#fbbf24" font-size="8">↓</text>
+              <text x="180" y="160" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Enrichment</text>
+              <text x="180" y="174" text-anchor="middle" fill="#fbbf24" font-size="8">↓</text>
+              <text x="180" y="187" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Action Type</text>
+            </g>
+            <line class="flow-arrow" x1="232" y1="155" x2="248" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.24s;">
+              <rect x="260" y="130" width="100" height="50" rx="8" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/>
+              <text x="310" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">ANNA-DSB</text>
+              <text x="310" y="165" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">UPI Lookup</text>
+            </g>
+            <line class="flow-arrow" x1="362" y1="155" x2="378" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.36s;">
+              <rect x="390" y="130" width="100" height="50" rx="8" fill="rgba(139,92,246,0.2)" stroke="#8b5cf6" stroke-width="1.5"/>
+              <text x="440" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">ISO 20022</text>
+              <text x="440" y="165" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">XML Build</text>
+            </g>
+            <line class="flow-arrow" x1="492" y1="155" x2="508" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.48s;">
+              <rect x="520" y="130" width="100" height="50" rx="8" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/>
+              <text x="570" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Schema</text>
+              <text x="570" y="165" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Validation</text>
+            </g>
+            <line class="flow-arrow" x1="622" y1="155" x2="638" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.6s;">
+              <rect x="650" y="130" width="100" height="50" rx="8" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="700" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">TR Submit</text>
+              <text x="700" y="165" text-anchor="middle" fill="#94a3b8" font-size="8">DTCC/Regis-TR</text>
+            </g>
+            <line class="flow-arrow" x1="752" y1="155" x2="768" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr)"/>
+
+            <g class="flow-node" style="animation-delay:0.72s;">
+              <rect x="778" y="130" width="84" height="50" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="820" y="152" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Pair-off</text>
+              <text x="820" y="165" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="600">Recon</text>
+            </g>
+
+            <!-- Daily valuation loop -->
+            <text x="440" y="260" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">Daily VALU Reports (Mark-to-Market)</text>
+            <rect x="130" y="275" width="100" height="35" rx="6" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+            <text x="180" y="298" text-anchor="middle" fill="#a5b4fc" font-size="9">MTM Calc</text>
+            <line x1="232" y1="292" x2="388" y2="292" stroke="rgba(99,102,241,0.4)" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+            <rect x="390" y="275" width="100" height="35" rx="6" fill="rgba(139,92,246,0.1)" stroke="rgba(139,92,246,0.25)" stroke-width="1"/>
+            <text x="440" y="298" text-anchor="middle" fill="#c084fc" font-size="9">VALU XML</text>
+            <line x1="492" y1="292" x2="638" y2="292" stroke="rgba(99,102,241,0.4)" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+            <rect x="650" y="275" width="100" height="35" rx="6" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.25)" stroke-width="1"/>
+            <text x="700" y="298" text-anchor="middle" fill="#34d399" font-size="9">TR Submit</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">10</span> Common Challenges &amp; Pitfalls</h2>
+        <div class="grid-2">
+          <div class="info-card danger">
+            <h4>🚨 Backloading Complexity</h4>
+            <p>All open trades from before April 2024 had to be backloaded into the new 203-field format. Trades executed years ago may have missing data (especially new fields like direction, package ID). Firms had to define default/derivation rules for missing values.</p>
+          </div>
+          <div class="info-card danger">
+            <h4>🚨 UPI Integration</h4>
+            <p>The UPI requires an API connection to ANNA-DSB (the UPI service provider). For each unique product, the firm must either look up an existing UPI or request a new one. This adds latency and complexity to the T+1 reporting workflow.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ Action Type Migration</h4>
+            <p>All downstream systems (trading systems, confirmation platforms, settlement systems) that generate lifecycle events must be updated to send the new 3-letter codes. Old 1-letter codes cause schema rejections.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ VALU/MARU Frequency</h4>
+            <p>Daily valuation (VALU) and margin update (MARU) reports significantly increase report volumes. A firm with 10,000 open trades now sends up to 30,000 reports/day (NEWT + VALU + MARU). Infrastructure must scale accordingly.</p>
+          </div>
+          <div class="info-card">
+            <h4>📌 Tightened Reconciliation</h4>
+            <p>REFIT significantly tightened reconciliation tolerances and added new fields to the reconciliation scope. Firms that previously passed reconciliation with minor discrepancies may now see increased break rates. UTI agreement needs to be locked early.</p>
+          </div>
+          <div class="info-card success">
+            <h4>✅ Parallel Run Strategy</h4>
+            <p>Best practice is to run both old and new format simultaneously during testing, comparing outputs to identify discrepancies. ESMA provided a testing period before go-live. AxiomSL provided parallel-run capabilities in their platform.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">11</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">EMIR REFIT at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Live Date</div><div class="quick-ref-value">29 April 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">EU Reg 2019/834 + new RTS/ITS</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">ESMA + national NCAs</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+1 (next business day)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Double-sided</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Number of Fields</div><div class="quick-ref-value">203 (up from 129)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Format</div><div class="quick-ref-value">ISO 20022 XML only</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Action Types</div><div class="quick-ref-value">NEWT, MODI, CORR, TERM, EROR, COMP, POSC, VALU, MARU, REVI</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">UPI</div><div class="quick-ref-value">Mandatory via ANNA-DSB</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key New Concepts</div><div class="quick-ref-value">VALU, MARU reports; package ID; notional step-down; direction</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repositories</div><div class="quick-ref-value">DTCC, Regis-TR, UnaVista, ICE TVEL, KDPW</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Global Alignment</div><div class="quick-ref-value">CPMI-IOSCO critical data elements</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="emir.html" class="btn btn-outline">← Original EMIR</a>
+          <a href="sftr.html" class="btn btn-primary">→ SFTR</a>
+          <a href="reconciliation.html" class="btn btn-outline">⚖️ Reconciliation</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Trade Repositories</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

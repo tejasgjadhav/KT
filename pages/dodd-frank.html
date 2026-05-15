@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dodd-Frank — US OTC Derivatives Reform | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">Dodd-Frank</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇺🇸</span>
+      <span class="badge badge-us">United States</span>
+      <span class="badge badge-live">● Live Since 2012</span>
+    </div>
+    <h1>Dodd-Frank Wall Street Reform &amp; Consumer Protection Act</h1>
+    <p>Title VII of the Dodd-Frank Act 2010. The US framework for OTC derivatives reform — mandating swap reporting to Swap Data Repositories (SDRs), central clearing through DCOs, and execution on SEFs. Joint CFTC and SEC jurisdiction.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-us">Public Law 111-203 (2010)</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Real-time + T+1</span>
+      <span class="badge" style="background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3);">CFTC + SEC</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">SDR Reporting</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#why-created">2. Why Was It Created?</a></li>
+        <li><a href="#who-reports">3. Who Must Report?</a></li>
+        <li><a href="#what-reported">4. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#sdrs">6. Swap Data Repositories</a></li>
+        <li><a href="#timeline">7. Timeline</a></li>
+        <li><a href="#workflow">8. Workflow</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is Dodd-Frank Title VII?</h2>
+        <p>The <strong>Dodd-Frank Wall Street Reform and Consumer Protection Act</strong> was signed into law by President Obama on 21 July 2010, in direct response to the 2008 financial crisis. Title VII of Dodd-Frank — the "Wall Street Transparency and Accountability" title — is the portion that specifically addresses OTC derivatives reform in the United States.</p>
+        <p>Dodd-Frank Title VII creates a comprehensive regulatory framework with three main pillars. First, it requires that standardised swaps be centrally cleared through a Derivatives Clearing Organization (DCO). Second, it mandates that cleared swaps be executed on a Swap Execution Facility (SEF) or Designated Contract Market (DCM). Third, it requires all swap transactions to be reported to a registered <strong>Swap Data Repository (SDR)</strong> — the US equivalent of an EU Trade Repository.</p>
+        <p>One unique aspect of Dodd-Frank is its <strong>split regulatory jurisdiction</strong>: the Commodity Futures Trading Commission (CFTC) regulates "swaps" (interest rate, FX, credit, commodity derivatives), while the Securities and Exchange Commission (SEC) regulates "security-based swaps" (equity swaps, single-name CDS). In practice, the CFTC side is much larger and more active.</p>
+        <p>The US approach differs from EMIR in a key way: while EMIR mandates double-sided reporting (both counterparties submit), Dodd-Frank primarily uses <strong>single-sided reporting</strong> for the SDR obligation — one counterparty (typically the swap dealer or the platform) reports on behalf of both. The report is shared with the other party but only one submission is made.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 USI vs UTI</div>
+          <p>The US uses a <strong>Unique Swap Identifier (USI)</strong> — the equivalent of the EU's UTI (Unique Trade Identifier). Under the 2022 CFTC Rewrite, the USI format was harmonised with the global UTI standard to enable cross-border regulatory data sharing.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="why-created">
+        <h2><span class="section-num">2</span> Why Was Dodd-Frank Created?</h2>
+        <p>The US legislative response to 2008 was swift and comprehensive. Congress identified several specific failures that Dodd-Frank aimed to address:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card danger"><h4>🔴 AIG Systemic Risk</h4><p>AIG had written $440 billion in credit default swaps with no visibility from regulators. When housing collapsed, the US government had to provide a $182 billion bailout. Dodd-Frank mandates clearing and reporting to prevent this opacity.</p></div>
+          <div class="info-card warning"><h4>⚠️ Interconnectedness</h4><p>Lehman's failure triggered cascading margin calls across the financial system. Nobody could calculate the total exposure network. Dodd-Frank's SDR reporting gives the CFTC real-time visibility into swap market positions.</p></div>
+          <div class="info-card warning"><h4>⚠️ "Too Big to Fail"</h4><p>Large dealer banks were deemed too interconnected to fail. Dodd-Frank creates the Orderly Liquidation Authority and mandates clearing to shift bilateral risk to CCPs, reducing individual firm failure risk.</p></div>
+          <div class="info-card"><h4>📌 Consumer Protection</h4><p>The "Consumer Protection" part of the Act includes the creation of the Consumer Financial Protection Bureau (CFPB) to prevent predatory lending — addressing the subprime mortgage root cause of the crisis.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">3</span> Who Must Report?</h2>
+        <h3>Swap Dealers (SDs) and Major Swap Participants (MSPs)</h3>
+        <p>The primary reporting obligation falls on <strong>Swap Dealers</strong> (registered with the CFTC) — typically the large bank/dealer side of a swap transaction. The reporting hierarchy under Dodd-Frank:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Counterparty Combination</th><th>Who Reports?</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>SD vs SD</td><td>The SD that is the reporting party per agreement</td><td>Usually alphabetical or as agreed bilaterally</td></tr>
+              <tr><td>SD vs Non-SD</td><td>The SD reports</td><td>Dealer always reports when one party is an SD</td></tr>
+              <tr><td>MSP vs Non-SD/Non-MSP</td><td>MSP reports</td><td>Major Swap Participant has reporting obligation</td></tr>
+              <tr><td>Non-SD vs Non-SD</td><td>Both parties report (or one agrees to report for both)</td><td>Can agree bilateral reporting delegation</td></tr>
+              <tr><td>SEF/DCM execution</td><td>Platform reports</td><td>SEF/DCM reports as platform for executed trades</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>SEC Side — Security-Based Swaps (SBSR)</h3>
+        <p>For equity swaps and single-name CDS, the SEC's Security-Based Swap Reporting (SBSR) rules apply. Implementation was delayed multiple times and became effective in November 2021 for public reporting and 2022 for regulatory reporting.</p>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ Extraterritorial Reach</div>
+          <p>Dodd-Frank has significant extraterritorial reach. A trade between a US person and a non-US person, or between two non-US entities if the transaction has a "direct and significant connection" to US commerce, may be subject to CFTC reporting. This creates overlap with EMIR for cross-border trades.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">4</span> What Must Be Reported?</h2>
+        <h3>Two Types of Reporting</h3>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="card" style="border-left:4px solid var(--accent-rose);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-rose);margin-bottom:0.5rem;">📢 Part 43 — Real-Time Public Reporting</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Requires publication of swap transaction data to the public via an SDR as close to real-time as technologically practicable. Includes price, size, and transaction time. Subject to block trade delays and caps on notional for anonymity.</p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--accent-indigo);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-indigo);margin-bottom:0.5rem;">🔒 Part 45 — Regulatory Reporting</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Comprehensive regulatory data reported to an SDR for CFTC surveillance purposes. Not public. Includes full counterparty details, notional, rates, clearing status, and lifecycle events. The bulk of the T&T reporting work.</p>
+          </div>
+        </div>
+        <h3>Instrument Scope</h3>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">IR</div><div class="field-tag-body"><div class="field-tag-name">Interest Rate Swaps</div><div class="field-tag-desc">IRS, OIS, Swaptions, Caps/Floors, FRAs (CFTC jurisdiction)</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">FX</div><div class="field-tag-body"><div class="field-tag-name">FX Derivatives</div><div class="field-tag-desc">FX swaps, cross-currency swaps (CFTC). FX forwards: Treasury exemption applies.</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CR</div><div class="field-tag-body"><div class="field-tag-name">Credit Default Swaps</div><div class="field-tag-desc">Index CDS (CFTC), Single-name CDS (SEC/SBSR)</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equity Swaps</div><div class="field-tag-desc">Total return swaps on equity (SEC/SBSR jurisdiction)</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Swaps</div><div class="field-tag-desc">Energy, metals, agricultural commodity derivatives (CFTC)</div></div></div>
+        </div>
+        <h3>FX Treasury Exemption</h3>
+        <p>FX forwards and FX swaps received a <strong>Treasury Determination exemption</strong> from mandatory clearing and SEF trading under Dodd-Frank, though they are still subject to reporting and business conduct standards. This is a key difference from EMIR where FX forwards are reportable without such an exemption.</p>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields</h2>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field Name</th><th>Description</th><th>Example</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>USI (Unique Swap Identifier)</td><td>Globally unique ID for the swap</td><td class="td-example">1030000000000000000001DTCC</td><td>Post-CFTC Rewrite: harmonised with global UTI format</td></tr>
+              <tr><td>2</td><td>Reporting Counterparty LEI</td><td>LEI of the entity submitting the report</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Must be registered LEI</td></tr>
+              <tr><td>3</td><td>Other Counterparty LEI</td><td>LEI of the non-reporting counterparty</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>Or CFTC-registered identifier if no LEI</td></tr>
+              <tr><td>4</td><td>Asset Class</td><td>Swap asset class</td><td class="td-example">IR</td><td>IR, FX, CR, EQ, OT</td></tr>
+              <tr><td>5</td><td>Contract Type</td><td>Specific swap type</td><td class="td-example">Swap</td><td>Fixed-float, float-float, OIS, basis swap, etc.</td></tr>
+              <tr><td>6</td><td>Execution Timestamp</td><td>Date/time of execution</td><td class="td-example">2024-01-15T15:30:00Z</td><td>UTC. For Part 43: real-time submission required.</td></tr>
+              <tr><td>7</td><td>Effective Date</td><td>Date economics begin</td><td class="td-example">2024-01-17</td><td>ISO 8601</td></tr>
+              <tr><td>8</td><td>Expiration Date</td><td>Trade maturity</td><td class="td-example">2029-01-17</td><td></td></tr>
+              <tr><td>9</td><td>Notional Amount 1</td><td>Notional of first leg</td><td class="td-example">25000000.00</td><td>In USD or relevant currency</td></tr>
+              <tr><td>10</td><td>Notional Currency 1</td><td>Currency of leg 1 notional</td><td class="td-example">USD</td><td>ISO 4217</td></tr>
+              <tr><td>11</td><td>Fixed Rate 1</td><td>Fixed leg rate</td><td class="td-example">0.0525</td><td>5.25% expressed as decimal</td></tr>
+              <tr><td>12</td><td>Floating Rate Index</td><td>Reference benchmark for floating leg</td><td class="td-example">SOFR</td><td>Post-LIBOR: SOFR, EFFR. No more USD LIBOR.</td></tr>
+              <tr><td>13</td><td>Cleared</td><td>Whether centrally cleared</td><td class="td-example">Y</td><td>Y/N. Cleared trades require CCP LEI.</td></tr>
+              <tr><td>14</td><td>Central Counterparty</td><td>LEI of DCO/CCP</td><td class="td-example">HQLQZL4NHZ66BWQKS821</td><td>CME Clearing, LCH SwapClear, etc.</td></tr>
+              <tr><td>15</td><td>Platform Identifier</td><td>SEF/DCM where trade executed</td><td class="td-example">Bloomberg SEF</td><td>Required for on-SEF trades. XOFF for off-SEF.</td></tr>
+              <tr><td>16</td><td>Block Trade Indicator</td><td>Whether trade qualifies as a block trade</td><td class="td-example">Y</td><td>Block trades get delayed public reporting</td></tr>
+              <tr><td>17</td><td>Event Type</td><td>Lifecycle event</td><td class="td-example">NEWT</td><td>Post-CFTC Rewrite: NEWT, MODI, CORR, TERM, etc.</td></tr>
+              <tr><td>18</td><td>Price / Rate</td><td>Trade price or rate</td><td class="td-example">0.0525</td><td>For Part 43 public reporting — capped/rounded for large trades</td></tr>
+              <tr><td>19</td><td>Reporting Timestamp</td><td>When the report was submitted</td><td class="td-example">2024-01-15T15:31:00Z</td><td>Must demonstrate timely reporting compliance</td></tr>
+              <tr><td>20</td><td>Unique Product Identifier</td><td>UPI from ANNA-DSB</td><td class="td-example">B5I2CPYIEFJ87</td><td>Post-CFTC Rewrite: mandatory</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="sdrs">
+        <h2><span class="section-num">6</span> Swap Data Repositories (SDRs)</h2>
+        <p>SDRs are the US equivalent of EU Trade Repositories. They must register with the CFTC and maintain swap data on behalf of market participants:</p>
+        <div class="grid-3" style="margin:1.25rem 0;">
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 DTCC DDR</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">DTCC's Derivatives Repository — the largest SDR by volume. Accepts all CFTC-regulated swap asset classes. Also registered as an SEC SDR for security-based swaps.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 Bloomberg SDR</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Bloomberg's SDR service. Used heavily by Bloomberg terminal users and institutional clients. Covers IRS, CDS, FX, equity, commodity swaps.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 CMESDR</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">CME Group's SDR. Particularly used for trades cleared at CME Clearing. Covers IRS and CDS primarily.</p></div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 ICE Trade Vault (US)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">ICE's US SDR for credit and energy derivatives. Separate from ICE TVEL which is the EU EMIR entity.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 DTCC GTR (SBSR)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">For SEC-regulated security-based swaps. DTCC is the primary SDR for SBSR compliance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">7</span> Dodd-Frank Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll"><div class="timeline-dot" style="font-size:0.65rem;">2010</div><div class="timeline-body"><div class="timeline-date">21 July 2010</div><div class="timeline-title">Dodd-Frank Signed into Law</div><div class="timeline-desc">President Obama signs the Dodd-Frank Wall Street Reform and Consumer Protection Act. Title VII gives CFTC and SEC authority to regulate OTC derivatives markets.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-1"><div class="timeline-dot gold">2012</div><div class="timeline-body"><div class="timeline-date">October 2012</div><div class="timeline-title">Swap Reporting Begins (CFTC)</div><div class="timeline-desc">CFTC Parts 43 and 45 reporting begins for swap dealers and major swap participants. SDRs DTCC DDR and Bloomberg begin accepting reports.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-2"><div class="timeline-dot purple">2014</div><div class="timeline-body"><div class="timeline-date">February 2014</div><div class="timeline-title">SEF Trading Mandatory for Certain Swaps</div><div class="timeline-desc">Certain standardised IRS and CDS index swaps must be traded on registered SEFs. Bloomberg SEF, tradeSEF, and others launch.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-3"><div class="timeline-dot green">2022</div><div class="timeline-body"><div class="timeline-date">December 2022 – May 2024</div><div class="timeline-title">CFTC Rewrite — Phase-in</div><div class="timeline-desc">Major overhaul of swap reporting rules. New technical standards aligning with CPMI-IOSCO global harmonisation. New action type codes, mandatory UPI, revised UTI rules (harmonised with global UTI). Phased implementation.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-4"><div class="timeline-dot">2021</div><div class="timeline-body"><div class="timeline-date">November 2021</div><div class="timeline-title">SEC SBSR Phase-in Begins</div><div class="timeline-desc">Security-based swap reporting (equity swaps, single-name CDS) finally goes live under SEC rules — nearly 9 years after Dodd-Frank was passed.</div></div></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> Dodd-Frank Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 880 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="dfarr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/></marker>
+              <marker id="dfarr2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#6366f1"/></marker>
+            </defs>
+            <text x="440" y="28" text-anchor="middle" fill="#ef4444" font-size="14" font-weight="700">Dodd-Frank Title VII — Swap Reporting Workflow</text>
+
+            <g class="flow-node" style="animation-delay:0s;"><rect x="20" y="60" width="110" height="60" rx="10" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/><text x="75" y="85" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Swap</text><text x="75" y="100" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Execution</text><text x="75" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">SEF / Bilateral</text></g>
+            <line class="flow-arrow" x1="132" y1="90" x2="158" y2="90" stroke="#ef4444" stroke-width="1.5" marker-end="url(#dfarr)"/>
+
+            <g class="flow-node" style="animation-delay:0.12s;"><rect x="160" y="60" width="120" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="220" y="83" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Reporting Party</text><text x="220" y="97" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Determination</text><text x="220" y="111" text-anchor="middle" fill="#94a3b8" font-size="9">SD hierarchy</text></g>
+            <line class="flow-arrow" x1="282" y1="90" x2="308" y2="90" stroke="#ef4444" stroke-width="1.5" marker-end="url(#dfarr)"/>
+
+            <g class="flow-node" style="animation-delay:0.24s;"><rect x="310" y="60" width="120" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="370" y="83" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text><text x="370" y="97" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Enrichment</text><text x="370" y="111" text-anchor="middle" fill="#94a3b8" font-size="9">USI, UPI, LEI</text></g>
+            <line class="flow-arrow" x1="432" y1="90" x2="458" y2="90" stroke="#ef4444" stroke-width="1.5" marker-end="url(#dfarr)"/>
+
+            <!-- Two paths: Part 43 and Part 45 -->
+            <text x="550" y="55" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">Two Parallel Streams</text>
+
+            <g class="flow-node" style="animation-delay:0.36s;"><rect x="460" y="60" width="110" height="55" rx="10" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/><text x="515" y="82" text-anchor="middle" fill="#f87171" font-size="10" font-weight="600">Part 43</text><text x="515" y="96" text-anchor="middle" fill="#e2e8f0" font-size="10">Real-Time</text><text x="515" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">Public Report</text></g>
+
+            <g class="flow-node" style="animation-delay:0.42s;"><rect x="460" y="130" width="110" height="55" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="515" y="152" text-anchor="middle" fill="#818cf8" font-size="10" font-weight="600">Part 45</text><text x="515" y="166" text-anchor="middle" fill="#e2e8f0" font-size="10">Regulatory</text><text x="515" y="178" text-anchor="middle" fill="#94a3b8" font-size="9">Full Detail</text></g>
+
+            <line x1="432" y1="110" x2="458" y2="155" stroke="rgba(99,102,241,0.5)" stroke-width="1" stroke-dasharray="3,2"/>
+
+            <line class="flow-arrow" x1="572" y1="87" x2="598" y2="87" stroke="#ef4444" stroke-width="1.5" marker-end="url(#dfarr)"/>
+            <line class="flow-arrow" x1="572" y1="157" x2="598" y2="157" stroke="#6366f1" stroke-width="1.5" marker-end="url(#dfarr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.54s;"><rect x="600" y="60" width="120" height="55" rx="10" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/><text x="660" y="82" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">SDR</text><text x="660" y="96" text-anchor="middle" fill="#e2e8f0" font-size="10">(DTCC DDR /</text><text x="660" y="110" text-anchor="middle" fill="#e2e8f0" font-size="10">Bloomberg)</text></g>
+
+            <g class="flow-node" style="animation-delay:0.60s;"><rect x="600" y="130" width="120" height="55" rx="10" fill="rgba(99,102,241,0.12)" stroke="#6366f1" stroke-width="1.5"/><text x="660" y="152" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">SDR</text><text x="660" y="166" text-anchor="middle" fill="#e2e8f0" font-size="10">Regulatory</text><text x="660" y="178" text-anchor="middle" fill="#e2e8f0" font-size="10">Database</text></g>
+
+            <line class="flow-arrow" x1="722" y1="87" x2="748" y2="87" stroke="#ef4444" stroke-width="1.5" marker-end="url(#dfarr)"/>
+            <line class="flow-arrow" x1="722" y1="157" x2="748" y2="157" stroke="#6366f1" stroke-width="1.5" marker-end="url(#dfarr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.7s;"><rect x="750" y="60" width="110" height="55" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="805" y="82" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">Public Tape</text><text x="805" y="96" text-anchor="middle" fill="#94a3b8" font-size="9">Bloomberg, ICE</text><text x="805" y="110" text-anchor="middle" fill="#94a3b8" font-size="9">real-time</text></g>
+
+            <g class="flow-node" style="animation-delay:0.76s;"><rect x="750" y="130" width="110" height="55" rx="10" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/><text x="805" y="152" text-anchor="middle" fill="#f87171" font-size="10" font-weight="600">CFTC</text><text x="805" y="166" text-anchor="middle" fill="#94a3b8" font-size="9">Surveillance</text><text x="805" y="178" text-anchor="middle" fill="#94a3b8" font-size="9">&amp; Oversight</text></g>
+
+            <!-- Cross-border note -->
+            <rect x="20" y="230" width="840" height="100" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(239,68,68,0.2)" stroke-width="1"/>
+            <text x="440" y="255" text-anchor="middle" fill="#f87171" font-size="11" font-weight="700">Cross-Border &amp; Substituted Compliance</text>
+            <text x="440" y="275" text-anchor="middle" fill="#94a3b8" font-size="10">EU firms trading with US SDs may comply with CFTC requirements via EMIR "substituted compliance"</text>
+            <text x="440" y="293" text-anchor="middle" fill="#94a3b8" font-size="10">Memoranda of Understanding (MoUs) between CFTC and ESMA govern data sharing arrangements</text>
+            <text x="440" y="311" text-anchor="middle" fill="#94a3b8" font-size="10">USI harmonised with UTI post-CFTC Rewrite 2022 to enable cross-border regulatory data matching</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges &amp; Pitfalls</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 Dual Reporting for Cross-Border Trades</h4><p>A trade between a US SD and an EU bank may require reporting under both Dodd-Frank (CFTC) AND EMIR. The CFTC and ESMA have substituted compliance arrangements, but implementation is complex and requires careful documentation.</p></div>
+          <div class="info-card warning"><h4>⚠️ CFTC Rewrite Migration</h4><p>The 2022–2024 CFTC Rewrite required firms to update all reporting pipelines — new action type codes (NEWT, MODI, CORR, TERM), mandatory UPI, revised USI format. This was as complex as EMIR REFIT for US-reporting firms.</p></div>
+          <div class="info-card warning"><h4>⚠️ Real-Time Part 43 Timing</h4><p>Part 43 requires submission "as soon as technologically practicable." For swaps: T+0 typically. Any latency in the reporting pipeline risks regulatory breach. Tight SLA with SDRs required.</p></div>
+          <div class="info-card"><h4>📌 CFTC vs SEC Split</h4><p>For credit derivatives: CDS index = CFTC jurisdiction; single-name CDS = SEC jurisdiction. Firms must route reports to different SDRs depending on the product. Getting this routing logic right is a BA challenge.</p></div>
+          <div class="info-card"><h4>📌 Post-LIBOR Transition</h4><p>USD LIBOR ceased in June 2023. All US swap reporting must now use SOFR (Secured Overnight Financing Rate) or other RFRs. Legacy LIBOR trades needed migration reports and fallback protocol implementation.</p></div>
+          <div class="info-card success"><h4>✅ SDR Access Model</h4><p>Unlike EMIR where firms connect to TRs directly, many US firms use middleware (MarkitSERV, TriOptima, Traiana) to route reports to multiple SDRs. AxiomSL integrates with these middleware providers for efficient multi-SDR reporting.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">Dodd-Frank Title VII at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Full Name</div><div class="quick-ref-value">Dodd-Frank Wall Street Reform &amp; Consumer Protection Act — Title VII</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Signed</div><div class="quick-ref-value">21 July 2010 by President Obama</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">CFTC (swaps) + SEC (security-based swaps)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Start</div><div class="quick-ref-value">October 2012 (CFTC); 2021 (SEC/SBSR)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Single-sided (SD reports; or platform)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Unique ID</div><div class="quick-ref-value">USI (Unique Swap Identifier)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Public Reporting</div><div class="quick-ref-value">Part 43 — real-time public dissemination</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulatory Reporting</div><div class="quick-ref-value">Part 45 — full detail to SDR for CFTC</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">SDRs</div><div class="quick-ref-value">DTCC DDR, Bloomberg SDR, CMESDR, ICE Trade Vault</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key 2022 Change</div><div class="quick-ref-value">CFTC Rewrite — UPI mandatory, new action types, UTI harmonisation</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Execution Venues</div><div class="quick-ref-value">SEF (Swap Execution Facility) or DCM</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">FX Exemption</div><div class="quick-ref-value">FX forwards/swaps exempt from clearing/SEF (Treasury determination)</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="cftc.html" class="btn btn-primary">→ CFTC Rules Detail</a>
+          <a href="emir.html" class="btn btn-outline">← EMIR (EU equivalent)</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 SDRs &amp; TRs</a>
+          <a href="glossary.html" class="btn btn-outline">📖 Glossary</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

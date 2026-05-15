@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reconciliation Framework | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html" class="active">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <span>Frameworks</span><span class="sep">›</span>
+  <span class="current">Reconciliation</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">⚖️</span>
+      <span class="badge badge-live">● Core Framework</span>
+    </div>
+    <h1 class="page-hero-title">Reconciliation <span class="highlight">Framework</span></h1>
+    <p class="page-hero-subtitle">The process of matching two-sided trade reports and resolving breaks — critical for EMIR, SFTR, and FinfraG</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num">UTI</span><span class="stat-label">Primary Match Key</span></div>
+      <div class="hero-stat"><span class="stat-num">T+2</span><span class="stat-label">Reconciliation Window</span></div>
+      <div class="hero-stat"><span class="stat-num">3</span><span class="stat-label">Regimes Requiring It</span></div>
+      <div class="hero-stat"><span class="stat-num">Paired</span><span class="stat-label">vs Unpaired Reports</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="page-content">
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Concept</div>
+    <h2 class="section-title">What is Reconciliation in T&T Reporting?</h2>
+    <div class="content-grid-2">
+      <div>
+        <p>For regimes with <strong>double-sided reporting</strong> (where both counterparties must report independently), the Trade Repository performs <strong>reconciliation</strong> — it attempts to pair the two reports together and check that the key fields match.</p>
+        <p>Think of it like this: if Party A and Party B both signed a contract, their copies should say the same thing. Reconciliation is the process of laying both copies side by side and checking they agree. When they don't, that's called a <strong>reconciliation break</strong>.</p>
+        <p>ESMA mandates reconciliation for EMIR and SFTR. The TR pairs reports by <strong>UTI (Unique Trade Identifier)</strong> — both sides must use the same UTI for the same trade.</p>
+      </div>
+      <div class="info-card">
+        <h4>🎯 Which Regimes Require Reconciliation?</h4>
+        <ul class="info-list">
+          <li><strong>EMIR / EMIR REFIT</strong> ✅ — Both counterparties report; TR reconciles</li>
+          <li><strong>SFTR</strong> ✅ — Both counterparties report; TR reconciles</li>
+          <li><strong>FinfraG</strong> ✅ — Both counterparties report; TR reconciles</li>
+          <li><strong>MiFID II</strong> ❌ — Single-sided (investment firm only); no pair-off</li>
+          <li><strong>Dodd-Frank/CFTC</strong> ❌ — Typically single-sided; no TR pair-off</li>
+          <li><strong>ASIC / MAS / HKMA</strong> ❌ — Mostly single-sided; no TR pair-off</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">The UTI</div>
+    <h2 class="section-title">The UTI — Glue of Reconciliation</h2>
+    <div class="content-grid-2">
+      <div>
+        <p>The <strong>Unique Trade Identifier (UTI)</strong> is the single most important field in reconciliation. It is a unique alphanumeric code that identifies a specific trade. Both counterparties MUST use the exact same UTI when reporting the same trade.</p>
+        <p>Under EMIR REFIT, the UTI generation hierarchy is strictly defined:</p>
+        <ol style="color:#cbd5e1;line-height:2;padding-left:1.5rem;">
+          <li>The CCP generates the UTI if the trade is centrally cleared</li>
+          <li>The trading platform (e.g. SEF, MTF) generates it if executed on-venue</li>
+          <li>For bilateral OTC: the <em>seller</em> (or the counterparty agreed by both parties) generates it</li>
+        </ol>
+        <div class="callout callout-warning" style="margin-top:1rem;">
+          <strong>UTI Format (EMIR REFIT):</strong> Up to 52 alphanumeric characters. Namespace prefix (LEI of generating entity) + unique suffix. Example: <code>7LTWFZYICNSX8D621K860000000000001</code>
+        </div>
+      </div>
+      <div class="info-card">
+        <h4>⚠️ Common UTI Problems</h4>
+        <ul class="info-list">
+          <li><strong>UTI Mismatch:</strong> Both sides generate different UTIs → trade will never pair</li>
+          <li><strong>UTI not shared:</strong> Counterparties don't communicate UTI pre-report → each generates their own</li>
+          <li><strong>UTI truncated:</strong> Legacy systems cut off long UTIs → silent mismatch</li>
+          <li><strong>UTI case-sensitive:</strong> "abc123" ≠ "ABC123" in some TRs</li>
+          <li><strong>Amended UTI:</strong> One side modifies the UTI on an amendment → breaks pairing on all subsequent events</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Reconciliation States</div>
+    <h2 class="section-title">Reconciliation Statuses Explained</h2>
+    <table class="data-table">
+      <thead><tr><th>Status</th><th>Meaning</th><th>What to Do</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="badge" style="background:rgba(16,185,129,0.2);color:#6ee7b7;border:1px solid rgba(16,185,129,0.3);">PAIRED</span></td>
+          <td>Both sides have reported and all reconcilable fields match within tolerances</td>
+          <td>Nothing — all good ✅</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background:rgba(245,158,11,0.2);color:#fcd34d;border:1px solid rgba(245,158,11,0.3);">PAIRED WITH BREAKS</span></td>
+          <td>Both sides have reported but one or more fields differ outside tolerance</td>
+          <td>Investigate the mismatched fields; agree with counterparty and submit correction</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background:rgba(239,68,68,0.2);color:#fca5a5;border:1px solid rgba(239,68,68,0.3);">UNPAIRED</span></td>
+          <td>Only one side has reported (or UTIs don't match)</td>
+          <td>Contact counterparty to confirm their report status; check UTI alignment</td>
+        </tr>
+        <tr>
+          <td><span class="badge" style="background:rgba(99,102,241,0.2);color:#a5b4fc;border:1px solid rgba(99,102,241,0.3);">CONFIRMED</span></td>
+          <td>TR has confirmed the pair is valid (some TRs use this final state)</td>
+          <td>Nothing — confirmed ✅</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Reconcilable Fields</div>
+    <h2 class="section-title">Which Fields Are Reconciled? (EMIR REFIT)</h2>
+    <p>Not all 203 EMIR fields are reconciled. ESMA defines a specific set of <strong>reconcilable fields</strong>. Mismatches in these fields are flagged as breaks:</p>
+    <div class="content-grid-2">
+      <div>
+        <h4>Hard Reconciliation Fields (must match exactly)</h4>
+        <ul class="feature-list">
+          <li>UTI</li>
+          <li>Effective Date</li>
+          <li>Maturity Date</li>
+          <li>Notional Amount (within tolerance)</li>
+          <li>Notional Currency</li>
+          <li>Product Classification (UPI)</li>
+          <li>Cleared (Y/N)</li>
+          <li>CCP LEI (if cleared)</li>
+          <li>Counterparty LEIs</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tolerance-Based Fields (allowed small deviation)</h4>
+        <ul class="feature-list">
+          <li>Notional Amount: ±$5,000 or 1% (whichever greater)</li>
+          <li>Mark-to-Market Valuation: ±5%</li>
+          <li>Fixed Rate: ±0.001%</li>
+          <li>Strike Price: ±0.001%</li>
+        </ul>
+        <div class="callout callout-info" style="margin-top:1rem;">
+          <strong>Why tolerances?</strong> Different systems may round numbers differently. Tolerances prevent false breaks from rounding discrepancies.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Workflow</div>
+    <h2 class="section-title">Reconciliation Process Workflow</h2>
+    <div class="workflow-diagram">
+      <svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;display:block;margin:0 auto;">
+        <defs>
+          <marker id="arrow-rec" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#8b5cf6"/>
+          </marker>
+        </defs>
+        <!-- Party A -->
+        <rect x="10" y="50" width="120" height="50" rx="8" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="70" y="72" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Party A</text>
+        <text x="70" y="88" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Submits report</text>
+
+        <!-- Party B -->
+        <rect x="10" y="170" width="120" height="50" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="70" y="192" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Party B</text>
+        <text x="70" y="208" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Submits report</text>
+
+        <!-- TR -->
+        <rect x="220" y="100" width="130" height="70" rx="8" fill="rgba(139,92,246,0.15)" stroke="#8b5cf6" stroke-width="1.5"/>
+        <text x="285" y="128" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Trade Repository</text>
+        <text x="285" y="145" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Receives both reports</text>
+        <text x="285" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Matches on UTI</text>
+
+        <!-- Reconciliation Engine -->
+        <rect x="420" y="100" width="130" height="70" rx="8" fill="rgba(139,92,246,0.15)" stroke="#8b5cf6" stroke-width="1.5"/>
+        <text x="485" y="128" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Recon Engine</text>
+        <text x="485" y="145" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Compares fields</text>
+        <text x="485" y="160" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Applies tolerances</text>
+
+        <!-- Results -->
+        <rect x="620" y="50" width="130" height="50" rx="8" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/>
+        <text x="685" y="73" text-anchor="middle" fill="#6ee7b7" font-size="11" font-family="Inter">PAIRED ✅</text>
+        <text x="685" y="89" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Fields match</text>
+
+        <rect x="620" y="120" width="130" height="50" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="685" y="143" text-anchor="middle" fill="#fcd34d" font-size="11" font-family="Inter">BREAK ⚠️</text>
+        <text x="685" y="159" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">Fields differ</text>
+
+        <rect x="620" y="190" width="130" height="50" rx="8" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="685" y="213" text-anchor="middle" fill="#fca5a5" font-size="11" font-family="Inter">UNPAIRED ❌</text>
+        <text x="685" y="229" text-anchor="middle" fill="#94a3b8" font-size="9" font-family="Inter">No matching UTI</text>
+
+        <!-- Arrows -->
+        <line x1="130" y1="75" x2="218" y2="120" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+        <line x1="130" y1="195" x2="218" y2="155" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+        <line x1="350" y1="135" x2="418" y2="135" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+        <line x1="550" y1="118" x2="618" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+        <line x1="550" y1="135" x2="618" y2="145" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+        <line x1="550" y1="152" x2="618" y2="205" stroke="#ef4444" stroke-width="1.5" marker-end="url(#arrow-rec)"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Common Breaks</div>
+    <h2 class="section-title">Top Reconciliation Breaks & How to Fix Them</h2>
+    <table class="data-table">
+      <thead><tr><th>Break Type</th><th>Root Cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>UTI Mismatch</td><td>Both sides generated different UTIs; no pre-trade UTI agreement</td><td>Establish UTI generation agreement; implement UTI sharing workflow pre-report</td></tr>
+        <tr><td>Notional Mismatch</td><td>Rounding differences; different leg included; currency conversion applied by one side</td><td>Agree on exact notional; check for FX conversion on one side</td></tr>
+        <tr><td>Maturity Date Mismatch</td><td>System date format difference (DD/MM vs MM/DD); schedule adjustments applied differently</td><td>Standardize to ISO 8601 (YYYY-MM-DD); agree on date adjustment convention</td></tr>
+        <tr><td>LEI Mismatch</td><td>Stale/expired LEI; wrong LEI used; branch vs. entity confusion</td><td>Refresh LEI from GLEIF; confirm which legal entity LEI is applicable</td></tr>
+        <tr><td>Cleared Status Mismatch</td><td>One side reports Y, other reports N; timing issue (cleared after initial report)</td><td>Send lifecycle event (Modify) to update cleared status</td></tr>
+        <tr><td>Only one side reported</td><td>Counterparty failed to report; counterparty exempt; UTI not matched</td><td>Contact counterparty; check if they have a reporting obligation; align UTIs</td></tr>
+        <tr><td>Product ID Mismatch</td><td>Different UPI/ISIN used; taxonomy difference</td><td>Agree on product classification; use same ISDA taxonomy level</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">AxiomSL Context</div>
+    <h2 class="section-title">Reconciliation in the AxiomSL Platform</h2>
+    <div class="content-grid-2">
+      <div class="info-card">
+        <h4>📋 Reconciliation_Framework Module</h4>
+        <p>In the TNT_REPORTING project, the <strong>Reconciliation_Framework</strong> folder contains the logic for:</p>
+        <ul class="feature-list">
+          <li>Receiving reconciliation feedback from TRs (paired/unpaired status)</li>
+          <li>Identifying breaks and categorizing them by field</li>
+          <li>Generating break reports for operations teams</li>
+          <li>Triggering correction workflows (sending Modify reports)</li>
+          <li>Tracking break aging (how long a break has been open)</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>🔄 BA's Role in Reconciliation</h4>
+        <p>As a BA on the T&T team, you would typically:</p>
+        <ul class="feature-list">
+          <li>Write/review specs for reconciliation matching logic</li>
+          <li>Define tolerance rules for each field per regime</li>
+          <li>Document break reason codes and remediation steps</li>
+          <li>Work with the TR's technical team on feedback file formats</li>
+          <li>Coordinate with clients to fix persistent UTI alignment issues</li>
+          <li>Test reconciliation scenarios in UAT (paired, break, unpaired)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="eligibility.html">Eligibility</a>
+      <a href="workflow.html">Workflow</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMIR — European Market Infrastructure Regulation | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section">
+    <h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+
+<!-- Breadcrumbs -->
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a>
+  <span class="sep">›</span>
+  <a href="../index.html#landscape">Regimes</a>
+  <span class="sep">›</span>
+  <span class="current">EMIR</span>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇪🇺</span>
+      <span class="badge badge-eu">European Union</span>
+      <span class="badge badge-live">● Live Since 2014</span>
+      <span class="badge badge-new">Pre-REFIT Version</span>
+    </div>
+    <h1>EMIR — European Market Infrastructure Regulation</h1>
+    <p>EU Regulation No 648/2012 · The foundational European framework mandating OTC derivative trade reporting to authorized Trade Repositories, central clearing, and risk mitigation techniques.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-eu">Regulation No 648/2012</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+1</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">129 Fields (pre-REFIT)</span>
+      <span class="badge" style="background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3);">Regulator: ESMA</span>
+    </div>
+  </div>
+</div>
+
+<!-- Main Content -->
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+
+    <!-- Sidebar -->
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#why-created">2. Why Was It Created?</a></li>
+        <li><a href="#who-reports">3. Who Must Report?</a></li>
+        <li><a href="#what-reported">4. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#timeline">6. Reporting Timeline</a></li>
+        <li><a href="#repositories">7. Trade Repositories</a></li>
+        <li><a href="#workflow">8. Workflow Diagram</a></li>
+        <li><a href="#challenges">9. Challenges &amp; Pitfalls</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+      <h5 style="margin-top:2rem;">Related Pages</h5>
+      <ul class="sidebar-nav">
+        <li><a href="emir-refit.html">→ EMIR REFIT (2024)</a></li>
+        <li><a href="sftr.html">→ SFTR</a></li>
+        <li><a href="repositories.html">→ Trade Repositories</a></li>
+        <li><a href="eligibility.html">→ Eligibility Framework</a></li>
+        <li><a href="reconciliation.html">→ Reconciliation</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="page-main">
+
+      <!-- Section 1: Basics -->
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is EMIR?</h2>
+        <p>EMIR stands for the <strong>European Market Infrastructure Regulation</strong> — officially EU Regulation No 648/2012. It was enacted following the 2008 global financial crisis to bring transparency and stability to the vast, previously opaque world of over-the-counter (OTC) derivatives trading in the European Union.</p>
+        <p>At its core, EMIR does three things: it mandates that certain OTC derivatives be <strong>centrally cleared</strong> through a Central Counterparty (CCP), it requires all derivative trades to be <strong>reported to Trade Repositories (TRs)</strong>, and it establishes <strong>risk mitigation techniques</strong> for uncleared trades (like margin exchange and portfolio reconciliation).</p>
+        <p>Think of EMIR as the EU's answer to the question: "Who traded what with whom, and are they safe to do so?" Before EMIR, if Bank A in Frankfurt bought an interest rate swap from Bank B in Paris, and Bank B then sold a similar swap to Bank C in Amsterdam, regulators had no visibility into this chain of obligations. If one bank failed, the ripple effect was invisible until it was catastrophic. EMIR changed that by requiring every trade to be logged in a central repository — like a public records office for financial contracts.</p>
+        <p>The regulation is enforced by <strong>ESMA (European Securities and Markets Authority)</strong> at the EU level, with national competent authorities (like the FCA in the UK, BaFin in Germany, and AMF in France) overseeing compliance within their jurisdictions. ESMA publishes detailed technical standards (RTS — Regulatory Technical Standards, and ITS — Implementing Technical Standards) that specify exactly what data must be reported and in what format.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 Key Insight</div>
+          <p>EMIR is unique in requiring <strong>both counterparties</strong> to report. If a UK bank trades with a German bank, both must submit their own reports to their respective TRs. This "double-sided" reporting creates a check-and-balance — TRs can reconcile the two reports to detect discrepancies.</p>
+        </div>
+      </div>
+
+      <!-- Section 2: Why Created -->
+      <div class="content-section" id="why-created">
+        <h2><span class="section-num">2</span> Why Was EMIR Created?</h2>
+        <p>The 2008 financial crisis exposed a fundamental flaw in global finance: the OTC derivatives market — worth hundreds of trillions of dollars — was almost entirely invisible to regulators. Banks, hedge funds, and corporations had entered into complex bilateral contracts with each other, building up enormous chains of mutual obligations that nobody fully understood.</p>
+        <p>When Lehman Brothers collapsed in September 2008, the panic was amplified by the fact that nobody knew exactly who was exposed to Lehman's failure. AIG, the US insurance giant, had written $440 billion of credit default swaps (CDS) — essentially insurance against bond defaults — and when the housing market crashed, it faced $185 billion in claims. The US government had to bail it out to prevent a cascade of failures across global banks.</p>
+        <p>The G20 Pittsburgh Summit of September 2009 set the agenda: all standardized OTC derivatives must be reported to Trade Repositories, cleared through CCPs where possible, and traded on regulated venues. The EU responded with EMIR in 2012, which entered into force on 16 August 2012. Reporting obligations began in February 2014.</p>
+        <h3>The Three Pillars of EMIR</h3>
+        <div class="grid-3" style="margin-top:1rem;">
+          <div class="card">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">📋</div>
+            <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">Reporting</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">All OTC and exchange-traded derivative trades must be reported to authorized TRs. Both counterparties report independently.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">🏛️</div>
+            <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">Central Clearing</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Standardized OTC derivatives must be cleared through ESMA-authorized CCPs (e.g., LCH, Eurex Clearing), reducing bilateral credit risk.</p>
+          </div>
+          <div class="card">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">🛡️</div>
+            <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.4rem;">Risk Mitigation</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Uncleared trades require margin exchange, portfolio reconciliation, dispute resolution processes, and daily valuation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Who Reports -->
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">3</span> Who Must Report?</h2>
+        <p>EMIR applies to <strong>counterparties established in the EU</strong> and, through equivalence agreements, to certain non-EU entities. Entities are classified into two main categories:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card">
+            <h4>🏦 Financial Counterparties (FCs)</h4>
+            <p>Banks, investment firms, insurance companies, UCITS funds, pension funds, credit institutions, AIFs (Alternative Investment Funds), and CCPs. FCs have the most comprehensive reporting obligations and the strictest deadlines.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>🏭 Non-Financial Counterparties (NFCs)</h4>
+            <p>Corporations, utilities, energy companies — any EU entity that is NOT a financial counterparty. Their obligations depend on whether they exceed the "clearing threshold" — classifying them as NFC+ or NFC-.</p>
+          </div>
+        </div>
+        <h3>NFC+ vs NFC- Threshold</h3>
+        <p>An NFC must calculate the rolling 30-day average notional of their OTC derivative positions (excluding hedging positions) and compare against ESMA thresholds:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Asset Class</th><th>Clearing Threshold (Gross Notional)</th><th>Reporting Impact</th></tr></thead>
+            <tbody>
+              <tr><td>Credit derivatives</td><td>€1 billion</td><td>If exceeded → NFC+, full clearing &amp; reporting</td></tr>
+              <tr><td>Equity derivatives</td><td>€1 billion</td><td>If exceeded → NFC+</td></tr>
+              <tr><td>Interest rate derivatives</td><td>€3 billion</td><td>If exceeded → NFC+</td></tr>
+              <tr><td>FX derivatives</td><td>€3 billion</td><td>If exceeded → NFC+</td></tr>
+              <tr><td>Commodity/Other derivatives</td><td>€3 billion</td><td>If exceeded → NFC+</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ Important: Aggregate Threshold</div>
+          <p>The threshold is aggregate across ALL asset classes. If the sum of all positions exceeds ANY single class threshold, the NFC breaches ALL thresholds and becomes NFC+ for all asset classes.</p>
+        </div>
+        <h3>Exemptions</h3>
+        <ul>
+          <li><strong>NFC-</strong> (below threshold): Still must report but no clearing obligation. May use Financial Counterparty to report on their behalf (delegated reporting).</li>
+          <li><strong>Intra-group trades</strong>: Trades between entities within the same corporate group may be exempt from clearing (but not reporting) under specific conditions.</li>
+          <li><strong>Pension schemes</strong>: Had a temporary clearing exemption (repeatedly extended) due to the difficulty of posting cash collateral.</li>
+          <li><strong>Third-country entities</strong>: Non-EU entities trading with EU counterparties are not directly subject to EMIR but their EU counterparty must ensure the trade is reported.</li>
+        </ul>
+      </div>
+
+      <!-- Section 4: What Must Be Reported -->
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">4</span> What Must Be Reported?</h2>
+        <h3>Instrument Types</h3>
+        <p>EMIR covers all derivative contracts as defined in MiFID II Annex I, Section C (4-10), including:</p>
+        <div class="field-list">
+          <div class="field-tag"><div class="field-tag-icon">IR</div><div class="field-tag-body"><div class="field-tag-name">Interest Rate Derivatives</div><div class="field-tag-desc">IRS, OIS, Swaptions, Caps/Floors, FRAs</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">FX</div><div class="field-tag-body"><div class="field-tag-name">FX Derivatives</div><div class="field-tag-desc">FX Forwards, FX Options, Cross-Currency Swaps, NDFs</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CR</div><div class="field-tag-body"><div class="field-tag-name">Credit Derivatives</div><div class="field-tag-desc">CDS (single-name &amp; index), Total Return Swaps on credit</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equity Derivatives</div><div class="field-tag-desc">Equity swaps, equity options, CFDs, warrants</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Derivatives</div><div class="field-tag-desc">Oil, gas, power, metals, agricultural derivatives</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">ET</div><div class="field-tag-body"><div class="field-tag-name">Exchange-Traded Derivatives</div><div class="field-tag-desc">ETDs listed on EU exchanges are also reportable under EMIR</div></div></div>
+        </div>
+        <h3>Lifecycle Events</h3>
+        <p>Every change to a trade throughout its life must be reported. The action types in pre-REFIT EMIR are:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Action Type</th><th>Code</th><th>Description</th><th>When Used</th></tr></thead>
+            <tbody>
+              <tr><td>New</td><td><span class="td-code">N</span></td><td>New trade execution</td><td>Day trade is executed</td></tr>
+              <tr><td>Modify</td><td><span class="td-code">M</span></td><td>Amendment to existing trade</td><td>Any change to trade economics or counterparty data</td></tr>
+              <tr><td>Cancel</td><td><span class="td-code">C</span></td><td>Cancellation of a report</td><td>Erroneous report correction (removes trade from record)</td></tr>
+              <tr><td>Terminate</td><td><span class="td-code">T</span></td><td>Early termination of a trade</td><td>When trade is closed out before maturity</td></tr>
+              <tr><td>Error</td><td><span class="td-code">E</span></td><td>Correction of an error</td><td>Fix a previously submitted incorrect report</td></tr>
+              <tr><td>Compress</td><td><span class="td-code">Z</span></td><td>Portfolio compression</td><td>Multiple trades compressed into one netted position</td></tr>
+              <tr><td>Position Component</td><td><span class="td-code">P</span></td><td>Position-level report</td><td>For ETDs reported as positions rather than individual trades</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Two Data Tables</h3>
+        <p>EMIR reports are structured around two distinct tables of information, each serving a different regulatory purpose:</p>
+        <div class="grid-2">
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.5rem;">📋 Table 1: Counterparty Data</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Information about the entities involved in the trade: LEIs of both counterparties, counterparty type (FC/NFC), clearing status, clearing threshold, broker LEI, beneficiary information, and whether delegated reporting is used.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.5rem;">📊 Table 2: Common Data</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Economics of the trade: UTI, product type/UPI, notional amounts, currencies, effective/maturity dates, strike rates, settlement method, collateral details, clearing information, and market valuation data.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Key Fields -->
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields</h2>
+        <p>EMIR (pre-REFIT) has <strong>129 reportable fields</strong>. Below are the most critical fields every T&T practitioner must know:</p>
+        <div class="table-wrap sticky-header">
+          <table id="emir-fields-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Field Name</th>
+                <th>Description</th>
+                <th>Example Value</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>UTI</td><td>Unique Trade Identifier — globally unique ID for the trade</td><td class="td-example">1030000000000000000001DTCC</td><td>Both counterparties must agree on the same UTI. Agreed hierarchically.</td></tr>
+              <tr><td>2</td><td>Counterparty 1 LEI</td><td>LEI of the reporting counterparty</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Must be an active 20-character ISO 17442 LEI</td></tr>
+              <tr><td>3</td><td>Counterparty 2 LEI</td><td>LEI of the other counterparty</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>If counterparty is a natural person, use "NATURAL_PERSON"</td></tr>
+              <tr><td>4</td><td>Counterparty 1 Type</td><td>Classification: FC or NFC</td><td class="td-example">F</td><td>F = Financial Counterparty, N = Non-Financial Counterparty</td></tr>
+              <tr><td>5</td><td>Sector of Counterparty 1</td><td>Nature of FC (bank, insurer, etc.)</td><td class="td-example">CDTI</td><td>ESMA classification codes: CDTI (credit institution), INVF (investment firm), etc.</td></tr>
+              <tr><td>6</td><td>Product Identifier (UPI)</td><td>Identifies the product type</td><td class="td-example">D7BYUK2SL</td><td>Under REFIT this becomes mandatory UPI via ANNA-DSB</td></tr>
+              <tr><td>7</td><td>Contract Type</td><td>Type of OTC derivative contract</td><td class="td-example">SW</td><td>SW=Swap, FW=Forward, OP=Option, FU=Future, etc.</td></tr>
+              <tr><td>8</td><td>Asset Class</td><td>Underlying asset class</td><td class="td-example">IR</td><td>IR, FX, EQ, CR, CO, OT</td></tr>
+              <tr><td>9</td><td>Underlying Identifier</td><td>ISIN or index ID of underlying</td><td class="td-example">EU000A1G0A90</td><td>ISIN for single names; index ID for index-based products</td></tr>
+              <tr><td>10</td><td>Notional Amount 1</td><td>Notional of leg 1 in the trade currency</td><td class="td-example">10000000.00</td><td>For cross-currency swaps, each leg has its own notional</td></tr>
+              <tr><td>11</td><td>Notional Currency 1</td><td>Currency of notional amount</td><td class="td-example">EUR</td><td>ISO 4217 3-letter currency code</td></tr>
+              <tr><td>12</td><td>Effective Date</td><td>Date the trade economics begin</td><td class="td-example">2024-01-15</td><td>ISO 8601 date format YYYY-MM-DD</td></tr>
+              <tr><td>13</td><td>Maturity Date</td><td>Date the trade ends (expiry/settlement)</td><td class="td-example">2034-01-15</td><td>Must be after effective date. Blank for open-ended trades.</td></tr>
+              <tr><td>14</td><td>Settlement Method</td><td>Cash, physical, or optional settlement</td><td class="td-example">C</td><td>C=Cash, P=Physical, O=Optional</td></tr>
+              <tr><td>15</td><td>Delivery Currency</td><td>Currency in which trade settles</td><td class="td-example">EUR</td><td>May differ from notional currency for cross-currency trades</td></tr>
+              <tr><td>16</td><td>Fixed Rate Leg 1</td><td>Fixed interest rate on leg 1</td><td class="td-example">0.0250</td><td>Decimal format. 2.5% = 0.0250. N/A for floating-only</td></tr>
+              <tr><td>17</td><td>Floating Rate Leg 2</td><td>Reference floating rate index</td><td class="td-example">EURIBOR-6M</td><td>ISDA rate name. Post-LIBOR uses RFR benchmarks like ESTR.</td></tr>
+              <tr><td>18</td><td>Execution Timestamp</td><td>Date and time of trade execution</td><td class="td-example">2024-01-15T10:30:00Z</td><td>ISO 8601 UTC datetime. Must be precise to seconds.</td></tr>
+              <tr><td>19</td><td>Action Type</td><td>Lifecycle event type</td><td class="td-example">N</td><td>N, M, C, T, E, Z, P — describes what changed</td></tr>
+              <tr><td>20</td><td>Reporting Counterparty</td><td>LEI of entity submitting the report</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>May differ from CP1 if delegated reporting is used</td></tr>
+              <tr><td>21</td><td>Clearing Counterparty</td><td>LEI of the CCP (if centrally cleared)</td><td class="td-example">HQLQZL4NHZ66BWQKS821</td><td>LCH, Eurex Clearing, ICE Clear Europe, etc.</td></tr>
+              <tr><td>22</td><td>Cleared</td><td>Whether the trade is centrally cleared</td><td class="td-example">Y</td><td>Y=Yes, N=No. Cleared trades have different reporting requirements.</td></tr>
+              <tr><td>23</td><td>Mark to Market Value</td><td>Current market valuation of the contract</td><td class="td-example">150000.00</td><td>Must be reported daily for financial counterparties</td></tr>
+              <tr><td>24</td><td>Collateral Portfolio Code</td><td>ID linking to collateral CSA</td><td class="td-example">COLL001</td><td>Used for portfolio margining; links trade to collateral agreement</td></tr>
+              <tr><td>25</td><td>Broker LEI</td><td>LEI of broker who arranged the trade</td><td class="td-example">BMPSM6PASZOP4P6XNZ34</td><td>Optional. Populated when a voice/electronic broker was used.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Section 6: Timeline -->
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">6</span> Regulatory Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot" style="font-size:0.65rem;">2012</div>
+            <div class="timeline-body">
+              <div class="timeline-date">4 July 2012</div>
+              <div class="timeline-title">EMIR Published in Official Journal</div>
+              <div class="timeline-desc">EU Regulation No 648/2012 enters into force on 16 August 2012. The three pillars — reporting, clearing, and risk mitigation — are established.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-1">
+            <div class="timeline-dot gold" style="font-size:0.65rem;">2014</div>
+            <div class="timeline-body">
+              <div class="timeline-date">12 February 2014</div>
+              <div class="timeline-title">Reporting Goes Live</div>
+              <div class="timeline-desc">Phase 1: Financial Counterparties and non-financial counterparties above thresholds must begin reporting all OTC derivative trades to authorized TRs.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-2">
+            <div class="timeline-dot purple" style="font-size:0.65rem;">2017</div>
+            <div class="timeline-body">
+              <div class="timeline-date">January 2017</div>
+              <div class="timeline-title">EMIR REFIT Consultation Begins</div>
+              <div class="timeline-desc">ESMA and the European Commission begin the Regulatory Fitness and Performance (REFIT) review to simplify and improve EMIR. Concerns about proportionality and data quality emerge.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-3">
+            <div class="timeline-dot green" style="font-size:0.65rem;">2019</div>
+            <div class="timeline-body">
+              <div class="timeline-date">17 June 2019</div>
+              <div class="timeline-title">EMIR REFIT Regulation Published</div>
+              <div class="timeline-desc">EU Regulation 2019/834 (EMIR REFIT) amends the original EMIR. Key changes: small FCs exempted from clearing for specific products, NFC threshold calculation simplified, delegated reporting expanded.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-4">
+            <div class="timeline-dot gold" style="font-size:0.65rem;">2022</div>
+            <div class="timeline-body">
+              <div class="timeline-date">December 2022</div>
+              <div class="timeline-title">New EMIR RTS/ITS Published</div>
+              <div class="timeline-desc">ESMA publishes final technical standards for the EMIR Refit reporting changes. ISO 20022 XML format adopted. 203 reportable fields confirmed. Implementation date set for April 2024.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot" style="background:var(--grad-indigo);font-size:0.65rem;">2024</div>
+            <div class="timeline-body">
+              <div class="timeline-date">29 April 2024</div>
+              <div class="timeline-title">EMIR REFIT Goes Live</div>
+              <div class="timeline-desc">The most significant overhaul of EMIR reporting since its inception. New format, new fields, new action types. All existing trades must be backloaded into the new format. <a href="emir-refit.html">See EMIR REFIT page →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 7: Repositories -->
+      <div class="content-section" id="repositories">
+        <h2><span class="section-num">7</span> Trade Repositories</h2>
+        <p>Under EMIR, Trade Repositories must be authorized by ESMA. As of 2024, the following TRs are authorized for EMIR reporting:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 DTCC (GTR Europe)</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">Depository Trust &amp; Clearing Corporation — the largest global trade repository. Operates GTR (Global Trade Repository) for EMIR. Based in London/Dublin post-Brexit. Accepts all five EMIR asset classes.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 Regis-TR</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">Joint venture between SWIFT and Bolsas y Mercados Españoles (BME). ESMA-authorized TR with significant share of European EMIR reporting. Also supports SFTR and FinfraG.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 UnaVista (LSEG)</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">London Stock Exchange Group's regulatory reporting platform. Authorized as both an EMIR TR and a MiFID II ARM/APA. Widely used by UK and European firms.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 ICE TVEL</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">ICE Trade Vault Europe — ESMA-authorized TR operated by Intercontinental Exchange. Popular for energy and commodity derivatives.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 KDPW</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">Polish central securities depository that operates an ESMA-authorized TR. Primary TR for Polish entities.</p>
+          </div>
+          <div class="card">
+            <h4 style="font-size:1rem;font-weight:700;margin-bottom:0.4rem;">🏦 DDRL (CME)</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;">CME's European TR, authorized post-Brexit. Less common but available for CME-cleared trades.</p>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="callout-title">📌 TR Selection</div>
+          <p>Counterparties are free to choose which ESMA-authorized TR to use. However, for reconciliation to work effectively, both counterparties ideally use the same TR — or TRs that have data-sharing agreements (called "TR-to-TR pairing"). ESMA publishes UTI reconciliation statistics publicly.</p>
+        </div>
+      </div>
+
+      <!-- Section 8: Workflow -->
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> Reporting Workflow</h2>
+        <p>The complete EMIR reporting workflow from trade execution to reconciliation confirmation:</p>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 880 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background grid -->
+            <defs>
+              <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#6366f1"/>
+              </marker>
+              <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/>
+              </marker>
+              <marker id="arrowhead-gold" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#f59e0b"/>
+              </marker>
+            </defs>
+
+            <!-- Step 1: Trade Execution -->
+            <g class="flow-node" style="animation-delay:0s;">
+              <rect x="20" y="220" width="110" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="75" y="245" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Trade</text>
+              <text x="75" y="262" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Execution</text>
+              <text x="75" y="295" text-anchor="middle" fill="#94a3b8" font-size="9">T+0</text>
+            </g>
+
+            <!-- Arrow 1→2 -->
+            <line class="flow-arrow" x1="132" y1="250" x2="168" y2="250" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrowhead)" style="animation-delay:0.2s;"/>
+
+            <!-- Step 2: Eligibility Check -->
+            <g class="flow-node" style="animation-delay:0.15s;">
+              <rect x="170" y="220" width="110" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="225" y="245" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Eligibility</text>
+              <text x="225" y="262" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Check</text>
+              <text x="225" y="295" text-anchor="middle" fill="#94a3b8" font-size="9">In-scope?</text>
+            </g>
+
+            <!-- Decision diamond -->
+            <g class="flow-node" style="animation-delay:0.3s;">
+              <polygon points="225,310 255,340 225,370 195,340" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/>
+              <text x="225" y="344" text-anchor="middle" fill="#f87171" font-size="10" font-weight="700">In</text>
+              <text x="225" y="356" text-anchor="middle" fill="#f87171" font-size="10" font-weight="700">scope?</text>
+            </g>
+            <line x1="225" y1="282" x2="225" y2="308" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowhead-gold)"/>
+            <!-- No path -->
+            <line x1="255" y1="340" x2="320" y2="340" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+            <text x="290" y="330" text-anchor="middle" fill="#94a3b8" font-size="9">No → Skip</text>
+
+            <!-- Arrow to next (yes) -->
+            <line x1="225" y1="372" x2="225" y2="395" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrowhead-green)"/>
+            <text x="238" y="387" fill="#34d399" font-size="9">Yes</text>
+
+            <!-- Step 3 below decision -->
+            <g class="flow-node" style="animation-delay:0.45s;">
+              <rect x="170" y="397" width="110" height="60" rx="10" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/>
+              <text x="225" y="422" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Data</text>
+              <text x="225" y="438" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Enrichment</text>
+              <text x="225" y="468" text-anchor="middle" fill="#94a3b8" font-size="9">LEI, UTI, UPI</text>
+            </g>
+
+            <!-- Arrow 3→4 -->
+            <line class="flow-arrow" x1="282" y1="427" x2="318" y2="427" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrowhead)" style="animation-delay:0.6s;"/>
+
+            <!-- Step 4: Validation -->
+            <g class="flow-node" style="animation-delay:0.6s;">
+              <rect x="320" y="397" width="110" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="375" y="422" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Validation</text>
+              <text x="375" y="468" text-anchor="middle" fill="#94a3b8" font-size="9">Schema, rules</text>
+            </g>
+
+            <!-- Fail path -->
+            <g class="flow-node" style="animation-delay:0.7s;">
+              <rect x="320" y="490" width="110" height="25" rx="6" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1"/>
+              <text x="375" y="507" text-anchor="middle" fill="#f87171" font-size="9" font-weight="600">Reject → Fix &amp; Retry</text>
+            </g>
+            <line x1="375" y1="458" x2="375" y2="488" stroke="#ef4444" stroke-width="1" stroke-dasharray="4,3"/>
+
+            <!-- Arrow 4→5 -->
+            <line class="flow-arrow" x1="432" y1="427" x2="468" y2="427" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrowhead)" style="animation-delay:0.75s;"/>
+
+            <!-- Step 5: Submission -->
+            <g class="flow-node" style="animation-delay:0.75s;">
+              <rect x="470" y="397" width="110" height="60" rx="10" fill="rgba(139,92,246,0.2)" stroke="#8b5cf6" stroke-width="1.5"/>
+              <text x="525" y="422" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">TR</text>
+              <text x="525" y="438" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Submission</text>
+              <text x="525" y="468" text-anchor="middle" fill="#94a3b8" font-size="9">DTCC / Regis-TR</text>
+            </g>
+
+            <!-- Arrow 5→6 -->
+            <line class="flow-arrow" x1="582" y1="427" x2="618" y2="427" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrowhead)" style="animation-delay:0.9s;"/>
+
+            <!-- Step 6: Acknowledgment -->
+            <g class="flow-node" style="animation-delay:0.9s;">
+              <rect x="620" y="397" width="110" height="60" rx="10" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/>
+              <text x="675" y="422" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">ACK /</text>
+              <text x="675" y="438" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">NACK</text>
+              <text x="675" y="468" text-anchor="middle" fill="#94a3b8" font-size="9">T+1 deadline</text>
+            </g>
+
+            <!-- Arrow 6→7 -->
+            <line class="flow-arrow" x1="732" y1="427" x2="768" y2="427" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrowhead)" style="animation-delay:1.05s;"/>
+
+            <!-- Step 7: Reconciliation -->
+            <g class="flow-node" style="animation-delay:1.05s;">
+              <rect x="770" y="397" width="110" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="825" y="422" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">UTI Recon-</text>
+              <text x="825" y="438" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">ciliation</text>
+              <text x="825" y="468" text-anchor="middle" fill="#94a3b8" font-size="9">Pair-off match</text>
+            </g>
+
+            <!-- Top labels -->
+            <text x="440" y="40" text-anchor="middle" fill="#6366f1" font-size="14" font-weight="700">EMIR Reporting Workflow</text>
+            <text x="440" y="60" text-anchor="middle" fill="#94a3b8" font-size="11">Trade Execution → TR Submission → Reconciliation</text>
+
+            <!-- Top system diagram -->
+            <g class="flow-node" style="animation-delay:0.1s;">
+              <rect x="20" y="80" width="840" height="110" rx="12" fill="rgba(255,255,255,0.02)" stroke="rgba(99,102,241,0.2)" stroke-width="1" stroke-dasharray="6,4"/>
+              <text x="440" y="105" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="600">SYSTEMS INVOLVED</text>
+              <rect x="40" y="115" width="130" height="55" rx="8" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.3)" stroke-width="1"/>
+              <text x="105" y="138" text-anchor="middle" fill="#a5b4fc" font-size="10" font-weight="600">Trading System</text>
+              <text x="105" y="153" text-anchor="middle" fill="#64748b" font-size="9">(Bloomberg/Murex)</text>
+              <rect x="200" y="115" width="130" height="55" rx="8" fill="rgba(245,158,11,0.1)" stroke="rgba(245,158,11,0.3)" stroke-width="1"/>
+              <text x="265" y="138" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">AxiomSL T&amp;T</text>
+              <text x="265" y="153" text-anchor="middle" fill="#64748b" font-size="9">(Enrichment &amp; Rules)</text>
+              <rect x="360" y="115" width="130" height="55" rx="8" fill="rgba(139,92,246,0.1)" stroke="rgba(139,92,246,0.3)" stroke-width="1"/>
+              <text x="425" y="138" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="600">Validation Engine</text>
+              <text x="425" y="153" text-anchor="middle" fill="#64748b" font-size="9">(ESMA Schema)</text>
+              <rect x="520" y="115" width="130" height="55" rx="8" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.3)" stroke-width="1"/>
+              <text x="585" y="138" text-anchor="middle" fill="#34d399" font-size="10" font-weight="600">TR Gateway</text>
+              <text x="585" y="153" text-anchor="middle" fill="#64748b" font-size="9">(DTCC / Regis-TR)</text>
+              <rect x="680" y="115" width="160" height="55" rx="8" fill="rgba(245,158,11,0.1)" stroke="rgba(245,158,11,0.3)" stroke-width="1"/>
+              <text x="760" y="138" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">Reconciliation Module</text>
+              <text x="760" y="153" text-anchor="middle" fill="#64748b" font-size="9">(UTI Pair-off)</text>
+            </g>
+          </svg>
+        </div>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.75rem;">Note: Both Counterparty A and Counterparty B independently execute steps 2–7. TRs then reconcile the two independent reports using the UTI as the matching key.</p>
+      </div>
+
+      <!-- Section 9: Challenges -->
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges &amp; Pitfalls</h2>
+        <div class="grid-2" style="margin-bottom:1.5rem;">
+          <div class="info-card danger">
+            <h4>🚨 UTI Generation &amp; Agreement</h4>
+            <p>The UTI must be agreed between both counterparties. The ESMA UTI hierarchy (regulated market → CCP → selling counterparty → buying counterparty) helps resolve conflicts, but in practice, many firms struggle with UTI mismatches, especially for legacy and non-standard trades.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ LEI Expiry</h4>
+            <p>LEIs expire annually and must be renewed. Reporting with an expired LEI is a regulatory breach. Firms must maintain an LEI registry and monitor renewal dates. Many firms have been fined for reporting with expired counterparty LEIs.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>⚠️ Backloading</h4>
+            <p>When EMIR first went live in 2014 (and again with REFIT in 2024), firms had to backload all existing open trades into the new format. This is technically complex and error-prone, particularly for trades executed years earlier.</p>
+          </div>
+          <div class="info-card danger">
+            <h4>🚨 Reconciliation Breaks</h4>
+            <p>TRs compare the two independent reports and flag "reconciliation breaks" where fields don't match. Common breaks include: notional amount rounding, date formats, UPI discrepancies, and collateral data mismatches. These must be investigated and resolved.</p>
+          </div>
+          <div class="info-card">
+            <h4>📌 Delegated Reporting Gaps</h4>
+            <p>When an FC reports on behalf of an NFC-, the FC is responsible for the accuracy of both sides. In practice, NFCs often don't provide all the data the FC needs. Clear data-sharing agreements are essential.</p>
+          </div>
+          <div class="info-card success">
+            <h4>✅ Best Practice: Pre-Trade Eligibility</h4>
+            <p>Build eligibility checks into the pre-trade workflow. Determine reportability before a trade is executed, not after. This avoids T+1 deadline breaches for trades that weren't flagged as reportable in time.</p>
+          </div>
+        </div>
+        <div class="callout danger">
+          <div class="callout-title">⚡ Penalties for Non-Compliance</div>
+          <p>ESMA can impose fines of up to <strong>€5 million</strong> on financial counterparties for systematic reporting failures. National competent authorities (FCA, BaFin, AMF) can impose additional penalties. Persistent reconciliation breaks exceeding tolerance thresholds can trigger supervisory action.</p>
+        </div>
+      </div>
+
+      <!-- Section 10: Quick Reference -->
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">EMIR at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Full Name</div><div class="quick-ref-value">European Market Infrastructure Regulation</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">EU Regulation No 648/2012</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">ESMA + national NCAs</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+1 (next business day)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Double-sided (both counterparties)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Number of Fields</div><div class="quick-ref-value">129 (pre-REFIT)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Format</div><div class="quick-ref-value">CSV / XML (pre-REFIT)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Identifiers</div><div class="quick-ref-value">UTI, LEI, UPI</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Asset Classes</div><div class="quick-ref-value">IR, FX, CR, EQ, CO + ETDs</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repositories</div><div class="quick-ref-value">DTCC, Regis-TR, UnaVista, ICE TVEL, KDPW</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Daily Valuation</div><div class="quick-ref-value">Required for FCs</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Max Penalty</div><div class="quick-ref-value">€5 million (systematic failures)</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="emir-refit.html" class="btn btn-primary">→ EMIR REFIT (2024 Overhaul)</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Trade Repositories</a>
+          <a href="eligibility.html" class="btn btn-outline">🔍 Eligibility Framework</a>
+          <a href="reconciliation.html" class="btn btn-outline">⚖️ Reconciliation Guide</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div>
+      <p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p>
+    </div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CFTC — Commodity Futures Trading Commission | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">CFTC</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇺🇸</span>
+      <span class="badge badge-us">United States</span>
+      <span class="badge badge-live">● CFTC Rewrite: 2022–2024</span>
+    </div>
+    <h1>CFTC — Commodity Futures Trading Commission Swap Reporting</h1>
+    <p>CFTC Parts 43, 45, 46 — the detailed technical rules governing US swap reporting. The 2022 CFTC Rewrite overhauled all reporting standards with new action types, mandatory UPI, harmonised UTI, and alignment with CPMI-IOSCO global standards.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-us">Parts 43 / 45 / 46</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Real-time + T+1</span>
+      <span class="badge" style="background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3);">SDR Reporting</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">Rewrite 2022</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. CFTC Overview</a></li>
+        <li><a href="#parts">2. Parts 43, 45 &amp; 46</a></li>
+        <li><a href="#rewrite">3. CFTC Rewrite 2022</a></li>
+        <li><a href="#who-reports">4. Who Must Report?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#large-trader">6. Large Trader Reporting</a></li>
+        <li><a href="#timeline">7. Timeline</a></li>
+        <li><a href="#workflow">8. Workflow</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> CFTC Overview</h2>
+        <p>The <strong>Commodity Futures Trading Commission (CFTC)</strong> is an independent US government agency that regulates the US derivatives markets including futures, options, and swaps on commodities, interest rates, foreign exchange, and credit. Established in 1974, the CFTC gained dramatically expanded authority over OTC swaps through the Dodd-Frank Act of 2010.</p>
+        <p>The CFTC's reporting rules are codified in the Code of Federal Regulations (CFR) Title 17. The three most important parts for T&T reporting are <strong>Part 43</strong> (real-time public reporting), <strong>Part 45</strong> (regulatory reporting), and <strong>Part 46</strong> (historical swap reporting for pre-Dodd-Frank trades). The 2022 CFTC Rewrite substantially revised all three parts, phased in from December 2022 through May 2024.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 CFTC vs Dodd-Frank</div>
+          <p>Dodd-Frank is the <em>law</em> (passed by Congress) that gives the CFTC authority. The CFTC <em>rules</em> (Parts 43, 45, 46) are the detailed technical standards the CFTC issues under that authority. Think of Dodd-Frank as the "what must be done" and CFTC rules as the "exactly how to do it."</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="parts">
+        <h2><span class="section-num">2</span> Parts 43, 45 &amp; 46 — Explained</h2>
+        <div class="grid-3" style="margin:1.25rem 0;">
+          <div class="card" style="border-top:3px solid var(--accent-rose);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-rose);margin-bottom:0.75rem;">📢 Part 43 — Real-Time Public</h4>
+            <ul style="font-size:0.85rem;color:var(--text-secondary);line-height:1.9;">
+              <li>Public dissemination of swap data</li>
+              <li>Price, size, timestamp published publicly</li>
+              <li>Block trade delays (15 min to 48 hrs)</li>
+              <li>Notional capping for large trades</li>
+              <li>As soon as technologically practicable</li>
+              <li>SDR publishes to public tape</li>
+            </ul>
+          </div>
+          <div class="card" style="border-top:3px solid var(--accent-indigo);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-indigo);margin-bottom:0.75rem;">🔒 Part 45 — Regulatory</h4>
+            <ul style="font-size:0.85rem;color:var(--text-secondary);line-height:1.9;">
+              <li>Full regulatory reporting to CFTC via SDR</li>
+              <li>Complete counterparty identification</li>
+              <li>All lifecycle events (NEWT, MODI, TERM…)</li>
+              <li>T+1 for most swaps</li>
+              <li>Real-time for cleared swaps</li>
+              <li>CFTC uses for surveillance &amp; monitoring</li>
+            </ul>
+          </div>
+          <div class="card" style="border-top:3px solid var(--accent-gold);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-gold);margin-bottom:0.75rem;">📦 Part 46 — Historical</h4>
+            <ul style="font-size:0.85rem;color:var(--text-secondary);line-height:1.9;">
+              <li>Pre-Dodd-Frank legacy swaps</li>
+              <li>Trades existing before Oct 2010</li>
+              <li>One-time backloading requirement</li>
+              <li>Simpler field set than Part 45</li>
+              <li>Matured trades mostly off books now</li>
+              <li>Minimal ongoing relevance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="rewrite">
+        <h2><span class="section-num">3</span> The 2022 CFTC Rewrite</h2>
+        <p>On 6 December 2022, the CFTC published final rules overhauling its swap reporting framework — the most significant change since reporting began in 2012. The rewrite aligns US reporting with CPMI-IOSCO global harmonisation standards (the same standards that drove EMIR REFIT).</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Area</th><th>Before Rewrite</th><th>After Rewrite (2022)</th></tr></thead>
+            <tbody>
+              <tr><td>Action Types</td><td>Non-standard, SDR-specific codes</td><td>NEWT, MODI, CORR, TERM, EROR, COMP, POSC (aligned with CPMI-IOSCO)</td></tr>
+              <tr><td>USI Format</td><td>20-character alphanumeric, SDR prefix</td><td>Harmonised with global UTI format (52 chars max)</td></tr>
+              <tr><td>UPI</td><td>Not required</td><td>Mandatory from January 2024</td></tr>
+              <tr><td>Critical Data Elements</td><td>CFTC-specific field definitions</td><td>Aligned with CPMI-IOSCO 105 critical data elements</td></tr>
+              <tr><td>Reporting Hierarchy</td><td>SD &gt; MSP &gt; Non-SD</td><td>Clarified and updated; platform reporting expanded</td></tr>
+              <tr><td>Reporting Deadline</td><td>T+1 / real-time (complex rules)</td><td>Simplified: T+1 for most; real-time for cleared on SEF</td></tr>
+              <tr><td>Phase-in</td><td>N/A</td><td>Dec 2022 (Part 46) → Oct 2023 (Parts 43/45 SDRs) → Jan 2024 (SDs) → May 2024 (others)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ CFTC Rewrite Phase-in Timeline</div>
+          <p>The CFTC Rewrite was phased in: SDRs went live first (October 2023), then Swap Dealers (January 2024), then all other reporting counterparties (May 2024). Firms had to maintain dual-format capability during the transition.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">4</span> Who Must Report?</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Entity Type</th><th>Obligation</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Swap Dealers (SDs)</strong></td><td>Primary reporter for all trades they are party to. Must register with CFTC.</td><td>JPMorgan, Goldman Sachs, Citigroup, Deutsche Bank</td></tr>
+              <tr><td><strong>Major Swap Participants (MSPs)</strong></td><td>Reports when SD not a counterparty. High reporting obligations like SDs.</td><td>Large hedge funds with massive derivatives books</td></tr>
+              <tr><td><strong>DCOs / CCPs</strong></td><td>Report cleared swap data for trades processed through them</td><td>CME Clearing, LCH SwapClear</td></tr>
+              <tr><td><strong>SEFs / DCMs</strong></td><td>Report trades executed on their platforms (as platform)</td><td>Bloomberg SEF, tradeSEF, CME Globex</td></tr>
+              <tr><td><strong>Non-SD/Non-MSP</strong></td><td>Report only when not trading with an SD or MSP. Can delegate.</td><td>Corporates, asset managers without SD registration</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields — CFTC Part 45</h2>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field</th><th>Description</th><th>Example</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>USI (Unique Swap Identifier)</td><td>Globally unique swap ID</td><td class="td-example">1030000000000000000001DTCC</td><td>Post-Rewrite: aligned with CPMI-IOSCO UTI format</td></tr>
+              <tr><td>2</td><td>UPI</td><td>Unique Product Identifier from ANNA-DSB</td><td class="td-example">B5I2CPYIEFJ87</td><td>Mandatory from January 2024</td></tr>
+              <tr><td>3</td><td>Reporting Counterparty LEI</td><td>LEI of reporting entity</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Must match CFTC registration</td></tr>
+              <tr><td>4</td><td>Other Counterparty LEI</td><td>LEI of non-reporting party</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>Or "CFTC Interim Compliant Identifier" if no LEI</td></tr>
+              <tr><td>5</td><td>Asset Class</td><td>Swap asset class</td><td class="td-example">IR</td><td>IR, FX, CR, EQ, OT</td></tr>
+              <tr><td>6</td><td>Contract Type</td><td>Specific derivative type</td><td class="td-example">IRS</td><td>IRS, CDS, FXS, etc.</td></tr>
+              <tr><td>7</td><td>Event Type</td><td>Lifecycle event (post-Rewrite)</td><td class="td-example">NEWT</td><td>NEWT, MODI, CORR, TERM, EROR, COMP, POSC, VALU, MARU</td></tr>
+              <tr><td>8</td><td>Execution Timestamp</td><td>Trade execution datetime (UTC)</td><td class="td-example">2024-01-15T20:30:00Z</td><td>UTC. For Part 43: triggers real-time clock.</td></tr>
+              <tr><td>9</td><td>Notional Amount</td><td>Trade notional value</td><td class="td-example">50000000.00</td><td>USD or currency of notional</td></tr>
+              <tr><td>10</td><td>Fixed Rate</td><td>Fixed leg interest rate</td><td class="td-example">0.0525</td><td>5.25% = 0.0525 decimal format</td></tr>
+              <tr><td>11</td><td>Floating Rate Index</td><td>Reference benchmark rate</td><td class="td-example">SOFR</td><td>SOFR, EFFR (post-LIBOR). No more USD LIBOR.</td></tr>
+              <tr><td>12</td><td>Effective Date</td><td>Trade start date</td><td class="td-example">2024-01-17</td><td>YYYY-MM-DD</td></tr>
+              <tr><td>13</td><td>Expiration Date</td><td>Trade maturity</td><td class="td-example">2034-01-17</td><td></td></tr>
+              <tr><td>14</td><td>Cleared</td><td>Centrally cleared indicator</td><td class="td-example">Y</td><td>Y/N. Cleared = real-time reporting required.</td></tr>
+              <tr><td>15</td><td>CCP/DCO LEI</td><td>Clearing house identifier</td><td class="td-example">HQLQZL4NHZ66BWQKS821</td><td>CME Clearing, LCH, ICE Clear Credit</td></tr>
+              <tr><td>16</td><td>Platform Identifier (MIC)</td><td>Execution venue</td><td class="td-example">XOFF</td><td>XOFF = off-venue / bilateral OTC</td></tr>
+              <tr><td>17</td><td>Block Trade Flag</td><td>Qualifies for delayed Part 43 publication</td><td class="td-example">Y</td><td>Block thresholds set per product by CFTC</td></tr>
+              <tr><td>18</td><td>SDR Submission Timestamp</td><td>When report was submitted</td><td class="td-example">2024-01-15T20:30:45Z</td><td>Compared to execution time for latency compliance</td></tr>
+              <tr><td>19</td><td>Reporting Obligation</td><td>Which rule requires this report</td><td class="td-example">Part 45</td><td>Part 43, Part 45, or both</td></tr>
+              <tr><td>20</td><td>Jurisdiction</td><td>Regulatory jurisdiction of the trade</td><td class="td-example">US</td><td>US, EU, UK, etc. for cross-border tracking</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="large-trader">
+        <h2><span class="section-num">6</span> Large Trader Reporting — Part 20</h2>
+        <p>Separate from swap reporting, CFTC <strong>Part 20</strong> requires Large Traders to report their swap positions to the CFTC directly (not via SDR). This is distinct from the trade-by-trade reporting of Parts 43/45.</p>
+        <div class="info-card warning">
+          <h4>⚠️ Large Trader Thresholds</h4>
+          <p>Part 20 applies to any person holding a swap position that references a physical commodity at or above CFTC-set thresholds. Reports must be submitted to the CFTC on a daily basis, by noon Eastern Time for the prior day's positions.</p>
+        </div>
+        <h3>SBSR — Security-Based Swap Reporting (SEC)</h3>
+        <p>For single-name CDS and equity swaps (SEC jurisdiction), the Security-Based Swap Reporting rules (SBSR) mirror CFTC reporting but are administered by the SEC. Key differences:</p>
+        <ul>
+          <li>Reported to SEC-registered Security-Based Swap Data Repositories (SBSDRs)</li>
+          <li>DTCC is the primary SBSDR</li>
+          <li>Implementation delayed significantly — public reporting began November 2021, regulatory reporting February 2022</li>
+          <li>Separate field set from CFTC Part 45 despite similar concepts</li>
+        </ul>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">7</span> CFTC Reporting Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll"><div class="timeline-dot" style="font-size:0.65rem;">2010</div><div class="timeline-body"><div class="timeline-date">July 2010</div><div class="timeline-title">Dodd-Frank Enacted</div><div class="timeline-desc">CFTC granted authority to regulate OTC swaps. Rulemaking process begins for Parts 43, 45, 46.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-1"><div class="timeline-dot gold">2012</div><div class="timeline-body"><div class="timeline-date">October 2012</div><div class="timeline-title">Swap Reporting Goes Live</div><div class="timeline-desc">Parts 43 and 45 reporting begins. DTCC DDR and Bloomberg SDR register and begin accepting reports.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-2"><div class="timeline-dot purple">2014</div><div class="timeline-body"><div class="timeline-date">2014</div><div class="timeline-title">SEF Trading Mandatory</div><div class="timeline-desc">Made-available-to-trade (MAT) determinations effective. Standardised IRS and CDS index must trade on SEFs.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-3"><div class="timeline-dot green">2022</div><div class="timeline-body"><div class="timeline-date">December 2022</div><div class="timeline-title">CFTC Rewrite Final Rules</div><div class="timeline-desc">CFTC publishes final amended rules for Parts 43, 45, 46. Aligns with CPMI-IOSCO. Phased implementation schedule: Dec 2022 through May 2024.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-4"><div class="timeline-dot">2024</div><div class="timeline-body"><div class="timeline-date">January–May 2024</div><div class="timeline-title">CFTC Rewrite Full Implementation</div><div class="timeline-desc">All swap dealers, MSPs, and counterparties fully on new format. UPI mandatory. New action type codes (NEWT, MODI, etc.) required across all SDRs.</div></div></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> CFTC Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 860 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="carr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/></marker>
+            </defs>
+            <text x="430" y="25" text-anchor="middle" fill="#ef4444" font-size="13" font-weight="700">CFTC Swap Reporting — Part 43 &amp; Part 45 Flow</text>
+
+            <g class="flow-node" style="animation-delay:0s;"><rect x="20" y="50" width="100" height="55" rx="8" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/><text x="70" y="75" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Swap</text><text x="70" y="89" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Executed</text><text x="70" y="100" text-anchor="middle" fill="#94a3b8" font-size="8">T+0</text></g>
+            <line class="flow-arrow" x1="122" y1="77" x2="148" y2="77" stroke="#ef4444" stroke-width="1.5" marker-end="url(#carr)"/>
+
+            <g class="flow-node" style="animation-delay:0.1s;"><rect x="150" y="50" width="110" height="55" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="205" y="70" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Reporting Party</text><text x="205" y="84" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Identified</text><text x="205" y="98" text-anchor="middle" fill="#94a3b8" font-size="8">SD &gt; MSP &gt; Other</text></g>
+            <line class="flow-arrow" x1="262" y1="77" x2="288" y2="77" stroke="#ef4444" stroke-width="1.5" marker-end="url(#carr)"/>
+
+            <g class="flow-node" style="animation-delay:0.2s;"><rect x="290" y="50" width="110" height="55" rx="8" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="345" y="70" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text><text x="345" y="84" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Enrichment</text><text x="345" y="98" text-anchor="middle" fill="#94a3b8" font-size="8">USI, UPI, LEI</text></g>
+            <line class="flow-arrow" x1="402" y1="77" x2="428" y2="77" stroke="#ef4444" stroke-width="1.5" marker-end="url(#carr)"/>
+
+            <g class="flow-node" style="animation-delay:0.3s;"><rect x="430" y="50" width="110" height="55" rx="8" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/><text x="485" y="70" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">SDR Submit</text><text x="485" y="84" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">DTCC / BBG</text><text x="485" y="98" text-anchor="middle" fill="#94a3b8" font-size="8">Real-time or T+1</text></g>
+            <line x1="542" y1="63" x2="568" y2="48" stroke="rgba(239,68,68,0.6)" stroke-width="1.5" marker-end="url(#carr)"/>
+            <line x1="542" y1="90" x2="568" y2="105" stroke="rgba(99,102,241,0.6)" stroke-width="1.5" marker-end="url(#carr)"/>
+
+            <g class="flow-node" style="animation-delay:0.4s;"><rect x="570" y="30" width="130" height="42" rx="8" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/><text x="635" y="48" text-anchor="middle" fill="#f87171" font-size="10" font-weight="600">Part 43 — Public Tape</text><text x="635" y="63" text-anchor="middle" fill="#94a3b8" font-size="8">Bloomberg, ICE (real-time public)</text></g>
+
+            <g class="flow-node" style="animation-delay:0.46s;"><rect x="570" y="85" width="130" height="42" rx="8" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/><text x="635" y="103" text-anchor="middle" fill="#818cf8" font-size="10" font-weight="600">Part 45 — CFTC DB</text><text x="635" y="118" text-anchor="middle" fill="#94a3b8" font-size="8">Regulatory surveillance only</text></g>
+
+            <line x1="702" y1="51" x2="728" y2="51" stroke="rgba(239,68,68,0.6)" stroke-width="1.5" marker-end="url(#carr)"/>
+            <line x1="702" y1="106" x2="728" y2="106" stroke="rgba(99,102,241,0.6)" stroke-width="1.5" marker-end="url(#carr)"/>
+
+            <g class="flow-node" style="animation-delay:0.55s;"><rect x="730" y="30" width="120" height="42" rx="8" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/><text x="790" y="48" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">Market</text><text x="790" y="62" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">Participants</text></g>
+            <g class="flow-node" style="animation-delay:0.60s;"><rect x="730" y="85" width="120" height="42" rx="8" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.5"/><text x="790" y="103" text-anchor="middle" fill="#f87171" font-size="10" font-weight="600">CFTC</text><text x="790" y="117" text-anchor="middle" fill="#f87171" font-size="10" font-weight="600">Commissioners</text></g>
+
+            <!-- Block trade note -->
+            <rect x="20" y="150" width="840" height="130" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(245,158,11,0.2)" stroke-width="1"/>
+            <text x="440" y="175" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700">Block Trade &amp; Cap Rules (Part 43)</text>
+            <text x="440" y="198" text-anchor="middle" fill="#94a3b8" font-size="10">Block trades get delayed public reporting: 15 min (liquid products) to 48 hrs (illiquid)</text>
+            <text x="440" y="218" text-anchor="middle" fill="#94a3b8" font-size="10">Notional capping: large trades published with capped notional to protect identity</text>
+            <text x="440" y="238" text-anchor="middle" fill="#94a3b8" font-size="10">Block thresholds defined per product by CFTC in notional amount terms (e.g., USD IRS &gt; $250M)</text>
+            <text x="440" y="258" text-anchor="middle" fill="#94a3b8" font-size="10">SEF-executed trades that qualify as block can still be executed off-SEF bilaterally</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 Dual Reporting Complexity</h4><p>A cross-border swap may require simultaneous reporting under CFTC Part 45 AND EMIR REFIT. The CFTC/ESMA substituted compliance arrangements reduce but don't eliminate double-reporting. USI/UTI harmonisation helps data matching.</p></div>
+          <div class="info-card warning"><h4>⚠️ Real-Time Latency for Part 43</h4><p>"As soon as technologically practicable" means typically within seconds for cleared swaps and within 15 minutes for bilateral. Any system latency or data enrichment delay can cause a violation.</p></div>
+          <div class="info-card warning"><h4>⚠️ SOFR Transition</h4><p>USD LIBOR ceased June 2023. All floating rate references in swap reports must use SOFR, EFFR, or other approved RFRs. Legacy LIBOR references required remediation reports and careful management of historical data.</p></div>
+          <div class="info-card"><h4>📌 Block Trade Determination</h4><p>Determining if a trade qualifies as a block (and therefore gets delayed Part 43 publication) requires knowing the current block threshold for that specific product. Thresholds change and are published by CFTC periodically.</p></div>
+          <div class="info-card success"><h4>✅ SDR Reconciliation</h4><p>Unlike EMIR (TR-to-TR reconciliation), the CFTC model is single-sided — the SDR receives one report and forwards it to CFTC. Reconciliation in the US context means ensuring the SDR's data matches the reporting firm's internal records.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">CFTC Swap Reporting at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">CFTC (Commodity Futures Trading Commission)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Rules</div><div class="quick-ref-value">17 CFR Parts 43, 45, 46, 20</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Start</div><div class="quick-ref-value">October 2012; Rewrite May 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Public Reporting</div><div class="quick-ref-value">Part 43 — real-time (ASTP)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulatory Reporting</div><div class="quick-ref-value">Part 45 — T+1 or real-time</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Unique ID</div><div class="quick-ref-value">USI (harmonised with global UTI post-Rewrite)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Product ID</div><div class="quick-ref-value">UPI (mandatory from Jan 2024)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">SDRs</div><div class="quick-ref-value">DTCC DDR, Bloomberg SDR, CMESDR, ICE Trade Vault</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Action Types</div><div class="quick-ref-value">NEWT, MODI, CORR, TERM, EROR, COMP (post-Rewrite)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Single-sided (SD/platform primary reporter)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Scope</div><div class="quick-ref-value">IRS, FX, CDS index, commodity, equity swaps (CFTC side)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">SEC Side</div><div class="quick-ref-value">SBSR for equity swaps &amp; single-name CDS</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="dodd-frank.html" class="btn btn-outline">← Dodd-Frank Overview</a>
+          <a href="asic.html" class="btn btn-primary">→ ASIC</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 SDRs &amp; TRs</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

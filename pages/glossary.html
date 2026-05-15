@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glossary — T&T Reporting Terms | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .glossary-search { width:100%; padding:1rem 1.5rem; background:rgba(255,255,255,0.05); border:1px solid rgba(99,102,241,0.3); border-radius:12px; color:#e2e8f0; font-size:1rem; font-family:Inter,sans-serif; margin-bottom:2rem; outline:none; }
+    .glossary-search:focus { border-color:#6366f1; background:rgba(99,102,241,0.08); }
+    .glossary-search::placeholder { color:#64748b; }
+    .glossary-letter { font-size:2rem; font-weight:800; color:#6366f1; margin:2rem 0 1rem; border-bottom:1px solid rgba(99,102,241,0.2); padding-bottom:0.5rem; }
+    .glossary-item { padding:1.25rem 0; border-bottom:1px solid rgba(255,255,255,0.05); display:flex; gap:2rem; align-items:flex-start; }
+    .glossary-item:last-child { border-bottom:none; }
+    .glossary-term { min-width:200px; font-weight:700; color:#a5b4fc; font-size:1rem; }
+    .glossary-def { color:#cbd5e1; line-height:1.7; font-size:0.95rem; }
+    .glossary-tag { display:inline-block; padding:0.2rem 0.6rem; border-radius:4px; font-size:0.7rem; font-weight:600; margin-left:0.5rem; vertical-align:middle; }
+    .tag-emir { background:rgba(99,102,241,0.2); color:#a5b4fc; }
+    .tag-us { background:rgba(239,68,68,0.2); color:#fca5a5; }
+    .tag-general { background:rgba(16,185,129,0.2); color:#6ee7b7; }
+    .hidden { display:none; }
+  </style>
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link active">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <span class="current">Glossary</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">📖</span>
+      <span class="badge badge-live">● 60+ Terms</span>
+    </div>
+    <h1 class="page-hero-title">T&amp;T Reporting <span class="highlight">Glossary</span></h1>
+    <p class="page-hero-subtitle">Every acronym, term, and concept you need to know — searchable and plain-English</p>
+  </div>
+</div>
+
+<main class="page-content">
+  <section class="content-section">
+    <input type="text" class="glossary-search" id="glossary-search" placeholder="🔍  Search terms... (e.g. UTI, LEI, EMIR, reconciliation)" />
+
+    <div id="glossary-content">
+
+    <!-- A -->
+    <div class="glossary-letter" data-letter="A">A</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ACER <span class="glossary-tag tag-general">EU</span></div>
+      <div class="glossary-def">Agency for Cooperation of Energy Regulators. The EU body responsible for overseeing REMIT compliance and receiving energy trade reports from RRMs like Trayport.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ACK / NACK</div>
+      <div class="glossary-def">Acknowledgment / Negative Acknowledgment. When you submit a report to a TR, the TR replies with an ACK (accepted) or NACK (rejected with error codes). A NACK means the report failed validation at the TR level and must be corrected and resubmitted.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Action Type</div>
+      <div class="glossary-def">A code that tells the TR what kind of event is being reported. Common action types: NEWT (New trade), MODI (Modify), CANCEL (Cancel), EROR (Error correction), TERM (Termination), VALU (Valuation update), MARU (Margin update), POSC (Position component). Each regime has its own allowed action type codes and rules.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">AIF / AIFM <span class="glossary-tag tag-emir">EMIR</span></div>
+      <div class="glossary-def">Alternative Investment Fund / Alternative Investment Fund Manager. Hedge funds, private equity funds, real estate funds etc. AIFs managed by an AIFM are classed as Financial Counterparties (FCs) under EMIR.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">APA <span class="glossary-tag tag-emir">MiFID II</span></div>
+      <div class="glossary-def">Approved Publication Arrangement. An entity authorized by ESMA to publish post-trade transparency data under MiFID II. Firms use APAs to publish OTC trade prices to the market. UnaVista and Bloomberg operate APAs.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ARM <span class="glossary-tag tag-emir">MiFID II</span></div>
+      <div class="glossary-def">Approved Reporting Mechanism. An entity authorized to submit MiFID II transaction reports on behalf of investment firms to National Competent Authorities (NCAs). Examples: UnaVista, Trax, Abide Financial.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ASIC</div>
+      <div class="glossary-def">Australian Securities and Investments Commission. The regulator for Australia's financial markets. ASIC mandates OTC derivative reporting under the ASIC Derivative Transaction Rules (DTRs). DTCC is the authorized repository for ASIC reporting.</div>
+    </div>
+
+    <!-- B -->
+    <div class="glossary-letter" data-letter="B">B</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">BIC</div>
+      <div class="glossary-def">Bank Identifier Code (also known as SWIFT code). An 8 or 11 character code identifying a bank. Used in some regimes as a counterparty identifier when an LEI is not available, though LEI is strongly preferred.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Break <span class="glossary-tag tag-emir">Reconciliation</span></div>
+      <div class="glossary-def">A reconciliation break occurs when both counterparties have submitted reports for the same trade (matched on UTI) but one or more field values differ beyond the allowed tolerance. Breaks must be investigated and corrected by one or both sides submitting a Modify report.</div>
+    </div>
+
+    <!-- C -->
+    <div class="glossary-letter" data-letter="C">C</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">CCP</div>
+      <div class="glossary-def">Central Counterparty. A financial institution that interposes itself between buyers and sellers in derivatives transactions, becoming the buyer to every seller and the seller to every buyer. CCPs reduce counterparty credit risk. Examples: LCH, CME Clearing, Eurex Clearing. Cleared trades have different reporting requirements (Cleared=Y, CCP LEI required).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">CFTC <span class="glossary-tag tag-us">US</span></div>
+      <div class="glossary-def">Commodity Futures Trading Commission. The US federal regulator overseeing futures, options, and swaps markets. Enforces Dodd-Frank Title VII swap reporting rules. CFTC mandates reporting of swaps to registered SDRs (Swap Data Repositories).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Clearing Threshold <span class="glossary-tag tag-emir">EMIR</span></div>
+      <div class="glossary-def">The gross notional threshold above which a Non-Financial Counterparty (NFC) becomes subject to the clearing mandate. Separate thresholds exist per asset class (e.g. €1bn for credit/equity, €3bn for IR/FX/commodity). Exceeding any one threshold makes the NFC an NFC+ for all classes.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">CSD</div>
+      <div class="glossary-def">Central Securities Depository. An entity that holds securities in dematerialised form and enables securities transactions to be processed. CSDs (like Euroclear, DTC) are Financial Counterparties under EMIR.</div>
+    </div>
+
+    <!-- D -->
+    <div class="glossary-letter" data-letter="D">D</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Delegated Reporting</div>
+      <div class="glossary-def">An arrangement where one counterparty (typically the financial counterparty) reports on behalf of the other (typically a small NFC or a fund). Under EMIR REFIT, FCs are legally responsible for reporting on behalf of NFC- clients. The FC bears legal responsibility for the report's accuracy.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Dodd-Frank <span class="glossary-tag tag-us">US</span></div>
+      <div class="glossary-def">The Dodd-Frank Wall Street Reform and Consumer Protection Act (2010). Title VII of this US law introduced mandatory reporting, clearing, and trading requirements for OTC derivatives. The CFTC and SEC share jurisdiction, with CFTC overseeing swaps and SEC overseeing security-based swaps.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Double-Sided Reporting</div>
+      <div class="glossary-def">A reporting model where BOTH counterparties to a trade must independently submit a report to the TR. Used by EMIR, SFTR, and FinfraG. Contrast with single-sided reporting (only one party reports, as in MiFID II).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">DTCC</div>
+      <div class="glossary-def">Depository Trust and Clearing Corporation. The world's largest trade repository operator. Its Global Trade Repository (GTR) handles EMIR (via DDRL), Dodd-Frank (via DDR), ASIC, MAS, HKMA, and SFTR reporting. Based in New York with EU subsidiary in London.</div>
+    </div>
+
+    <!-- E -->
+    <div class="glossary-letter" data-letter="E">E</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">EMIR <span class="glossary-tag tag-emir">EU</span></div>
+      <div class="glossary-def">European Market Infrastructure Regulation (EU Regulation 648/2012). Requires both counterparties to report all OTC derivative trades to ESMA-authorized Trade Repositories. Also mandates central clearing of standardised OTC derivatives and bilateral risk mitigation for non-cleared trades.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">EMIR REFIT <span class="glossary-tag tag-emir">EU</span></div>
+      <div class="glossary-def">The major overhaul of EMIR reporting that went live April 2024. Key changes: ISO 20022 XML format, 203 reportable fields (up from 129), mandatory UPI, revised UTI generation hierarchy, simplified delegated reporting for NFC-, new action types, and tightened reconciliation requirements.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ESMA</div>
+      <div class="glossary-def">European Securities and Markets Authority. The EU financial markets regulator that supervises EMIR-authorized Trade Repositories, sets technical standards (RTS/ITS), and has direct supervisory powers over TRs. Based in Paris.</div>
+    </div>
+
+    <!-- F -->
+    <div class="glossary-letter" data-letter="F">F</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">FC <span class="glossary-tag tag-emir">EMIR</span></div>
+      <div class="glossary-def">Financial Counterparty. Under EMIR, any EU-authorized financial entity (bank, investment firm, fund, insurance company, CCP, CSD). FCs have full reporting and clearing obligations regardless of portfolio size.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">FCA</div>
+      <div class="glossary-def">Financial Conduct Authority. The UK financial regulator. Post-Brexit, the FCA administers UK EMIR, UK MiFID, and UK SFTR — near-identical to EU versions but separate UK law. FCA is the NCA for MiFID II transaction reporting in the UK.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">FinfraG</div>
+      <div class="glossary-def">Finanzmarktinfrastrukturgesetz — Swiss Financial Market Infrastructure Act. Switzerland's domestic equivalent of EMIR. Requires Swiss financial counterparties and NFCs to report OTC derivatives to FINMA-authorized TRs (SIX-TR or Regis-TR).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">FINMA</div>
+      <div class="glossary-def">Swiss Financial Market Supervisory Authority. The Swiss equivalent of the FCA or BaFin. Regulates Swiss banks, insurers, and financial market infrastructure. Authorizes Trade Repositories under FinfraG.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">FpML</div>
+      <div class="glossary-def">Financial products Markup Language. An XML-based standard for describing financial derivatives and structured products. Often used as the format for electronic trade confirmations and OTC trade data exchange between systems.</div>
+    </div>
+
+    <!-- G -->
+    <div class="glossary-letter" data-letter="G">G</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">G20</div>
+      <div class="glossary-def">Group of Twenty. At the 2009 Pittsburgh Summit, G20 leaders agreed to require reporting of all standardised OTC derivatives to trade repositories, clear standardised contracts through CCPs, and trade on exchanges/electronic platforms. This single decision created the global T&T reporting industry.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">GLEIF</div>
+      <div class="glossary-def">Global Legal Entity Identifier Foundation. The organisation that manages the global LEI system. If you need to look up or verify an LEI, you search GLEIF's public database at gleif.org. LEIs are issued by Local Operating Units (LOUs) like the London Stock Exchange or Bloomberg.</div>
+    </div>
+
+    <!-- H -->
+    <div class="glossary-letter" data-letter="H">H</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">HKMA</div>
+      <div class="glossary-def">Hong Kong Monetary Authority. Hong Kong's de facto central bank and financial regulator. Mandates OTC derivative reporting under the Securities and Futures Ordinance (SFO). DTCC is the authorized repository for HKMA reporting (HKMA_DTCC_Rewrite module in AxiomSL).</div>
+    </div>
+
+    <!-- I -->
+    <div class="glossary-letter" data-letter="I">I</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ISO 20022</div>
+      <div class="glossary-def">An international standard for financial messaging. EMIR REFIT adopted ISO 20022 XML as the mandatory reporting format from April 2024. This replaced the previous mixed CSV/XML formats and aligned EMIR reporting with the broader financial industry shift to ISO 20022 (also used for SWIFT payments and SEPA).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">ITS / RTS</div>
+      <div class="glossary-def">Implementing Technical Standards / Regulatory Technical Standards. Detailed rules published by ESMA under EU regulations. RTS have the force of law; ITS specify how to implement the rules. The detailed EMIR REFIT field requirements are defined in ESMA's RTS/ITS, not the main regulation text.</div>
+    </div>
+
+    <!-- J -->
+    <div class="glossary-letter" data-letter="J">J</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">JFSA</div>
+      <div class="glossary-def">Japan Financial Services Agency. Japan's financial regulator. Mandates OTC derivative reporting under the Financial Instruments and Exchange Act (FIEA). Reporting goes to JFTA (Japan Financial Trade Association) or DTCC.</div>
+    </div>
+
+    <!-- L -->
+    <div class="glossary-letter" data-letter="L">L</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">LEI</div>
+      <div class="glossary-def">Legal Entity Identifier. A 20-character alphanumeric code that uniquely identifies a legal entity participating in financial transactions globally. Mandatory for all EMIR, MiFID II, Dodd-Frank, and most other T&T reports. LEIs must be renewed annually. If an LEI has lapsed, reports may be rejected. Example: 7LTWFZYICNSX8D621K86 (Goldman Sachs).</div>
+    </div>
+
+    <!-- M -->
+    <div class="glossary-letter" data-letter="M">M</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">MAS</div>
+      <div class="glossary-def">Monetary Authority of Singapore. Singapore's central bank and financial regulator. Mandates OTC derivative reporting under the Securities and Futures Act (SFA). DTCC is the authorized repository (MAS_DTCC_Harmonized and MAS_DTCC_Rewrite modules).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">MiFID II <span class="glossary-tag tag-emir">EU</span></div>
+      <div class="glossary-def">Markets in Financial Instruments Directive II. EU regulation requiring investment firms to report transactions in financial instruments to their NCA via an ARM. Also covers pre- and post-trade transparency (via APA). Unlike EMIR, MiFID II is single-sided (only the investment firm reports) and covers equities, bonds, and derivatives traded on EU venues.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">MTF / OTF</div>
+      <div class="glossary-def">Multilateral Trading Facility / Organised Trading Facility. Types of trading venues under MiFID II. MTFs trade equities and bonds; OTFs are for non-equity instruments (bonds, derivatives). Trades on these venues are subject to MiFID II transaction reporting by the investment firms involved.</div>
+    </div>
+
+    <!-- N -->
+    <div class="glossary-letter" data-letter="N">N</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">NACK</div>
+      <div class="glossary-def">See ACK / NACK.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">NCA</div>
+      <div class="glossary-def">National Competent Authority. The domestic financial regulator in each EU member state. For MiFID II, NCAs receive transaction reports via ARMs. Examples: FCA (UK), BaFin (Germany), AMF (France), CBI (Ireland).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">NFC / NFC+ / NFC- <span class="glossary-tag tag-emir">EMIR</span></div>
+      <div class="glossary-def">Non-Financial Counterparty. Under EMIR, any EU entity that is not an FC. NFCs are split into NFC+ (above clearing thresholds — nearly full FC obligations) and NFC- (below thresholds — must still report but not clear). Thresholds are calculated per asset class on a 30-day rolling gross notional basis.</div>
+    </div>
+
+    <!-- O -->
+    <div class="glossary-letter" data-letter="O">O</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">OTC Derivative</div>
+      <div class="glossary-def">Over-the-Counter Derivative. A derivative contract negotiated directly between two parties (bilaterally), rather than traded on an exchange. Examples: interest rate swaps, FX forwards, credit default swaps. OTC derivatives are the primary subject of EMIR, Dodd-Frank, SFTR (for SFTs), FinfraG, ASIC, MAS, HKMA, and JFSA reporting.</div>
+    </div>
+
+    <!-- P -->
+    <div class="glossary-letter" data-letter="P">P</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Paired / Unpaired <span class="glossary-tag tag-emir">Reconciliation</span></div>
+      <div class="glossary-def">Reconciliation statuses at a TR. Paired = both sides have reported and key fields match. Unpaired = only one side has reported OR UTIs don't match between the two sides. Unpaired trades are a regulatory concern and must be resolved.</div>
+    </div>
+
+    <!-- R -->
+    <div class="glossary-letter" data-letter="R">R</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Reconciliation</div>
+      <div class="glossary-def">The process by which a Trade Repository matches and compares the two reports submitted by each counterparty for the same trade (in double-sided regimes). The TR checks that key fields (like notional, maturity, product) agree within defined tolerances. Mismatches create "breaks" that must be resolved.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Regis-TR</div>
+      <div class="glossary-def">A European Trade Repository operated by Clearstream and BME. ESMA-authorized for EMIR and SFTR; FINMA-authorized for FinfraG. One of the most used TRs in Europe alongside DTCC.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">REMIT</div>
+      <div class="glossary-def">Regulation on Wholesale Energy Market Integrity and Transparency. The EU regulation governing wholesale electricity and natural gas markets. Prohibits insider trading and market manipulation in energy. Market participants report via RRMs (like Trayport) to ACER. REMIT II (2024) extended scope to LNG and data centre power contracts.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">RRM</div>
+      <div class="glossary-def">Registered Reporting Mechanism. The REMIT equivalent of a Trade Repository. RRMs collect energy trade data from market participants and report it to ACER. Trayport is the dominant RRM.</div>
+    </div>
+
+    <!-- S -->
+    <div class="glossary-letter" data-letter="S">S</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">SDR <span class="glossary-tag tag-us">US</span></div>
+      <div class="glossary-def">Swap Data Repository. The US equivalent of a Trade Repository, registered with the CFTC. SDRs receive and store swap transaction data under Dodd-Frank. CFTC-registered SDRs include DTCC DDR, Bloomberg SDR, and CMESDR (CME Group).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">SEF <span class="glossary-tag tag-us">US</span></div>
+      <div class="glossary-def">Swap Execution Facility. A CFTC-regulated electronic trading platform for swaps in the US, required under Dodd-Frank for standardised swaps. SEF-executed trades have real-time reporting requirements (Part 43 of CFTC rules).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">SFT</div>
+      <div class="glossary-def">Securities Financing Transaction. Transactions that use securities as collateral to obtain cash funding. Includes repos, reverse repos, securities lending, buy-sell backs, and margin lending. SFTs are the subject of SFTR (EU) reporting — not covered by EMIR.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">SFTR <span class="glossary-tag tag-emir">EU</span></div>
+      <div class="glossary-def">Securities Financing Transactions Regulation. EU regulation requiring both counterparties to report repos, securities lending, buy-sell backs, and margin lending to ESMA-authorized TRs. Phased in from 2020. Has 155 reportable fields. Often described as "EMIR for repo markets."</div>
+    </div>
+
+    <!-- T -->
+    <div class="glossary-letter" data-letter="T">T</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">T+1</div>
+      <div class="glossary-def">The reporting deadline used by most T&T regimes. The report must be submitted to the TR by the end of the next business day after the trade date (T). For example, a trade executed Monday must be reported by Tuesday EOD. Some regimes have same-day requirements for certain trade types (e.g. CFTC real-time reporting).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">TR</div>
+      <div class="glossary-def">Trade Repository. A centralised electronic registry that maintains records of derivative (or SFT) trades reported to it. TRs must be authorized by the relevant regulator (ESMA, CFTC, FCA, etc.) and provide regulators with direct access to trade data. Examples: DTCC, Regis-TR, UnaVista.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">TNT_REPORTING</div>
+      <div class="glossary-def">The AxiomSL project containing all the T&T (Trade and Transaction) reporting modules. It contains sub-folders for each regime (EMIR, MiFID II, SFTR, Dodd-Frank, ASIC, MAS, HKMA, JFSA, FinfraG, REMIT, CFTC) plus cross-cutting frameworks (Eligibility_Framework, Reconciliation_Framework, TnT_Common).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Transaction Reporting <span class="glossary-tag tag-emir">MiFID II</span></div>
+      <div class="glossary-def">Under MiFID II Article 26, investment firms must report every transaction in a financial instrument to their NCA (via an ARM) by T+1. This is distinct from trade reporting/transparency (pre/post trade prices). Transaction reporting is purely regulatory (not public).</div>
+    </div>
+
+    <!-- U -->
+    <div class="glossary-letter" data-letter="U">U</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">UCITS</div>
+      <div class="glossary-def">Undertakings for Collective Investment in Transferable Securities. EU-regulated investment funds (like mutual funds). UCITS funds and their management companies are Financial Counterparties (FCs) under EMIR, so all their OTC derivatives must be reported.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">UnaVista</div>
+      <div class="glossary-def">A reporting platform owned by LSEG (London Stock Exchange Group). Unique in the industry as it serves as both an ESMA/FCA-authorized TR (for EMIR/SFTR) and an ARM/APA for MiFID II. Allows firms to submit all their regulatory reports through one platform.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">UPI</div>
+      <div class="glossary-def">Unique Product Identifier. A code that uniquely identifies the type of OTC derivative product being traded. Mandatory under EMIR REFIT and other recent regime updates. UPIs are issued by the ANNA DSB (Association of National Numbering Agencies Derivatives Service Bureau).</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">USI <span class="glossary-tag tag-us">US</span></div>
+      <div class="glossary-def">Unique Swap Identifier. The US equivalent of the UTI for Dodd-Frank/CFTC reporting. Identifies a specific swap transaction in the US SDR ecosystem. The global move toward UTI standardisation is intended to align USI and UTI frameworks.</div>
+    </div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">UTI</div>
+      <div class="glossary-def">Unique Trade Identifier. A globally unique alphanumeric code that identifies a specific OTC derivative trade. Both counterparties MUST use the same UTI when reporting the same trade — it is the key used by TRs to pair two-sided reports for reconciliation. Under EMIR REFIT, up to 52 characters. Generation hierarchy: CCP first, then venue, then bilateral agreement (typically seller generates).</div>
+    </div>
+
+    <!-- V -->
+    <div class="glossary-letter" data-letter="V">V</div>
+
+    <div class="glossary-item">
+      <div class="glossary-term">Valuation Reporting</div>
+      <div class="glossary-def">Some regimes require ongoing mark-to-market (MtM) valuation updates after the initial New report. Under EMIR, FCs and NFC+ must report daily valuations for non-cleared trades. These are submitted as VALU action type events to the TR.</div>
+    </div>
+
+    </div><!-- end glossary-content -->
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="eligibility.html">Eligibility</a>
+      <a href="reconciliation.html">Reconciliation</a>
+      <a href="workflow.html">Workflow</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script>
+  const searchInput = document.getElementById('glossary-search');
+  const items = document.querySelectorAll('.glossary-item');
+  const letters = document.querySelectorAll('.glossary-letter');
+
+  searchInput.addEventListener('input', function() {
+    const q = this.value.toLowerCase().trim();
+    items.forEach(item => {
+      const text = item.textContent.toLowerCase();
+      item.classList.toggle('hidden', q && !text.includes(q));
+    });
+    letters.forEach(letter => {
+      const nextItems = [];
+      let el = letter.nextElementSibling;
+      while (el && !el.classList.contains('glossary-letter')) {
+        if (el.classList.contains('glossary-item')) nextItems.push(el);
+        el = el.nextElementSibling;
+      }
+      const anyVisible = nextItems.some(i => !i.classList.contains('hidden'));
+      letter.classList.toggle('hidden', q && !anyVisible);
+    });
+  });
+</script>
+</body>
+</html>

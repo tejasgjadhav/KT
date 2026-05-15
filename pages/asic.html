@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASIC — Australian Securities & Investments Commission | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">ASIC</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇦🇺</span>
+      <span class="badge badge-apac">Australia</span>
+      <span class="badge badge-live">● Live Since 2013 | Rewrite 2024</span>
+    </div>
+    <h1>ASIC — Australian Securities &amp; Investments Commission</h1>
+    <p>ASIC Derivative Transaction Rules (DTRs) 2013, substantially rewritten in 2024 to align with CPMI-IOSCO global harmonisation. Australia's OTC derivative reporting framework covering AUD-denominated and Australian-nexus derivative trades.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-apac">Corporations Act 2001</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+1</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Single/Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">TR: DTCC</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#why-created">2. Why Created?</a></li>
+        <li><a href="#who-reports">3. Who Must Report?</a></li>
+        <li><a href="#what-reported">4. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#rewrite">6. ASIC 2024 Rewrite</a></li>
+        <li><a href="#timeline">7. Timeline</a></li>
+        <li><a href="#workflow">8. Workflow</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is ASIC Derivative Reporting?</h2>
+        <p>The <strong>Australian Securities and Investments Commission (ASIC)</strong> is Australia's corporate, markets, financial services, and consumer credit regulator. Under the <strong>Corporations Act 2001</strong> and the <strong>ASIC Derivative Transaction Rules (DTRs)</strong>, certain entities must report OTC derivative transactions to a licensed trade repository.</p>
+        <p>Australia was among the first APAC jurisdictions to implement G20 derivative reporting mandates, with reporting commencing in October 2013 for major financial institutions. The framework broadly mirrors EMIR and Dodd-Frank but is tailored to the Australian market — focusing primarily on AUD-denominated instruments and transactions involving Australian entities.</p>
+        <p>The regime underwent a comprehensive <strong>2024 Rewrite</strong> — officially the ASIC Derivative Transaction Rules (Reporting) 2024 — that came into effect on 21 October 2024. The rewrite aligns Australian reporting with CPMI-IOSCO critical data elements, mandates UPI, updates UTI generation rules, and introduces new action type codes consistent with global standards.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 Australian Nexus</div>
+          <p>Unlike EMIR which covers all EU counterparties regardless of currency, ASIC focuses on entities with an "Australian nexus" — Australian-licensed entities, or entities trading with Australian entities. A foreign bank with an AFSL (Australian Financial Services Licence) is in scope even if domiciled overseas.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="why-created">
+        <h2><span class="section-num">2</span> Why Was It Created?</h2>
+        <p>Australia's commitment at the G20 Pittsburgh Summit (2009) required derivative reporting legislation. Australia implemented this through the Corporations Legislation Amendment (Derivative Transactions) Act 2012, which gave ASIC power to make the DTRs. The rationale mirrors global standards:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card"><h4>📋 G20 Commitment</h4><p>Australia's G20 commitment to report all OTC derivative transactions. ASIC as the designated regulator for financial markets under the Corporations Act.</p></div>
+          <div class="info-card warning"><h4>⚠️ AUD Market Transparency</h4><p>The Australian dollar derivatives market — particularly AUD IRS and AUD CDS — is substantial globally. ASIC needed visibility into AUD exposure concentrations and systemic risks.</p></div>
+          <div class="info-card"><h4>🌏 APAC Coordination</h4><p>Australia coordinates with MAS (Singapore), HKMA, and JFSA on cross-border recognition and substituted compliance to reduce reporting duplication for pan-APAC firms.</p></div>
+          <div class="info-card success"><h4>✅ 2024 Rewrite Goal</h4><p>Align with CPMI-IOSCO harmonisation (matching EMIR REFIT and CFTC Rewrite in their goals) to enable global regulators to share and compare data across jurisdictions.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">3</span> Who Must Report?</h2>
+        <p>ASIC DTR reporting obligations apply to entities based on their <strong>licence type and transaction volume</strong>:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Entity Type</th><th>Phase-in</th><th>Obligations</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Australian ADIs (banks)</strong></td><td>Oct 2013</td><td>Full reporting — all OTC derivatives with Australian nexus</td></tr>
+              <tr><td><strong>AFS Licensees (large)</strong></td><td>Oct 2013</td><td>Full reporting — investment banks, broker-dealers</td></tr>
+              <tr><td><strong>AFS Licensees (smaller)</strong></td><td>Apr 2014</td><td>Full reporting with some simplifications</td></tr>
+              <tr><td><strong>Foreign ADIs &amp; Foreign AFS licensees</strong></td><td>Oct 2013</td><td>Report Australian-nexus transactions</td></tr>
+              <tr><td><strong>Non-AFS entities (large NFCs)</strong></td><td>Apr 2014</td><td>Report if above reporting threshold</td></tr>
+              <tr><td><strong>Small entities</strong></td><td>Ongoing</td><td>Single-sided: large AFS licensee reports on their behalf</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Single vs Double-Sided Reporting</h3>
+        <p>ASIC uses a hybrid approach:</p>
+        <ul>
+          <li><strong>Both in scope:</strong> Both counterparties report independently (similar to EMIR double-sided)</li>
+          <li><strong>One in scope, one not:</strong> The in-scope party reports for both</li>
+          <li><strong>Small entity:</strong> The larger/regulated counterparty reports on behalf of smaller entity</li>
+        </ul>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">4</span> What Must Be Reported?</h2>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">IR</div><div class="field-tag-body"><div class="field-tag-name">Interest Rate Derivatives</div><div class="field-tag-desc">AUD IRS, cross-currency swaps, swaptions, caps/floors</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">FX</div><div class="field-tag-body"><div class="field-tag-name">FX Derivatives</div><div class="field-tag-desc">AUD/USD and AUD cross-currency forwards, options, swaps</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CR</div><div class="field-tag-body"><div class="field-tag-name">Credit Derivatives</div><div class="field-tag-desc">CDS on Australian reference entities and indices</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equity Derivatives</div><div class="field-tag-desc">OTC equity options and swaps on ASX-listed entities</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Derivatives</div><div class="field-tag-desc">OTC commodity derivatives (energy, metals) with Australian nexus</div></div></div>
+        </div>
+        <h3>Lifecycle Events (Post-2024 Rewrite)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Action Type</th><th>Code</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td>New</td><td><span class="td-code">NEWT</span></td><td>New OTC derivative trade</td></tr>
+              <tr><td>Modify</td><td><span class="td-code">MODI</span></td><td>Amendment to existing trade</td></tr>
+              <tr><td>Correction</td><td><span class="td-code">CORR</span></td><td>Correction of previously submitted data</td></tr>
+              <tr><td>Termination</td><td><span class="td-code">TERM</span></td><td>Early termination</td></tr>
+              <tr><td>Error</td><td><span class="td-code">EROR</span></td><td>Withdrawal of erroneous report</td></tr>
+              <tr><td>Valuation</td><td><span class="td-code">VALU</span></td><td>Daily mark-to-market valuation update</td></tr>
+              <tr><td>Margin Update</td><td><span class="td-code">MARU</span></td><td>Margin/collateral update</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields</h2>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field</th><th>Description</th><th>Example</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>UTI</td><td>Unique Trade Identifier (global standard post-2024)</td><td class="td-example">1030000000ASIC000001DTCC</td><td>CPMI-IOSCO format post-rewrite</td></tr>
+              <tr><td>2</td><td>UPI</td><td>Unique Product Identifier</td><td class="td-example">B5I2CPYIEFJ87</td><td>Mandatory post-2024 rewrite via ANNA-DSB</td></tr>
+              <tr><td>3</td><td>Reporting Entity LEI</td><td>LEI of the reporting party</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>LEI mandatory for all reporting entities</td></tr>
+              <tr><td>4</td><td>Other Party LEI</td><td>LEI of counterparty</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>Or ABN (Australian Business Number) if no LEI</td></tr>
+              <tr><td>5</td><td>Action Type</td><td>Lifecycle event code</td><td class="td-example">NEWT</td><td>Post-2024: CPMI-IOSCO aligned codes</td></tr>
+              <tr><td>6</td><td>Asset Class</td><td>Derivative asset class</td><td class="td-example">IR</td><td>IR, FX, CR, EQ, CO</td></tr>
+              <tr><td>7</td><td>Product Type</td><td>Specific derivative product</td><td class="td-example">IRS</td><td>IRS, OIS, Swaption, FXS, CDS, etc.</td></tr>
+              <tr><td>8</td><td>Execution Timestamp</td><td>UTC datetime of execution</td><td class="td-example">2024-10-21T02:30:00Z</td><td>Note: Sydney time is UTC+10/+11</td></tr>
+              <tr><td>9</td><td>Effective Date</td><td>Trade start date</td><td class="td-example">2024-10-23</td><td>T+2 standard for AUD IRS</td></tr>
+              <tr><td>10</td><td>Maturity Date</td><td>Trade end date</td><td class="td-example">2029-10-23</td><td></td></tr>
+              <tr><td>11</td><td>Notional Amount</td><td>Notional value</td><td class="td-example">10000000.00</td><td>Typically AUD for domestic trades</td></tr>
+              <tr><td>12</td><td>Notional Currency</td><td>Currency of notional</td><td class="td-example">AUD</td><td>ISO 4217</td></tr>
+              <tr><td>13</td><td>Fixed Rate</td><td>Fixed leg rate</td><td class="td-example">0.0425</td><td>4.25% AUD fixed rate</td></tr>
+              <tr><td>14</td><td>Floating Rate Benchmark</td><td>Floating reference rate</td><td class="td-example">BBSW-3M</td><td>Bank Bill Swap Rate — the AUD equivalent of EURIBOR</td></tr>
+              <tr><td>15</td><td>Settlement Method</td><td>Cash or physical settlement</td><td class="td-example">C</td><td>C=Cash, P=Physical</td></tr>
+              <tr><td>16</td><td>Cleared</td><td>Centrally cleared indicator</td><td class="td-example">Y</td><td>ASX Clear (Futures) or LCH for AUD IRS</td></tr>
+              <tr><td>17</td><td>Clearing House</td><td>LEI of CCP</td><td class="td-example">HQLQZL4NHZ66BWQKS821</td><td>LCH SwapClear, ASX Clear</td></tr>
+              <tr><td>18</td><td>Reporting Obligation</td><td>Which ASIC rule triggers report</td><td class="td-example">ASIC DTR 2024</td><td>Identifies regulatory basis</td></tr>
+              <tr><td>19</td><td>Trade Repository</td><td>Name of TR receiving report</td><td class="td-example">DTCC GTR</td><td>Must be ASIC-licensed TR</td></tr>
+              <tr><td>20</td><td>Valuation Amount</td><td>MTM value in AUD</td><td class="td-example">125000.00</td><td>Required for VALU action type</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="rewrite">
+        <h2><span class="section-num">6</span> ASIC 2024 Rewrite — Key Changes</h2>
+        <p>The ASIC Derivative Transaction Rules (Reporting) 2024, effective 21 October 2024, is the most significant overhaul of Australian derivative reporting since 2013:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Area</th><th>Pre-2024</th><th>Post-2024 Rewrite</th></tr></thead>
+            <tbody>
+              <tr><td>Action Types</td><td>ASIC-specific codes (NEW, MODI, CANCEL)</td><td>CPMI-IOSCO aligned: NEWT, MODI, CORR, TERM, EROR</td></tr>
+              <tr><td>UTI Format</td><td>ASIC-specific UTI format</td><td>Global UTI format (CPMI-IOSCO harmonised)</td></tr>
+              <tr><td>UPI</td><td>Not required</td><td>Mandatory via ANNA-DSB</td></tr>
+              <tr><td>Valuation Reporting</td><td>Ad hoc, no dedicated action type</td><td>Dedicated VALU action type, regular cadence</td></tr>
+              <tr><td>Margin Reporting</td><td>Not systematically required</td><td>MARU action type for margin updates</td></tr>
+              <tr><td>Field Count</td><td>~100 fields</td><td>Expanded to align with CPMI-IOSCO 105+ critical data elements</td></tr>
+              <tr><td>Reporting Format</td><td>DTCC GTR-specific format</td><td>Standardised XML aligned with global TRs</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout warning">
+          <div class="callout-title">⚠️ Simultaneous Global Rewrites</div>
+          <p>ASIC's 2024 rewrite (October 2024) follows EMIR REFIT (April 2024) and the CFTC Rewrite (phased 2022–2024). For global banks reporting under multiple regimes simultaneously, 2024 was an exceptionally demanding year of regulatory implementation.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">7</span> ASIC Reporting Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll"><div class="timeline-dot" style="font-size:0.65rem;">2012</div><div class="timeline-body"><div class="timeline-date">2012</div><div class="timeline-title">Enabling Legislation Passed</div><div class="timeline-desc">Corporations Legislation Amendment (Derivative Transactions) Act 2012 grants ASIC authority to mandate derivative reporting.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-1"><div class="timeline-dot gold">2013</div><div class="timeline-body"><div class="timeline-date">October 2013</div><div class="timeline-title">Phase 1: Major Banks Go Live</div><div class="timeline-desc">Australian ADIs and large AFS licensees begin reporting OTC derivatives to DTCC GTR Australia. Interest rate and credit derivatives in scope first.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-2"><div class="timeline-dot purple">2014</div><div class="timeline-body"><div class="timeline-date">April 2014</div><div class="timeline-title">Phase 2: Broader Scope</div><div class="timeline-desc">Smaller AFS licensees and non-AFS entities in scope. FX, equity, and commodity derivatives added to reporting scope.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-3"><div class="timeline-dot green">2022</div><div class="timeline-body"><div class="timeline-date">2022–2023</div><div class="timeline-title">Rewrite Consultation</div><div class="timeline-desc">ASIC consults on aligning with CPMI-IOSCO harmonisation. Industry feedback incorporated. Final rules published.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-4"><div class="timeline-dot" style="background:var(--grad-indigo);">2024</div><div class="timeline-body"><div class="timeline-date">21 October 2024</div><div class="timeline-title">ASIC Rewrite Goes Live</div><div class="timeline-desc">New DTR 2024 rules effective. UPI mandatory, new action types, updated UTI format. All reporting entities must upgrade systems.</div></div></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> ASIC Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 860 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="aarr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/></marker></defs>
+            <text x="430" y="25" text-anchor="middle" fill="#10b981" font-size="13" font-weight="700">ASIC Derivative Reporting Workflow — 2024 Rewrite</text>
+            <g class="flow-node" style="animation-delay:0s;"><rect x="20" y="55" width="110" height="60" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/><text x="75" y="80" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">OTC Derivative</text><text x="75" y="94" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Executed</text><text x="75" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">Sydney / global</text></g>
+            <line class="flow-arrow" x1="132" y1="85" x2="158" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#aarr)"/>
+            <g class="flow-node" style="animation-delay:0.1s;"><rect x="160" y="55" width="120" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="220" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">ASIC Nexus</text><text x="220" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Check</text><text x="220" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">AU entity / AFSL?</text></g>
+            <line class="flow-arrow" x1="282" y1="85" x2="308" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#aarr)"/>
+            <g class="flow-node" style="animation-delay:0.2s;"><rect x="310" y="55" width="120" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="370" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text><text x="370" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Enrichment</text><text x="370" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">UTI, UPI, BBSW rate</text></g>
+            <line class="flow-arrow" x1="432" y1="85" x2="458" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#aarr)"/>
+            <g class="flow-node" style="animation-delay:0.3s;"><rect x="460" y="55" width="120" height="60" rx="10" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="520" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Validation</text><text x="520" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">(ASIC schema)</text><text x="520" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">Field completeness</text></g>
+            <line class="flow-arrow" x1="582" y1="85" x2="608" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#aarr)"/>
+            <g class="flow-node" style="animation-delay:0.4s;"><rect x="610" y="55" width="120" height="60" rx="10" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="670" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">DTCC GTR</text><text x="670" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Australia</text><text x="670" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">ASIC-licensed TR</text></g>
+            <line class="flow-arrow" x1="732" y1="85" x2="758" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#aarr)"/>
+            <g class="flow-node" style="animation-delay:0.5s;"><rect x="760" y="55" width="90" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="805" y="78" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">ASIC</text><text x="805" y="92" text-anchor="middle" fill="#94a3b8" font-size="9">Market</text><text x="805" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">Supervision</text></g>
+
+            <rect x="20" y="155" width="830" height="100" rx="10" fill="rgba(16,185,129,0.04)" stroke="rgba(16,185,129,0.2)" stroke-width="1"/>
+            <text x="435" y="180" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">Key ASIC Features</text>
+            <text x="435" y="200" text-anchor="middle" fill="#94a3b8" font-size="10">Single ASIC-licensed TR: DTCC GTR Australia (only licensed TR in Australia)</text>
+            <text x="435" y="218" text-anchor="middle" fill="#94a3b8" font-size="10">BBSW (Bank Bill Swap Rate) as the AUD floating rate benchmark — key ASIC-specific field</text>
+            <text x="435" y="236" text-anchor="middle" fill="#94a3b8" font-size="10">ABN (Australian Business Number) as backup identifier when LEI unavailable for domestic entities</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 Single Licensed TR</h4><p>DTCC GTR is currently the only ASIC-licensed trade repository in Australia. Unlike EMIR where firms can choose from 5+ TRs, all ASIC reports must go to DTCC. This creates concentration risk and means DTCC outages affect all AU reporting.</p></div>
+          <div class="info-card warning"><h4>⚠️ BBSW Transition</h4><p>The Bank Bill Swap Rate (BBSW) is the AUD floating rate benchmark used in most AUD IRS. Unlike LIBOR which was discontinued, BBSW has been reformed and continues. Reports must correctly identify BBSW tenor (1M, 3M, 6M).</p></div>
+          <div class="info-card warning"><h4>⚠️ Time Zone Complexity</h4><p>All timestamps must be in UTC but execution happens in Australian time (AEST/AEDT UTC+10/+11). T+1 deadline means by midnight UTC of the next business day — which can be complex around daylight saving changes.</p></div>
+          <div class="info-card"><h4>📌 Cross-Border Recognition</h4><p>ASIC has substituted compliance arrangements with CFTC and ESMA. A trade reported under EMIR by an EU firm may not need separate ASIC reporting if both parties agree — but documentation requirements are extensive.</p></div>
+          <div class="info-card success"><h4>✅ AFSL Identification</h4><p>Australian Financial Services Licence (AFSL) numbers are a key identifier for Australian entities. When entities don't yet have LEIs (common for smaller domestic firms), AFSL or ABN serves as the entity identifier in ASIC reports.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">ASIC Derivative Reporting at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">ASIC (Australian Securities &amp; Investments Commission)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">Corporations Act 2001; ASIC DTR 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Start</div><div class="quick-ref-value">October 2013; Rewrite: October 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+1 (next business day, end of day)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Double-sided (both parties in scope); single-sided (one party exempt)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repository</div><div class="quick-ref-value">DTCC GTR Australia (only licensed TR)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key ID</div><div class="quick-ref-value">UTI (CPMI-IOSCO format post-2024); LEI or ABN</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">UPI</div><div class="quick-ref-value">Mandatory post-2024 rewrite</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Benchmark</div><div class="quick-ref-value">BBSW (Bank Bill Swap Rate) for AUD floating rate</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Asset Classes</div><div class="quick-ref-value">IR, FX, CR, EQ, CO (OTC derivatives)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Action Types</div><div class="quick-ref-value">NEWT, MODI, CORR, TERM, EROR, VALU, MARU</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Substituted Compliance</div><div class="quick-ref-value">With CFTC, ESMA — reduces duplicate cross-border reporting</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="mas.html" class="btn btn-primary">→ MAS (Singapore)</a>
+          <a href="cftc.html" class="btn btn-outline">← CFTC (US)</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Trade Repositories</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

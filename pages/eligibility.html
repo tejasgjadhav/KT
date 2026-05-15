@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eligibility Framework | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html"><span class="regime-flag">🇪🇺</span> EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html"><span class="regime-flag">🇪🇺</span> EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html"><span class="regime-flag">🇪🇺</span> MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html"><span class="regime-flag">🇪🇺</span> SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html"><span class="regime-flag">🇨🇭</span> FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html"><span class="regime-flag">🇪🇺</span> REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html"><span class="regime-flag">🇺🇸</span> Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html"><span class="regime-flag">🇺🇸</span> CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html"><span class="regime-flag">🇦🇺</span> ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html"><span class="regime-flag">🇸🇬</span> MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html"><span class="regime-flag">🇭🇰</span> HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html"><span class="regime-flag">🇯🇵</span> JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html" class="active">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-section"><h5>Navigation</h5>
+    <a href="../index.html" class="mobile-nav-link">🏠 Home</a>
+    <a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a>
+    <a href="glossary.html" class="mobile-nav-link">📖 Glossary</a>
+  </div>
+</div>
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a><span class="sep">›</span>
+  <span>Frameworks</span><span class="sep">›</span>
+  <span class="current">Eligibility</span>
+</div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🔍</span>
+      <span class="badge badge-live">● Core Framework</span>
+    </div>
+    <h1 class="page-hero-title">Eligibility <span class="highlight">Framework</span></h1>
+    <p class="page-hero-subtitle">How to determine whether a trade must be reported — the decision logic at the heart of every T&T system</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num">12+</span><span class="stat-label">Regime Rules</span></div>
+      <div class="hero-stat"><span class="stat-num">5</span><span class="stat-label">Key Factors</span></div>
+      <div class="hero-stat"><span class="stat-num">FC/NFC</span><span class="stat-label">Entity Classes</span></div>
+      <div class="hero-stat"><span class="stat-num">NFC+/-</span><span class="stat-label">Thresholds</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="page-content">
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Concept</div>
+    <h2 class="section-title">What is Eligibility?</h2>
+    <div class="content-grid-2">
+      <div>
+        <p>Before a trade can be reported, the system must first determine <em>whether</em> it needs to be reported at all — and if so, under which regime(s). This is the <strong>Eligibility Framework</strong>.</p>
+        <p>Eligibility is determined by asking a series of questions about the trade and the entities involved. Not every trade done by every firm in the world needs to be reported. The rules are complex because they vary by jurisdiction, entity type, instrument type, and even the notional size of the firm's derivatives portfolio.</p>
+        <p>In AxiomSL, the <strong>Eligibility_Framework</strong> module in TNT_REPORTING handles exactly this logic — routing trades to the correct regime(s) based on configurable rules.</p>
+      </div>
+      <div class="info-card">
+        <h4>🎯 The 5 Eligibility Factors</h4>
+        <ul class="info-list">
+          <li><strong>1. Who are the counterparties?</strong> (FC, NFC+, NFC-, exempt entity)</li>
+          <li><strong>2. What jurisdiction are they in?</strong> (EU, US, APAC)</li>
+          <li><strong>3. What is the instrument?</strong> (OTC derivative, SFT, energy contract)</li>
+          <li><strong>4. Is it in scope for this regime?</strong> (e.g., FX spot is NOT reportable under EMIR)</li>
+          <li><strong>5. Are there any exemptions?</strong> (intragroup, small NFC, etc.)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Entity Classification</div>
+    <h2 class="section-title">FC vs NFC — The Most Important Distinction</h2>
+    <div class="content-grid-2">
+      <div class="info-card" style="border-color:rgba(99,102,241,0.5);">
+        <h4>🏦 Financial Counterparty (FC)</h4>
+        <p>Any EU-authorised financial entity:</p>
+        <ul class="feature-list">
+          <li>Credit institutions (banks)</li>
+          <li>Investment firms</li>
+          <li>Insurance companies</li>
+          <li>UCITS funds and their managers</li>
+          <li>AIFs (Alternative Investment Funds) and their managers</li>
+          <li>Pension schemes</li>
+          <li>Central counterparties (CCPs)</li>
+          <li>Central securities depositories (CSDs)</li>
+        </ul>
+        <div class="callout callout-info" style="margin-top:1rem;">
+          <strong>Full Obligations:</strong> FCs have full reporting and clearing obligations regardless of their portfolio size.
+        </div>
+      </div>
+      <div class="info-card" style="border-color:rgba(245,158,11,0.5);">
+        <h4>🏭 Non-Financial Counterparty (NFC)</h4>
+        <p>Any EU entity that is NOT an FC — typically corporates using derivatives to hedge commercial risks (e.g., an airline hedging fuel costs, a company hedging FX exposure).</p>
+        <p>NFCs are further split:</p>
+        <div style="margin-top:1rem;">
+          <div class="callout callout-warning">
+            <strong>NFC+:</strong> Above the clearing threshold. Has nearly the same obligations as an FC — must clear eligible derivatives and has full reporting obligations.
+          </div>
+          <div class="callout callout-info" style="margin-top:0.75rem;">
+            <strong>NFC-:</strong> Below the clearing threshold. Still must report trades, but is NOT subject to the clearing mandate. Reduced obligations overall.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:2.5rem;">EMIR Clearing Thresholds (determines NFC+ vs NFC-)</h3>
+    <table class="data-table">
+      <thead><tr><th>Asset Class</th><th>Threshold (Gross Notional)</th><th>What counts?</th></tr></thead>
+      <tbody>
+        <tr><td>Credit derivatives</td><td>€1 billion</td><td>All OTC credit derivative positions</td></tr>
+        <tr><td>Equity derivatives</td><td>€1 billion</td><td>All OTC equity derivative positions</td></tr>
+        <tr><td>Interest rate derivatives</td><td>€3 billion</td><td>All OTC IR derivative positions</td></tr>
+        <tr><td>FX derivatives</td><td>€3 billion</td><td>All OTC FX derivative positions</td></tr>
+        <tr><td>Commodity derivatives</td><td>€3 billion</td><td>All OTC commodity derivative positions</td></tr>
+      </tbody>
+    </table>
+    <div class="callout callout-info" style="margin-top:1rem;">
+      <strong>How thresholds work:</strong> Each asset class has its own threshold. If a firm exceeds ANY ONE threshold, it becomes NFC+ for ALL asset classes. The threshold is calculated as a rolling 30-day average of gross notional of OTC derivatives not used for hedging commercial risk.
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Decision Logic</div>
+    <h2 class="section-title">Eligibility Decision Tree</h2>
+    <p>This flowchart shows the logical steps for determining if an EMIR report is required:</p>
+    <div class="workflow-diagram" style="padding:2rem 0;">
+      <svg viewBox="0 0 800 580" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;display:block;margin:0 auto;">
+        <defs>
+          <marker id="arrow-elig" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#6366f1"/>
+          </marker>
+          <marker id="arrow-no" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#ef4444"/>
+          </marker>
+          <marker id="arrow-yes" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L8,3 z" fill="#10b981"/>
+          </marker>
+        </defs>
+
+        <!-- Start -->
+        <rect x="300" y="10" width="200" height="50" rx="25" fill="rgba(99,102,241,0.3)" stroke="#6366f1" stroke-width="2"/>
+        <text x="400" y="40" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Inter">New Trade Event</text>
+
+        <!-- Q1: Is at least one counterparty EU? -->
+        <polygon points="400,100 520,150 400,200 280,150" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="400" y="145" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">At least one</text>
+        <text x="400" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">EU counterparty?</text>
+
+        <line x1="400" y1="60" x2="400" y2="98" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arrow-elig)"/>
+
+        <!-- No → Out of scope for EMIR -->
+        <rect x="580" y="128" width="160" height="45" rx="8" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="660" y="148" text-anchor="middle" fill="#fca5a5" font-size="11" font-family="Inter">Out of EMIR scope</text>
+        <text x="660" y="163" text-anchor="middle" fill="#fca5a5" font-size="10" font-family="Inter">(check other regimes)</text>
+        <line x1="520" y1="150" x2="578" y2="150" stroke="#ef4444" stroke-width="1.5" marker-end="url(#arrow-no)"/>
+        <text x="552" y="143" fill="#ef4444" font-size="10" font-family="Inter">No</text>
+
+        <!-- Q2: Is it an OTC derivative? -->
+        <polygon points="400,230 520,280 400,330 280,280" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="400" y="275" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">Is it an OTC</text>
+        <text x="400" y="291" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">derivative?</text>
+
+        <line x1="400" y1="200" x2="400" y2="228" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-yes)"/>
+        <text x="408" y="218" fill="#10b981" font-size="10" font-family="Inter">Yes</text>
+
+        <!-- No → Exchange traded -->
+        <rect x="580" y="258" width="160" height="45" rx="8" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="660" y="278" text-anchor="middle" fill="#fca5a5" font-size="11" font-family="Inter">Exchange-traded:</text>
+        <text x="660" y="293" text-anchor="middle" fill="#fca5a5" font-size="10" font-family="Inter">not EMIR reportable</text>
+        <line x1="520" y1="280" x2="578" y2="280" stroke="#ef4444" stroke-width="1.5" marker-end="url(#arrow-no)"/>
+        <text x="552" y="273" fill="#ef4444" font-size="10" font-family="Inter">No</text>
+
+        <!-- Q3: Is counterparty FC or NFC+? -->
+        <polygon points="400,360 520,410 400,460 280,410" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+        <text x="400" y="405" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="Inter">FC or NFC+?</text>
+        <text x="400" y="421" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter">(or NFC- with obligation)</text>
+
+        <line x1="400" y1="330" x2="400" y2="358" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-yes)"/>
+        <text x="408" y="348" fill="#10b981" font-size="10" font-family="Inter">Yes</text>
+
+        <!-- NFC- exemption -->
+        <rect x="580" y="390" width="160" height="45" rx="8" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="660" y="410" text-anchor="middle" fill="#fcd34d" font-size="11" font-family="Inter">NFC- below threshold</text>
+        <text x="660" y="425" text-anchor="middle" fill="#fcd34d" font-size="10" font-family="Inter">→ May be exempt</text>
+        <line x1="520" y1="410" x2="578" y2="410" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-elig)"/>
+        <text x="550" y="403" fill="#f59e0b" font-size="10" font-family="Inter">NFC-</text>
+
+        <!-- REPORT -->
+        <rect x="300" y="500" width="200" height="55" rx="10" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="2"/>
+        <text x="400" y="525" text-anchor="middle" fill="#6ee7b7" font-size="14" font-weight="700" font-family="Inter">✅ REPORT TO TR</text>
+        <text x="400" y="543" text-anchor="middle" fill="#6ee7b7" font-size="11" font-family="Inter">T+1 deadline</text>
+
+        <line x1="400" y1="460" x2="400" y2="498" stroke="#10b981" stroke-width="1.5" marker-end="url(#arrow-yes)"/>
+        <text x="408" y="483" fill="#10b981" font-size="10" font-family="Inter">Yes</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Multi-Regime</div>
+    <h2 class="section-title">When a Trade Triggers Multiple Regimes</h2>
+    <p>A single trade can be reportable under more than one regime simultaneously. This is one of the most complex aspects of T&T reporting.</p>
+    <div class="callout callout-warning">
+      <strong>Example:</strong> A USD interest rate swap between a UK bank and a Swiss corporation, booked through a US branch:<br><br>
+      • <strong>EMIR REFIT</strong> — the Swiss entity may be subject to FinfraG, not EMIR. The UK entity post-Brexit reports under UK EMIR (EMIR Onshored).<br>
+      • <strong>FinfraG</strong> — the Swiss entity must also report to SIX-TR or Regis-TR.<br>
+      • <strong>Dodd-Frank</strong> — the US branch triggers CFTC reporting obligations.<br><br>
+      That's potentially <strong>3 separate reports</strong> to 3 different repositories for one trade!
+    </div>
+    <h3 style="margin-top:2rem;">Regime Applicability by Counterparty Location</h3>
+    <table class="data-table">
+      <thead><tr><th>If your entity is in…</th><th>Primary Regime(s)</th><th>Also check</th></tr></thead>
+      <tbody>
+        <tr><td>🇪🇺 EU (any member state)</td><td>EMIR REFIT, MiFID II, SFTR, REMIT</td><td>FinfraG if Swiss counterparty involved</td></tr>
+        <tr><td>🇬🇧 UK (post-Brexit)</td><td>UK EMIR, UK MiFID, UK SFTR</td><td>EMIR if EU entity</td></tr>
+        <tr><td>🇨🇭 Switzerland</td><td>FinfraG (SIX-TR or Regis-TR)</td><td>EMIR if EU counterparty</td></tr>
+        <tr><td>🇺🇸 United States</td><td>Dodd-Frank / CFTC, SEC SBSR</td><td>EMIR if EU booking entity</td></tr>
+        <tr><td>🇦🇺 Australia</td><td>ASIC_REWRITE (DTCC)</td><td>EMIR if EU-booked</td></tr>
+        <tr><td>🇸🇬 Singapore</td><td>MAS (DTCC)</td><td>EMIR if EU-booked</td></tr>
+        <tr><td>🇭🇰 Hong Kong</td><td>HKMA (DTCC)</td><td>—</td></tr>
+        <tr><td>🇯🇵 Japan</td><td>JFSA (JFTA)</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="content-section animate-on-scroll">
+    <div class="section-label">Common Exemptions</div>
+    <h2 class="section-title">Key Reporting Exemptions to Know</h2>
+    <div class="content-grid-2">
+      <div class="challenge-card">
+        <div class="challenge-icon">🏠</div>
+        <h4>Intragroup Exemption</h4>
+        <p>Under EMIR, trades between two entities within the same corporate group (100% same parent) may be exempt from reporting if both are in the EU and one of them is an NFC.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🏛️</div>
+        <h4>Central Bank / Sovereign Exemption</h4>
+        <p>Central banks, government bodies, and certain sovereign wealth funds are typically exempt from EMIR reporting obligations.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">📏</div>
+        <h4>Small NFC Exemption</h4>
+        <p>NFC- entities (below clearing thresholds) have reduced obligations. In some regimes they can delegate their reporting to the financial counterparty.</p>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">⏱️</div>
+        <h4>FX Spot Exclusion</h4>
+        <p>FX spot transactions (T+2 settlement) are generally NOT reportable under EMIR. Only FX derivatives (options, forwards over 7 days, swaps) are in scope.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">📊 T&amp;T Reporting Guide</div>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="reconciliation.html">Reconciliation</a>
+      <a href="workflow.html">Workflow</a>
+    </div>
+    <p class="footer-note">Educational reference for AxiomSL T&amp;T teams. Not legal advice.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

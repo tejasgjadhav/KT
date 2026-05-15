@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HKMA — Hong Kong Monetary Authority | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><span class="current">HKMA</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇭🇰</span>
+      <span class="badge badge-apac">Hong Kong</span>
+      <span class="badge badge-live">● Live Since 2015 | Rewrite 2024</span>
+    </div>
+    <h1>HKMA — Hong Kong Monetary Authority OTC Derivatives Reporting</h1>
+    <p>Hong Kong's OTC Derivatives Reporting and Record Keeping Rules under the Securities and Futures Ordinance (SFO). Primary reporters are Authorized Institutions (banks). The HKMA Rewrite 2024 aligns with CPMI-IOSCO global harmonisation standards.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-apac">Securities &amp; Futures Ordinance</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+2</span>
+      <span class="badge" style="background:rgba(16,185,129,0.15);color:#34d399;border:1px solid rgba(16,185,129,0.3);">Double-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">TR: DTCC</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#who-reports">2. Who Must Report?</a></li>
+        <li><a href="#what-reported">3. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">4. Key Data Fields</a></li>
+        <li><a href="#rewrite">5. HKMA 2024 Rewrite</a></li>
+        <li><a href="#timeline">6. Timeline</a></li>
+        <li><a href="#workflow">7. Workflow</a></li>
+        <li><a href="#quick-ref">8. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics</h2>
+        <p>The <strong>Hong Kong Monetary Authority (HKMA)</strong> is Hong Kong's de facto central bank and banking regulator, operating under the Exchange Fund Ordinance and the Banking Ordinance. The <strong>Securities and Futures Commission (SFC)</strong> jointly administers financial markets regulation in Hong Kong under the Securities and Futures Ordinance (SFO Cap. 571).</p>
+        <p>OTC derivative reporting in Hong Kong is mandated under Part IVA of the SFO, introduced by the Securities and Futures (Amendment) Ordinance 2014. The primary reporters are <strong>Authorized Institutions (AIs)</strong> — i.e., licensed banks and restricted licence banks supervised by HKMA. The SFC oversees reporting by licensed corporations (broker-dealers, fund managers).</p>
+        <p>Hong Kong reporting started in phases from 2015 and initially used HKMA's own trade repository (HKTR) before migrating to DTCC GTR in 2017. The <strong>HKMA Rewrite 2024</strong> (effective October 2024, coordinated with ASIC, MAS, and JFSA rewrites) updates the reporting framework to align with CPMI-IOSCO global harmonisation standards.</p>
+        <div class="callout tip">
+          <div class="callout-title">💡 HKD &amp; CNY Focus</div>
+          <p>HKMA reporting covers HKD (Hong Kong Dollar) and CNH (offshore Chinese Renminbi) derivatives, making it unique among APAC regimes for including CNH — a key currency for cross-border China derivatives activity.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">2</span> Who Must Report?</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Entity Type</th><th>Regulator</th><th>Phase-in</th><th>Obligations</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Authorized Institutions (AIs)</strong></td><td>HKMA</td><td>July 2015</td><td>Full reporting — banks licensed under Banking Ordinance. Primary category.</td></tr>
+              <tr><td><strong>Licensed Corporations (LCs)</strong></td><td>SFC</td><td>October 2015</td><td>Broker-dealers, investment managers with SFC Type 1, 2, 5 licences</td></tr>
+              <tr><td><strong>Approved Money Brokers (AMBs)</strong></td><td>HKMA</td><td>October 2015</td><td>FX and money brokers</td></tr>
+              <tr><td><strong>Recognized Exchange Controllers</strong></td><td>SFC</td><td>October 2016</td><td>Exchange operators</td></tr>
+              <tr><td><strong>Non-HK entities</strong></td><td>N/A</td><td>N/A</td><td>Not in scope unless HK licensed; HK counterparty reports both sides</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">3</span> What Must Be Reported?</h2>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">IR</div><div class="field-tag-body"><div class="field-tag-name">Interest Rate Swaps</div><div class="field-tag-desc">HKD IRS (HONIA-based), USD IRS, HKD/USD cross-currency swaps</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">FX</div><div class="field-tag-body"><div class="field-tag-name">FX Derivatives</div><div class="field-tag-desc">USD/HKD, USD/CNH forwards, options, NDFs for Asian currencies</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CR</div><div class="field-tag-body"><div class="field-tag-name">Credit Derivatives</div><div class="field-tag-desc">Asian credit CDS, iTraxx Asia, Greater China credit derivatives</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equity Derivatives</div><div class="field-tag-desc">HSI (Hang Seng Index) options/swaps, HKEX-listed equity derivatives</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Derivatives</div><div class="field-tag-desc">Gold, oil, LNG derivatives with HK nexus</div></div></div>
+        </div>
+        <div class="callout">
+          <div class="callout-title">📌 HONIA — Hong Kong's Risk-Free Rate</div>
+          <p>HKD overnight rate benchmark is <strong>HONIA (Hong Kong Overnight Index Average)</strong>, administered by the HKMA. It replaced HIBOR for overnight HKD IRS referencing. Longer-tenor HIBOR (1M, 3M) continues to be used for HIBOR-based loans and some derivatives.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">4</span> Key Data Fields</h2>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field</th><th>Description</th><th>Example</th><th>HKMA Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>UTI</td><td>Unique Trade Identifier</td><td class="td-example">1030000000HK000001DTCC</td><td>CPMI-IOSCO format post-2024</td></tr>
+              <tr><td>2</td><td>UPI</td><td>Unique Product Identifier</td><td class="td-example">B5I2CPYIEFJ87</td><td>Mandatory post-2024 rewrite</td></tr>
+              <tr><td>3</td><td>Reporting Entity LEI</td><td>LEI of reporting AI or LC</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Must be HKMA/SFC registered entity</td></tr>
+              <tr><td>4</td><td>Counterparty LEI</td><td>LEI of other party</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td></td></tr>
+              <tr><td>5</td><td>Action Type</td><td>Lifecycle event code</td><td class="td-example">NEWT</td><td>CPMI-IOSCO codes post-2024</td></tr>
+              <tr><td>6</td><td>Asset Class</td><td>Derivative category</td><td class="td-example">FX</td><td>HKD and CNH FX is significant</td></tr>
+              <tr><td>7</td><td>Floating Benchmark</td><td>Reference rate</td><td class="td-example">HONIA</td><td>HK Overnight Index Average for HKD OIS</td></tr>
+              <tr><td>8</td><td>CNH Indicator</td><td>Whether trade is CNH-denominated</td><td class="td-example">CNH</td><td>Offshore RMB — unique HKMA field</td></tr>
+              <tr><td>9</td><td>Execution Timestamp</td><td>UTC datetime</td><td class="td-example">2024-10-15T03:00:00Z</td><td>HKT = UTC+8</td></tr>
+              <tr><td>10</td><td>Reporting Deadline</td><td>T+2 business days</td><td class="td-example">2024-10-17</td><td>By end of day HKT</td></tr>
+              <tr><td>11</td><td>Trade Repository</td><td>DTCC GTR</td><td class="td-example">DTCC GTR</td><td>Only HKMA-recognised TR</td></tr>
+              <tr><td>12</td><td>Reporter Type</td><td>AI (bank) or LC (broker)</td><td class="td-example">AI</td><td>Determines which sub-rules apply</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="rewrite">
+        <h2><span class="section-num">5</span> HKMA 2024 Rewrite</h2>
+        <p>The HKMA Rewrite (effective 29 October 2024) is part of the coordinated global CPMI-IOSCO harmonisation wave. Key changes:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card"><h4>📋 CPMI-IOSCO Action Types</h4><p>NEWT, MODI, CORR, TERM, EROR, VALU, MARU replace the old HKMA-specific codes. Directly aligned with EMIR REFIT, CFTC Rewrite, ASIC, and MAS rewrites.</p></div>
+          <div class="info-card"><h4>🔑 Mandatory UPI</h4><p>All OTC derivatives must include the ANNA-DSB issued UPI. New API integration required for UPI lookup at time of report generation.</p></div>
+          <div class="info-card"><h4>🔗 Global UTI Format</h4><p>UTI generation hierarchy updated to global standard. Clearing house → platform → dealer hierarchy consistent with other jurisdictions.</p></div>
+          <div class="info-card"><h4>📊 Expanded Field Set</h4><p>New fields for collateral data, package identifiers, notional schedules, and direction fields, consistent with CPMI-IOSCO critical data elements.</p></div>
+        </div>
+        <p style="font-size:0.9rem;color:var(--text-secondary);">In AxiomSL, the HKMA regime is referred to as <strong>HKMA_DTCC_Rewrite</strong> (post-2024) and <strong>HKMA_DTCC_Harmonized</strong> (pre-2024). The naming convention reflects DTCC as the sole licensed TR and the harmonisation alignment.</p>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">6</span> Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll"><div class="timeline-dot" style="font-size:0.65rem;">2014</div><div class="timeline-body"><div class="timeline-date">2014</div><div class="timeline-title">SFO Amendment — OTC Reporting Mandate</div><div class="timeline-desc">Securities and Futures (Amendment) Ordinance 2014 introduces Part IVA of the SFO, giving HKMA and SFC authority to mandate OTC reporting.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-1"><div class="timeline-dot gold">2015</div><div class="timeline-body"><div class="timeline-date">July 2015</div><div class="timeline-title">Phase 1: Authorized Institutions Go Live</div><div class="timeline-desc">Banks supervised by HKMA begin reporting IRS and NDFs to HKTR (the initial Hong Kong Trade Repository). Initially limited to the largest AIs.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-2"><div class="timeline-dot purple">2016</div><div class="timeline-body"><div class="timeline-date">2016–2017</div><div class="timeline-title">Phase 2 &amp; 3: Broader Scope + DTCC Migration</div><div class="timeline-desc">Licensed corporations and broader derivative types added. HKTR migrated to DTCC GTR as the recognised TR, replacing the initial HKMA-operated repository.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-3"><div class="timeline-dot green">2022</div><div class="timeline-body"><div class="timeline-date">2022–2023</div><div class="timeline-title">Rewrite Consultation</div><div class="timeline-desc">HKMA consults industry on CPMI-IOSCO alignment. Coordinated with MAS, ASIC, JFSA to ensure consistent APAC implementation dates.</div></div></div>
+          <div class="timeline-item animate-on-scroll animate-delay-4"><div class="timeline-dot" style="background:var(--grad-indigo);">2024</div><div class="timeline-body"><div class="timeline-date">29 October 2024</div><div class="timeline-title">HKMA Rewrite Goes Live</div><div class="timeline-desc">New CPMI-IOSCO aligned rules effective. Coordinated one week after ASIC (21 Oct) and MAS (21 Oct) to create an "APAC rewrite week" for global firms.</div></div></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">7</span> HKMA Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 860 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><marker id="harr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/></marker></defs>
+            <text x="430" y="25" text-anchor="middle" fill="#10b981" font-size="13" font-weight="700">HKMA OTC Derivative Reporting — Hong Kong</text>
+            <g class="flow-node" style="animation-delay:0s;"><rect x="20" y="55" width="110" height="60" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/><text x="75" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Trade</text><text x="75" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Executed</text><text x="75" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">HK nexus</text></g>
+            <line class="flow-arrow" x1="132" y1="85" x2="158" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#harr)"/>
+            <g class="flow-node" style="animation-delay:0.1s;"><rect x="160" y="55" width="120" height="60" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/><text x="220" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">HKMA Scope</text><text x="220" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Check</text><text x="220" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">AI / LC reporter?</text></g>
+            <line class="flow-arrow" x1="282" y1="85" x2="308" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#harr)"/>
+            <g class="flow-node" style="animation-delay:0.2s;"><rect x="310" y="55" width="120" height="60" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/><text x="370" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text><text x="370" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">HKMA Enrich</text><text x="370" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">UTI, UPI, HONIA</text></g>
+            <line class="flow-arrow" x1="432" y1="85" x2="458" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#harr)"/>
+            <g class="flow-node" style="animation-delay:0.3s;"><rect x="460" y="55" width="120" height="60" rx="10" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/><text x="520" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Validation</text><text x="520" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">(HKMA rules)</text><text x="520" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">By T+2 HKT</text></g>
+            <line class="flow-arrow" x1="582" y1="85" x2="608" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#harr)"/>
+            <g class="flow-node" style="animation-delay:0.4s;"><rect x="610" y="55" width="120" height="60" rx="10" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="1.5"/><text x="670" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">DTCC GTR</text><text x="670" y="92" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Hong Kong</text><text x="670" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">HKMA-recognised TR</text></g>
+            <line class="flow-arrow" x1="732" y1="85" x2="758" y2="85" stroke="#10b981" stroke-width="1.5" marker-end="url(#harr)"/>
+            <g class="flow-node" style="animation-delay:0.5s;"><rect x="760" y="55" width="90" height="60" rx="10" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/><text x="805" y="78" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600">HKMA / SFC</text><text x="805" y="92" text-anchor="middle" fill="#94a3b8" font-size="9">Market</text><text x="805" y="106" text-anchor="middle" fill="#94a3b8" font-size="9">Oversight</text></g>
+            <rect x="20" y="148" width="830" height="70" rx="10" fill="rgba(16,185,129,0.04)" stroke="rgba(16,185,129,0.15)" stroke-width="1"/>
+            <text x="435" y="172" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">Hong Kong Unique Considerations</text>
+            <text x="435" y="192" text-anchor="middle" fill="#94a3b8" font-size="10">CNH (offshore RMB) derivatives are a major category — unique to HK among APAC regimes</text>
+            <text x="435" y="210" text-anchor="middle" fill="#94a3b8" font-size="10">HONIA (overnight) + HIBOR (term rates 1M, 3M, 6M) both used in HKD IRS reporting</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">8</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">HKMA at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">HKMA (banks) + SFC (licensed corporations)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">Securities &amp; Futures Ordinance Cap. 571, Part IVA</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Start</div><div class="quick-ref-value">July 2015; Rewrite: October 2024</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+2 (HKT — Hong Kong Time)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Primary Reporters</div><div class="quick-ref-value">Authorized Institutions (AIs) — HKMA-licensed banks</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Trade Repository</div><div class="quick-ref-value">DTCC GTR (migrated from HKTR in 2017)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key Rate</div><div class="quick-ref-value">HONIA (overnight) + HIBOR (term) for HKD</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Unique Feature</div><div class="quick-ref-value">CNH (offshore RMB) derivatives in scope</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">UPI</div><div class="quick-ref-value">Mandatory post-2024 rewrite</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">AxiomSL Name</div><div class="quick-ref-value">HKMA_DTCC_Rewrite / HKMA_DTCC_Harmonized</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Action Types</div><div class="quick-ref-value">NEWT, MODI, CORR, TERM, EROR, VALU, MARU</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Local CCP</div><div class="quick-ref-value">OTC Clearing Hong Kong (OTC Clear) — HKEX subsidiary</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="mas.html" class="btn btn-outline">← MAS (Singapore)</a>
+          <a href="jfsa.html" class="btn btn-primary">→ JFSA (Japan)</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Trade Repositories</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>

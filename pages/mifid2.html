@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiFID II — Markets in Financial Instruments Directive | T&T Reporting Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+<div class="reading-progress"><div class="reading-progress-bar"></div></div>
+<nav class="navbar">
+  <a href="../index.html" class="nav-brand"><div class="brand-icon">📊</div><span>T&amp;T Reporting</span></a>
+  <ul class="nav-menu">
+    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+    <li class="nav-item">
+      <span class="nav-link active">Regimes <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="emir.html">🇪🇺 EMIR</a></li>
+        <li class="dropdown-item"><a href="emir-refit.html">🇪🇺 EMIR REFIT</a></li>
+        <li class="dropdown-item"><a href="mifid2.html">🇪🇺 MiFID II</a></li>
+        <li class="dropdown-item"><a href="sftr.html">🇪🇺 SFTR</a></li>
+        <li class="dropdown-item"><a href="finfrag.html">🇨🇭 FinfraG</a></li>
+        <li class="dropdown-item"><a href="remit.html">🇪🇺 REMIT</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="dodd-frank.html">🇺🇸 Dodd-Frank</a></li>
+        <li class="dropdown-item"><a href="cftc.html">🇺🇸 CFTC</a></li>
+        <div class="dropdown-divider"></div>
+        <li class="dropdown-item"><a href="asic.html">🇦🇺 ASIC</a></li>
+        <li class="dropdown-item"><a href="mas.html">🇸🇬 MAS</a></li>
+        <li class="dropdown-item"><a href="hkma.html">🇭🇰 HKMA</a></li>
+        <li class="dropdown-item"><a href="jfsa.html">🇯🇵 JFSA</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="repositories.html" class="nav-link">Repositories</a></li>
+    <li class="nav-item">
+      <span class="nav-link">Frameworks <span class="arrow">▾</span></span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-item"><a href="eligibility.html">🔍 Eligibility</a></li>
+        <li class="dropdown-item"><a href="reconciliation.html">⚖️ Reconciliation</a></li>
+        <li class="dropdown-item"><a href="workflow.html">🔄 Workflow</a></li>
+      </ul>
+    </li>
+    <li class="nav-item"><a href="glossary.html" class="nav-link">Glossary</a></li>
+  </ul>
+  <div class="nav-end"><a href="axiomsl.html" class="nav-btn" style="margin-right:0.5rem;">⚙️ AxiomSL</a><a href="glossary.html" class="nav-btn">📖 Glossary</a></div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-nav" id="mobile-nav"><div class="mobile-nav-section"><h5>Navigation</h5><a href="../index.html" class="mobile-nav-link">🏠 Home</a><a href="repositories.html" class="mobile-nav-link">🏦 Repositories</a><a href="glossary.html" class="mobile-nav-link">📖 Glossary</a></div></div>
+
+<div class="breadcrumbs"><a href="../index.html">Home</a><span class="sep">›</span><a href="../index.html#landscape">Regimes</a><span class="sep">›</span><span class="current">MiFID II</span></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-meta">
+      <span style="font-size:2.5rem;">🇪🇺</span>
+      <span class="badge badge-eu">European Union</span>
+      <span class="badge badge-live">● Live Since January 2018</span>
+    </div>
+    <h1>MiFID II — Markets in Financial Instruments Directive II</h1>
+    <p>Directive 2014/65/EU + MiFIR Regulation 600/2014. Two distinct reporting obligations: Article 26 Transaction Reporting to NCAs via ARMs, and pre/post-trade transparency publication via APAs. Covers equities, bonds, derivatives, ETFs, and more.</p>
+    <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <span class="badge badge-eu">Directive 2014/65/EU</span>
+      <span class="badge" style="background:rgba(245,158,11,0.15);color:#fbbf24;border:1px solid rgba(245,158,11,0.3);">Reporting: T+1</span>
+      <span class="badge" style="background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3);">Single-Sided</span>
+      <span class="badge" style="background:rgba(99,102,241,0.15);color:#818cf8;border:1px solid rgba(99,102,241,0.3);">65 Fields</span>
+      <span class="badge" style="background:rgba(20,184,166,0.15);color:#2dd4bf;border:1px solid rgba(20,184,166,0.3);">Via ARM / APA</span>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 2rem;">
+  <div class="page-layout" style="grid-template-columns:220px 1fr;max-width:100%;padding:0;">
+    <aside class="page-sidebar">
+      <h5>On This Page</h5>
+      <ul class="sidebar-nav">
+        <li><a href="#basics">1. The Basics</a></li>
+        <li><a href="#two-regimes">2. Two Reporting Obligations</a></li>
+        <li><a href="#who-reports">3. Who Must Report?</a></li>
+        <li><a href="#what-reported">4. What Must Be Reported?</a></li>
+        <li><a href="#key-fields">5. Key Data Fields</a></li>
+        <li><a href="#arm-apa">6. ARMs and APAs</a></li>
+        <li><a href="#timeline">7. Timeline</a></li>
+        <li><a href="#workflow">8. Workflow Diagram</a></li>
+        <li><a href="#challenges">9. Challenges</a></li>
+        <li><a href="#quick-ref">10. Quick Reference</a></li>
+      </ul>
+    </aside>
+    <main class="page-main">
+
+      <div class="content-section" id="basics">
+        <h2><span class="section-num">1</span> The Basics — What is MiFID II?</h2>
+        <p>MiFID II (Markets in Financial Instruments Directive II) is the European Union's comprehensive framework for regulating financial markets. It replaced the original MiFID (2007) and came into effect on <strong>3 January 2018</strong>. While EMIR focuses on OTC derivatives, MiFID II has a much broader scope covering virtually all financial instruments traded on EU venues.</p>
+        <p>MiFID II actually comprises two pieces of legislation that work together: the <strong>Directive (2014/65/EU)</strong> which member states must transpose into national law, and the <strong>MiFIR Regulation (600/2014)</strong> which is directly applicable across all EU member states without national transposition. The reporting obligations primarily stem from MiFIR.</p>
+        <p>From a T&T perspective, MiFID II creates two distinct reporting obligations that are often confused but serve very different purposes:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="card" style="border-left:4px solid var(--accent-indigo);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-indigo);margin-bottom:0.5rem;">📋 Transaction Reporting (Article 26)</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Investment firms must report complete details of every transaction in financial instruments to their National Competent Authority (NCA) by T+1, via an Approved Reporting Mechanism (ARM). This is a regulatory report for market abuse monitoring — not public.</p>
+          </div>
+          <div class="card" style="border-left:4px solid var(--accent-gold);">
+            <h4 style="font-size:1rem;font-weight:700;color:var(--accent-gold);margin-bottom:0.5rem;">📢 Trade Transparency (Articles 20/21)</h4>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Investment firms must publish pre-trade and post-trade information about transactions. Post-trade reports go to an Approved Publication Arrangement (APA) and are published publicly. This is about price transparency, not regulatory surveillance.</p>
+          </div>
+        </div>
+        <div class="callout tip">
+          <div class="callout-title">💡 Key Distinction from EMIR</div>
+          <p>MiFID II Transaction Reporting is <strong>single-sided</strong> — only the investment firm that executes the transaction reports. EMIR is double-sided. Also, MiFID II reports go to an NCA (regulator), not a TR. The NCA uses this data for market abuse surveillance.</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="two-regimes">
+        <h2><span class="section-num">2</span> Two Distinct Reporting Obligations</h2>
+        <div class="tabs">
+          <div class="tab-list">
+            <button class="tab-btn">Article 26 — Transaction Reporting</button>
+            <button class="tab-btn">Articles 20/21 — Trade Transparency</button>
+          </div>
+          <div class="tab-panel">
+            <h3>Article 26 Transaction Reporting</h3>
+            <p>This is the core MiFID II T&T obligation. Every investment firm that executes a transaction in a financial instrument admitted to trading on an EU trading venue must report that transaction to its NCA by T+1.</p>
+            <ul>
+              <li><strong>Who reports:</strong> Investment firms (IFs) — including banks with investment business, broker-dealers, asset managers executing orders</li>
+              <li><strong>Where:</strong> To the NCA via an ARM (Approved Reporting Mechanism)</li>
+              <li><strong>Deadline:</strong> T+1 — by close of business next working day after execution</li>
+              <li><strong>Format:</strong> XML (ISO 20022-based for some NCAs, ESMA XML schema)</li>
+              <li><strong>Purpose:</strong> Market abuse surveillance and monitoring by regulators</li>
+              <li><strong>Fields:</strong> 65 mandatory fields</li>
+              <li><strong>Sides:</strong> Single-sided (only the executing IF reports)</li>
+            </ul>
+          </div>
+          <div class="tab-panel">
+            <h3>Post-Trade Transparency (Article 21)</h3>
+            <p>Investment firms that execute OTC transactions in instruments traded on EU venues must publish the details of those transactions as close to real-time as possible via an APA (Approved Publication Arrangement).</p>
+            <ul>
+              <li><strong>Who reports:</strong> Systematic Internalisers (SIs) and investment firms executing OTC transactions</li>
+              <li><strong>Where:</strong> Via an APA (Approved Publication Arrangement) for public dissemination</li>
+              <li><strong>Deadline:</strong> As close to real-time as technically possible (max 15 minutes initially, reduced to 1 minute)</li>
+              <li><strong>Purpose:</strong> Public price transparency — enabling best execution monitoring</li>
+              <li><strong>Scope:</strong> Equities, equity-like instruments, non-equity instruments (bonds, structured products, derivatives)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="who-reports">
+        <h2><span class="section-num">3</span> Who Must Report?</h2>
+        <p>MiFID II Article 26 applies to <strong>investment firms authorised in the EU</strong> when they execute transactions in financial instruments. Key entities:</p>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="info-card">
+            <h4>🏦 Investment Firms (IFs)</h4>
+            <p>Banks with MiFID investment business, broker-dealers, asset managers, electronic trading firms. The primary reporters. They must report every transaction they execute, including on behalf of clients.</p>
+          </div>
+          <div class="info-card warning">
+            <h4>🏢 Systematic Internalisers (SIs)</h4>
+            <p>Firms that systematically deal on own account when executing client orders outside a trading venue. SIs have additional transparency obligations including pre-trade quote publication.</p>
+          </div>
+          <div class="info-card">
+            <h4>🏛️ Trading Venues (MTFs, OTFs, RMs)</h4>
+            <p>Trading venues must report transactions executed on their platforms on behalf of members who are not MiFID investment firms. They may also provide transaction reporting services.</p>
+          </div>
+          <div class="info-card success">
+            <h4>✅ Exemptions</h4>
+            <p>NFCs are generally NOT required to report under MiFID II (unlike EMIR). The investment firm they trade through bears the reporting obligation. Certain intragroup transactions may be exempt.</p>
+          </div>
+        </div>
+        <h3>Client Identification (LEI Mandatory)</h3>
+        <p>One of the most impactful requirements of MiFID II was making LEI mandatory for all legal entity clients. An investment firm <strong>cannot execute a transaction on behalf of a legal entity client</strong> unless that client has a valid LEI. This "no LEI, no trade" rule drove massive LEI adoption across EU financial markets.</p>
+      </div>
+
+      <div class="content-section" id="what-reported">
+        <h2><span class="section-num">4</span> What Must Be Reported?</h2>
+        <h3>Instrument Scope</h3>
+        <p>MiFID II Article 26 covers any financial instrument that is:</p>
+        <ul>
+          <li>Admitted to trading on an EU trading venue (Regulated Market, MTF, or OTF), OR</li>
+          <li>Where the underlying is admitted to trading on an EU venue, OR</li>
+          <li>Where the underlying is an index or basket composed of instruments admitted to trading</li>
+        </ul>
+        <div class="field-list" style="margin:1rem 0;">
+          <div class="field-tag"><div class="field-tag-icon">EQ</div><div class="field-tag-body"><div class="field-tag-name">Equities &amp; Equity-like</div><div class="field-tag-desc">Shares, depositary receipts, ETFs, warrants, certificates</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">BD</div><div class="field-tag-body"><div class="field-tag-name">Bonds &amp; Debt</div><div class="field-tag-desc">Government bonds, corporate bonds, structured finance products</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">DR</div><div class="field-tag-body"><div class="field-tag-name">Derivatives</div><div class="field-tag-desc">Options, futures, swaps, forwards on any underlying with EU venue nexus</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">SF</div><div class="field-tag-body"><div class="field-tag-name">Structured Products</div><div class="field-tag-desc">Structured notes, ABS, CLOs where underlying has EU nexus</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">CO</div><div class="field-tag-body"><div class="field-tag-name">Commodity Derivatives</div><div class="field-tag-desc">If the underlying commodity contract is traded on an EU venue</div></div></div>
+          <div class="field-tag"><div class="field-tag-icon">EM</div><div class="field-tag-body"><div class="field-tag-name">Emission Allowances</div><div class="field-tag-desc">EU ETS carbon allowances and derivatives thereon</div></div></div>
+        </div>
+        <h3>Key Exclusions</h3>
+        <ul>
+          <li>FX spot transactions (generally not a MiFID instrument, but FX derivatives are in scope)</li>
+          <li>Physical commodity trades (the commodity itself, not the derivative)</li>
+          <li>Instruments not admitted to trading on any EU venue</li>
+        </ul>
+      </div>
+
+      <div class="content-section" id="key-fields">
+        <h2><span class="section-num">5</span> Key Data Fields</h2>
+        <p>MiFID II Transaction Reports contain <strong>65 mandatory fields</strong>. Key fields include:</p>
+        <div class="table-wrap sticky-header">
+          <table>
+            <thead><tr><th>#</th><th>Field Name</th><th>Description</th><th>Example Value</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Transaction Reference Number</td><td>Unique reference assigned by the reporting firm</td><td class="td-example">TRN-2024-0001</td><td>Firm-generated unique ID for this transaction report</td></tr>
+              <tr><td>2</td><td>Trading Venue Transaction ID</td><td>ID assigned by the trading venue</td><td class="td-example">XEUR-20240115-001234</td><td>Populated for on-venue trades; blank for OTC</td></tr>
+              <tr><td>3</td><td>Executing Entity ID (LEI)</td><td>LEI of the investment firm executing the trade</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Always the reporting investment firm's LEI</td></tr>
+              <tr><td>4</td><td>Investment Decision Maker</td><td>LEI or national ID of person/algo making investment decision</td><td class="td-example">ALGO_TRD_01</td><td>New for MiFID II — identifies human vs algorithmic decisions</td></tr>
+              <tr><td>5</td><td>Buyer — Identification Code</td><td>LEI of the buyer (if legal entity)</td><td class="td-example">7LTWFZYICNSX8D621K86</td><td>LEI required. If natural person: national ID. "INTC" for own account.</td></tr>
+              <tr><td>6</td><td>Seller — Identification Code</td><td>LEI of the seller</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>Same rules as buyer</td></tr>
+              <tr><td>7</td><td>Instrument Identification (ISIN)</td><td>ISIN of the financial instrument</td><td class="td-example">DE0005140008</td><td>12-character ISO 6166 ISIN. Must be valid and active.</td></tr>
+              <tr><td>8</td><td>Instrument Full Name</td><td>Full name of the instrument</td><td class="td-example">Deutsche Bank AG</td><td>As per instrument reference data</td></tr>
+              <tr><td>9</td><td>Instrument Classification (CFI)</td><td>ISO 10962 Classification of Financial Instrument code</td><td class="td-example">ESVUFN</td><td>6-character CFI code describing instrument type and attributes</td></tr>
+              <tr><td>10</td><td>Notional Amount</td><td>Face value / notional of the transaction</td><td class="td-example">1000000.00</td><td>In settlement currency. For derivatives: contract value.</td></tr>
+              <tr><td>11</td><td>Quantity</td><td>Number of units traded (shares, contracts)</td><td class="td-example">10000</td><td>For equities: number of shares. For derivatives: number of contracts.</td></tr>
+              <tr><td>12</td><td>Price</td><td>Execution price per unit</td><td class="td-example">14.32</td><td>In price currency. For bonds: % of par or monetary value.</td></tr>
+              <tr><td>13</td><td>Price Currency</td><td>Currency in which price is denominated</td><td class="td-example">EUR</td><td>ISO 4217</td></tr>
+              <tr><td>14</td><td>Trading Date Time</td><td>Date and time of transaction execution</td><td class="td-example">2024-01-15T10:30:00.000000Z</td><td>UTC, microsecond precision for algorithmic trading</td></tr>
+              <tr><td>15</td><td>Trading Capacity</td><td>Whether firm acted as Principal, Agent, or Matched Principal</td><td class="td-example">DEAL</td><td>DEAL=Principal, AOTC=Agency, MTCH=Matched Principal</td></tr>
+              <tr><td>16</td><td>Trading Venue (MIC)</td><td>ISO 10383 Market Identifier Code</td><td class="td-example">XEUR</td><td>Eurex=XEUR, LSE=XLON, Euronext Paris=XPAR, OTC=XOFF</td></tr>
+              <tr><td>17</td><td>Buy/Sell Indicator</td><td>Whether the reporting firm bought or sold</td><td class="td-example">BUYI</td><td>BUYI or SELL from the reporting firm's perspective</td></tr>
+              <tr><td>18</td><td>Order Transmission Data</td><td>Details when order received from another IF for transmission</td><td class="td-example">549300MLUDYVRQOOXS22</td><td>LEI of transmitting firm. Populates "order transmission" fields.</td></tr>
+              <tr><td>19</td><td>Waiver/TOTV Flag</td><td>Pre-trade transparency waiver indicator</td><td class="td-example">LRGS</td><td>Indicates if trade was executed under a transparency waiver</td></tr>
+              <tr><td>20</td><td>Commodity Derivative Indicator</td><td>Flags commodity derivatives</td><td class="td-example">false</td><td>Affects position limits rules and hedging exemptions</td></tr>
+              <tr><td>21</td><td>Investment Firm Short Selling Indicator</td><td>Whether firm had net short position</td><td class="td-example">SSEX</td><td>Linked to EU Short Selling Regulation</td></tr>
+              <tr><td>22</td><td>Country of the Branch</td><td>ISO country code of the branch executing the trade</td><td class="td-example">DE</td><td>Required for passporting situations</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-section" id="arm-apa">
+        <h2><span class="section-num">6</span> ARMs and APAs Explained</h2>
+        <div class="grid-2" style="margin:1.25rem 0;">
+          <div class="card">
+            <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:0.75rem;">🔌 ARM — Approved Reporting Mechanism</h3>
+            <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:0.75rem;">An ARM is a firm approved by an NCA to submit MiFID II transaction reports on behalf of investment firms. ARMs receive the trade data, validate it, and transmit it to the relevant NCA.</p>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Authorized ARMs include:</p>
+            <ul style="font-size:0.85rem;color:var(--text-secondary);line-height:1.9;margin-top:0.5rem;">
+              <li><strong>UnaVista</strong> (LSEG) — largest EU ARM by volume</li>
+              <li><strong>Trax</strong> (MarketAxess) — specialist fixed income ARM</li>
+              <li><strong>Abide Financial</strong> (part of Broadridge)</li>
+              <li><strong>Bloomberg</strong> — provides ARM services for Bloomberg users</li>
+              <li><strong>Trading venues</strong> may also act as ARMs for their members</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:0.75rem;">📢 APA — Approved Publication Arrangement</h3>
+            <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:0.75rem;">An APA is a firm approved to publish post-trade transparency reports publicly. Investment firms executing OTC transactions send their post-trade data to an APA for public dissemination.</p>
+            <p style="font-size:0.875rem;color:var(--text-secondary);">Authorized APAs include:</p>
+            <ul style="font-size:0.85rem;color:var(--text-secondary);line-height:1.9;margin-top:0.5rem;">
+              <li><strong>UnaVista</strong> (LSEG) — ARM and APA combined</li>
+              <li><strong>Bloomberg</strong> — APA for fixed income and derivatives</li>
+              <li><strong>ICE Data Services</strong> — APA for multiple asset classes</li>
+              <li><strong>Markitwire / IHS Markit</strong> — derivatives APA</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">
+          <div class="callout-title">📌 NCA Routing</div>
+          <p>Each investment firm reports to its <strong>home NCA</strong>. UK firms report to the FCA; German firms to BaFin; French firms to AMF; Dutch firms to AFM; etc. When MiFID II was the law in the UK too, the FCA was the largest NCA. Post-Brexit, UK firms now comply with UK MiFIR (identical rules but reported to FCA separately from ESMA).</p>
+        </div>
+      </div>
+
+      <div class="content-section" id="timeline">
+        <h2><span class="section-num">7</span> MiFID II Timeline</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot" style="font-size:0.65rem;">2004</div>
+            <div class="timeline-body">
+              <div class="timeline-date">April 2004</div>
+              <div class="timeline-title">Original MiFID Published</div>
+              <div class="timeline-desc">MiFID I (2004/39/EC) establishes passporting, best execution, and pre/post-trade transparency for equities. Goes live November 2007.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-1">
+            <div class="timeline-dot gold">2014</div>
+            <div class="timeline-body">
+              <div class="timeline-date">May 2014</div>
+              <div class="timeline-title">MiFID II Directive &amp; MiFIR Published</div>
+              <div class="timeline-desc">Directive 2014/65/EU and Regulation 600/2014. Massive expansion to cover all financial instruments, commodities, derivatives. Original implementation date: January 2017.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-2">
+            <div class="timeline-dot purple">2016</div>
+            <div class="timeline-body">
+              <div class="timeline-date">February 2016</div>
+              <div class="timeline-title">Implementation Delayed to 2018</div>
+              <div class="timeline-desc">ESMA requests a one-year delay due to IT infrastructure challenges at trading venues and NCAs. New go-live: 3 January 2018.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-3">
+            <div class="timeline-dot green">2018</div>
+            <div class="timeline-body">
+              <div class="timeline-date">3 January 2018</div>
+              <div class="timeline-title">MiFID II Goes Live</div>
+              <div class="timeline-desc">Transaction reporting, transparency obligations, LEI requirements, best execution, research unbundling, product governance all take effect simultaneously across the EU.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll animate-delay-4">
+            <div class="timeline-dot" style="font-size:0.65rem;">2021</div>
+            <div class="timeline-body">
+              <div class="timeline-date">January 2021</div>
+              <div class="timeline-title">Brexit — UK MiFIR Created</div>
+              <div class="timeline-desc">UK exits EU. UK MiFIR (equivalent rules under FCA jurisdiction) applies to UK firms. EU and UK become separate reporting regimes. UK firms must report to FCA; EU firms to their NCA.</div>
+            </div>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-dot gold">2024+</div>
+            <div class="timeline-body">
+              <div class="timeline-date">2024–2025</div>
+              <div class="timeline-title">MiFIR Review / MiFID III</div>
+              <div class="timeline-desc">European Commission review of MiFID II/MiFIR. Consolidated Tape proposals, changes to transparency regime. MiFID III discussions begin. UK separately consults on UK MiFIR reform.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section" id="workflow">
+        <h2><span class="section-num">8</span> MiFID II Transaction Reporting Workflow</h2>
+        <div class="workflow-container">
+          <svg class="workflow-svg" viewBox="0 0 860 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="marr2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#6366f1"/></marker>
+            </defs>
+            <text x="430" y="28" text-anchor="middle" fill="#6366f1" font-size="14" font-weight="700">MiFID II Article 26 — Transaction Reporting Flow</text>
+
+            <g class="flow-node" style="animation-delay:0s;">
+              <rect x="20" y="55" width="120" height="65" rx="10" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="80" y="82" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Trade</text>
+              <text x="80" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Execution</text>
+              <text x="80" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">T+0 (intraday)</text>
+            </g>
+            <line class="flow-arrow" x1="142" y1="87" x2="168" y2="87" stroke="#6366f1" stroke-width="1.5" marker-end="url(#marr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.12s;">
+              <rect x="170" y="55" width="120" height="65" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="230" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">MiFID Scope</text>
+              <text x="230" y="93" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Check (ISIN,</text>
+              <text x="230" y="108" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">venue nexus)</text>
+            </g>
+            <line class="flow-arrow" x1="292" y1="87" x2="318" y2="87" stroke="#6366f1" stroke-width="1.5" marker-end="url(#marr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.24s;">
+              <rect x="320" y="55" width="120" height="65" rx="10" fill="rgba(20,184,166,0.15)" stroke="#14b8a6" stroke-width="1.5"/>
+              <text x="380" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Field Mapping</text>
+              <text x="380" y="93" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">&amp; Enrichment</text>
+              <text x="380" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">LEI, CFI, MIC</text>
+            </g>
+            <line class="flow-arrow" x1="442" y1="87" x2="468" y2="87" stroke="#6366f1" stroke-width="1.5" marker-end="url(#marr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.36s;">
+              <rect x="470" y="55" width="120" height="65" rx="10" fill="rgba(139,92,246,0.2)" stroke="#8b5cf6" stroke-width="1.5"/>
+              <text x="530" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">AxiomSL</text>
+              <text x="530" y="93" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Validation</text>
+              <text x="530" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">65-field check</text>
+            </g>
+            <line class="flow-arrow" x1="592" y1="87" x2="618" y2="87" stroke="#6366f1" stroke-width="1.5" marker-end="url(#marr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.48s;">
+              <rect x="620" y="55" width="120" height="65" rx="10" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1.5"/>
+              <text x="680" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">ARM Submit</text>
+              <text x="680" y="93" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">(UnaVista /</text>
+              <text x="680" y="108" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Trax)</text>
+            </g>
+            <line class="flow-arrow" x1="742" y1="87" x2="768" y2="87" stroke="#6366f1" stroke-width="1.5" marker-end="url(#marr2)"/>
+
+            <g class="flow-node" style="animation-delay:0.6s;">
+              <rect x="770" y="55" width="80" height="65" rx="10" fill="rgba(245,158,11,0.15)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="810" y="78" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">NCA</text>
+              <text x="810" y="93" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">FCA / BaFin</text>
+              <text x="810" y="108" text-anchor="middle" fill="#94a3b8" font-size="9">By T+1</text>
+            </g>
+
+            <!-- APA path -->
+            <text x="430" y="165" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600">Post-Trade Transparency Flow (Article 21)</text>
+            <g class="flow-node" style="animation-delay:0.1s;">
+              <rect x="20" y="185" width="120" height="55" rx="10" fill="rgba(99,102,241,0.15)" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="80" y="210" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">OTC Trade</text>
+              <text x="80" y="225" text-anchor="middle" fill="#94a3b8" font-size="9">(non-venue)</text>
+            </g>
+            <line x1="142" y1="212" x2="168" y2="212" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#marr2)"/>
+            <g class="flow-node" style="animation-delay:0.2s;">
+              <rect x="170" y="185" width="150" height="55" rx="10" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="245" y="210" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Real-time Publication</text>
+              <text x="245" y="225" text-anchor="middle" fill="#94a3b8" font-size="9">via APA (≤15 min)</text>
+            </g>
+            <line x1="322" y1="212" x2="348" y2="212" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#marr2)"/>
+            <g class="flow-node" style="animation-delay:0.3s;">
+              <rect x="350" y="185" width="150" height="55" rx="10" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.5"/>
+              <text x="425" y="210" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">Public Tape</text>
+              <text x="425" y="225" text-anchor="middle" fill="#94a3b8" font-size="9">(Bloomberg/ICE APA)</text>
+            </g>
+
+            <!-- Single-sided note -->
+            <rect x="20" y="270" width="820" height="50" rx="8" fill="rgba(99,102,241,0.06)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+            <text x="430" y="292" text-anchor="middle" fill="#818cf8" font-size="11" font-weight="600">Key Difference from EMIR: MiFID II is SINGLE-SIDED</text>
+            <text x="430" y="308" text-anchor="middle" fill="#64748b" font-size="10">Only the executing investment firm reports. The counterparty does not. Reports go to NCA (not a TR).</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="content-section" id="challenges">
+        <h2><span class="section-num">9</span> Common Challenges &amp; Pitfalls</h2>
+        <div class="grid-2">
+          <div class="info-card danger"><h4>🚨 "No LEI, No Trade" Rule</h4><p>Investment firms cannot execute transactions for legal entity clients without a valid LEI. Expired client LEIs cause rejected orders. Firms need proactive LEI monitoring across their entire client base.</p></div>
+          <div class="info-card warning"><h4>⚠️ ISIN Determination</h4><p>For derivatives, determining the correct ISIN (or whether one exists) is complex. ANNA manages derivative ISINs, but for exotic or bespoke structures, no ISIN may exist — requiring TOTV (traded on a trading venue) analysis.</p></div>
+          <div class="info-card warning"><h4>⚠️ Algorithmic Trading Fields</h4><p>MiFID II requires identification of algorithmic trading strategies, specific algorithm identifiers, and the person/algo responsible for investment decisions. Firms must build decision-maker tracking into their OMS/EMS.</p></div>
+          <div class="info-card"><h4>📌 UK vs EU MiFIR Post-Brexit</h4><p>Post-Brexit firms with both UK and EU operations must send separate reports: one to the FCA (via a UK ARM) and one to the relevant EU NCA (via an EU ARM). The fields are nearly identical but the regimes are separate.</p></div>
+          <div class="info-card"><h4>📌 Short Selling Reporting</h4><p>MiFID II flags interact with the EU Short Selling Regulation (SSR). Short position data must be correctly flagged to avoid double-counting and comply with both regimes simultaneously.</p></div>
+          <div class="info-card success"><h4>✅ Best Practice: Reference Data</h4><p>MiFID II reporting quality depends heavily on instrument reference data (ISINs, CFI codes, MIC codes). Maintaining a clean, up-to-date reference data foundation — through providers like Bloomberg or Refinitiv — is essential.</p></div>
+        </div>
+      </div>
+
+      <div class="content-section" id="quick-ref">
+        <h2><span class="section-num">10</span> Quick Reference Card</h2>
+        <div class="quick-ref">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">MiFID II at a Glance</h3>
+          <div class="quick-ref-grid">
+            <div class="quick-ref-item"><div class="quick-ref-label">Full Name</div><div class="quick-ref-value">Markets in Financial Instruments Directive II</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Legal Basis</div><div class="quick-ref-value">Directive 2014/65/EU + MiFIR 600/2014</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Regulator</div><div class="quick-ref-value">ESMA + home NCA (FCA, BaFin, AMF, etc.)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Live Date</div><div class="quick-ref-value">3 January 2018</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Deadline</div><div class="quick-ref-value">T+1</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Reporting Type</div><div class="quick-ref-value">Single-sided (investment firm only)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Number of Fields</div><div class="quick-ref-value">65</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Via</div><div class="quick-ref-value">ARM (UnaVista, Trax, Bloomberg)</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">To</div><div class="quick-ref-value">NCA (FCA, BaFin, AMF…) — not a TR</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Scope</div><div class="quick-ref-value">Equities, bonds, derivatives, ETFs — EU venue nexus</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Key ID</div><div class="quick-ref-value">LEI mandatory for all legal entities</div></div>
+            <div class="quick-ref-item"><div class="quick-ref-label">Post-Trade</div><div class="quick-ref-value">APA publication (real-time, public)</div></div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="emir.html" class="btn btn-outline">← EMIR</a>
+          <a href="sftr.html" class="btn btn-primary">→ SFTR</a>
+          <a href="repositories.html" class="btn btn-outline">🏦 Repositories</a>
+          <a href="eligibility.html" class="btn btn-outline">🔍 Eligibility</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div style="display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;"><span style="background:var(--grad-indigo);border-radius:8px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;">📊</span>T&amp;T Reporting Guide</div><p>Educational reference for AxiomSL / Nasdaq T&amp;T teams.</p></div>
+    <div class="footer-col"><h4>EU Regimes</h4><ul><li><a href="emir.html">EMIR</a></li><li><a href="emir-refit.html">EMIR REFIT</a></li><li><a href="mifid2.html">MiFID II</a></li><li><a href="sftr.html">SFTR</a></li><li><a href="finfrag.html">FinfraG</a></li><li><a href="remit.html">REMIT</a></li></ul></div>
+    <div class="footer-col"><h4>US &amp; APAC</h4><ul><li><a href="dodd-frank.html">Dodd-Frank</a></li><li><a href="cftc.html">CFTC</a></li><li><a href="asic.html">ASIC</a></li><li><a href="mas.html">MAS</a></li><li><a href="hkma.html">HKMA</a></li><li><a href="jfsa.html">JFSA</a></li></ul></div>
+    <div class="footer-col"><h4>Resources</h4><ul><li><a href="repositories.html">Trade Repositories</a></li><li><a href="eligibility.html">Eligibility</a></li><li><a href="reconciliation.html">Reconciliation</a></li><li><a href="workflow.html">Workflow</a></li><li><a href="glossary.html">Glossary</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2024 T&amp;T Reporting Guide · AxiomSL / Nasdaq</span><span><a href="../index.html">← Back to Home</a></span></div>
+</footer>
+<button id="back-to-top" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--grad-indigo);border:none;border-radius:50%;color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transition:opacity 0.3s;box-shadow:0 4px 20px rgba(99,102,241,0.4);z-index:500;">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>
